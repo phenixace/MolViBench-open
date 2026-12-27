@@ -1,0 +1,33 @@
+{"case_id": "L1Q2-1", "task_id": "L1Q2", "args": ["CCO"], "example_answer": "C2H6O"}
+{"case_id": "L1Q4-1", "task_id": "L1Q4", "args": ["CCO"], "example_answer": 1}
+{"case_id": "L1Q5-1", "task_id": "L1Q5", "args": ["COC"], "example_answer": 1}
+{"case_id": "L1Q6-1", "task_id": "L1Q6", "args": ["c1ccccc1"], "example_answer": true}
+{"case_id": "L1Q6-2", "task_id": "L1Q6", "args": ["C1CCCCC1"], "example_answer": false}
+{"case_id": "L1Q8-1", "task_id": "L1Q8", "args": ["CC(=O)O"], "example_answer": true}
+{"case_id": "L1Q8-2", "task_id": "L1Q8", "args": ["CC(=O)OC"], "example_answer": false}
+{"case_id": "L1Q17-1", "task_id": "L1Q17", "args": ["c1ccccc1"], "example_answer": 1}
+{"case_id": "L1Q20-1", "task_id": "L1Q20", "args": ["C1CCOC1"], "example_answer": true}
+{"case_id": "L1Q20-2", "task_id": "L1Q20", "args": ["C1CCCC1"], "example_answer": false}
+{"case_id": "L1Q25-1", "task_id": "L1Q25", "args": ["CC(F)O"], "example_answer": 1}
+{"case_id": "L1Q25-2", "task_id": "L1Q25", "args": ["CC(O)C(O)C"], "example_answer": 2}
+{"case_id": "L1Q30-1", "task_id": "L1Q30", "args": ["C[C@H](F)O"], "example_answer": true}
+{"case_id": "L1Q30-2", "task_id": "L1Q30", "args": ["CCO"], "example_answer": false}
+{"case_id": "L1Q34-1", "task_id": "L1Q34", "args": ["OCC", "CCO"], "example_answer": true}
+{"case_id": "L1Q34-2", "task_id": "L1Q34", "args": ["CCO", "COC"], "example_answer": false}
+{"case_id": "L1Q36-1", "task_id": "L1Q36", "args": ["C[C@H](F)O", "C[C@@H](F)O"], "example_answer": false}
+{"case_id": "L1Q36-2", "task_id": "L1Q36", "args": ["CCO", "COC"], "example_answer": true}
+{"case_id": "L1Q50-1", "task_id": "L1Q50", "args": ["C[C@H](F)O", "C[C@@H](F)O"], "example_answer": true}
+{"case_id": "L1Q50-2", "task_id": "L1Q50", "args": ["OCC", "CCO"], "example_answer": false}
+{"case_id": "L2Q9-1", "task_id": "L2Q9", "args": ["c1ccccc1"], "example_answer": "Cc1ccc(C)cc1"}
+{"case_id": "L2Q10-1", "task_id": "L2Q10", "args": ["c1ccccc1"], "example_answer": "Cc1ccccc1C"}
+{"case_id": "L2Q11-1", "task_id": "L2Q11", "args": ["c1ccccc1"], "example_answer": "Cc1cccc(C)c1"}
+{"case_id": "L2Q14-1", "task_id": "L2Q14", "args": ["Oc1ccccc1"], "example_answer": "COc1ccccc1"}
+{"case_id": "L3Q7-1", "task_id": "L3Q7", "args": ["CCCCO"], "example_answer": ["CCCC=O"]}
+{"case_id": "L3Q10-1", "task_id": "L3Q10", "args": ["CCC(=O)CC"], "example_answer": ["CCC(O)CC"]}
+{"case_id": "L3Q24-1", "task_id": "L3Q24", "args": [["CC(=O)O", "CCO"], ["CC(=O)OCC", "O"]], "example_answer": true}
+{"case_id": "L3Q24-2", "task_id": "L3Q24", "args": [["CC(=O)O", "CCO"], ["CC(=O)OCC"]], "example_answer": false}
+{"case_id": "L3Q35-1", "task_id": "L3Q35", "args": ["C[C@H](F)O", "C[C@@H](F)O"], "example_answer": true}
+{"case_id": "L3Q36-1", "task_id": "L3Q36", "args": ["C[C@H](F)O", "C[C@@H](F)O"], "example_answer": false}
+{"case_id": "L3Q38-1", "task_id": "L3Q38", "args": ["CC(=O)C", "CC(O)=C"], "example_answer": true}
+{"case_id": "L5Q14-1", "task_id": "L5Q14", "args": [["CCO", "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"]], "example_answer": ["CCO"]}
+{"case_id": "L5Q18-1", "task_id": "L5Q18", "args": [["CO", "CCN", "CCN"], {"oxygen": "[#8]"}], "example_answer": ["CCN", "CCN"]}

@@ -1,0 +1,339 @@
+task_id,primary_workflow,additional_workflows,p0_en
+L1Q1,characterization,,Calculate the molecular weight of a given molecule.
+L1Q2,characterization,,Calculate the molecular formula of a given molecule.
+L1Q3,characterization,,Calculate the LogP value of a given molecule.
+L1Q4,characterization,,Calculate the number of hydrogen bond donors of a molecule.
+L1Q5,characterization,,Calculate the number of hydrogen bond acceptors of a molecule.
+L1Q6,characterization,,Determine whether a molecule contains an aromatic ring.
+L1Q7,characterization,,Determine whether a molecule contains a hydroxyl group (-OH).
+L1Q8,characterization,,Determine whether a molecule contains a carboxyl group (-COOH).
+L1Q9,characterization,,Determine whether a molecule contains an amino group (-NH2).
+L1Q10,characterization,,Determine whether a molecule contains halogen atoms.
+L1Q11,characterization,,Extract the topological polar surface area (TPSA) of a molecule.
+L1Q12,characterization,,Output the canonical SMILES of a molecule.
+L1Q13,characterization,,Output the InChI representation of a molecule.
+L1Q14,characterization,,Visualize a molecule as a 2D SVG.
+L1Q15,characterization,,Get the number of atoms in a molecule.
+L1Q16,characterization,,Get the number of bonds in a molecule.
+L1Q17,characterization,,Get the number of rings in a molecule.
+L1Q18,characterization,,Determine whether a molecule contains a six-membered ring.
+L1Q19,characterization,,Determine whether a molecule contains a five-membered ring.
+L1Q20,characterization,,Determine whether a molecule contains a heterocyclic ring.
+L1Q21,characterization,,Output all atom symbols in a molecule.
+L1Q22,characterization,,Output all bond types in a molecule.
+L1Q23,characterization,,Determine whether a molecule is charged.
+L1Q24,characterization,,Calculate the number of rotatable bonds in a molecule.
+L1Q25,stereochemistry,characterization,Calculate the number of possible stereocenters in a molecule.
+L1Q26,filtering,,Determine whether a molecule satisfies Lipinski's Rule of Five.
+L1Q27,characterization,,Calculate the QED value (drug-likeness score) of a molecule.
+L1Q28,characterization,,Output the molar refractivity of a molecule.
+L1Q29,characterization,,Get the distribution of valence electrons for atoms in a molecule.
+L1Q30,stereochemistry,characterization,Determine whether the molecule as a whole is chiral. Consider fully specified molecules whose only possible source of chirality is tetrahedral stereocenters.
+L1Q31,characterization,,Convert a molecule to an adjacency matrix.
+L1Q32,modeling,characterization,Convert a molecule to an atom feature matrix.
+L1Q33,files,,Convert a molecule to molblock format.
+L1Q34,characterization,,Determine whether two SMILES are equivalent.
+L1Q35,characterization,,Check whether a molecular SMILES is valid.
+L1Q36,characterization,,Determine whether two molecules are constitutional isomers (ignoring stereoisomerism).
+L1Q37,characterization,,"Given a molecule and a substructure as SMILES, return the zero-based atom indices for any match in query atom order, or an empty sequence if none match."
+L1Q38,characterization,,"Given a SMARTS pattern, determine whether it matches."
+L1Q39,characterization,,Determine whether a molecule contains an aromatic nitrogen.
+L1Q40,characterization,,Determine whether a molecule contains a sulfur atom.
+L1Q41,characterization,,Determine whether a molecule contains a phosphorus atom.
+L1Q42,characterization,,Determine whether a molecule contains a metal element.
+L1Q43,characterization,,"Get the list of functional groups in a molecule (hydroxyl, amino, carboxyl, aldehyde, ketone, ester, halogen, aromatic ring, phosphine, sulfonyl)."
+L1Q44,characterization,,Count the number of oxygen atoms in a molecule.
+L1Q45,characterization,,Count the number of nitrogen atoms in a molecule.
+L1Q46,characterization,,Count the number of carbon atoms in a molecule.
+L1Q47,characterization,,Count the number of sulfur atoms in a molecule.
+L1Q48,characterization,,Count the number of halogen atoms in a molecule.
+L1Q49,characterization,,Count the number of hydrogen atoms in a molecule.
+L1Q50,characterization,,Determine whether two molecules are isomers (including stereoisomers).
+L1Q51,characterization,,Convert a molecule's SMILES to its SELFIES representation.
+L1Q52,characterization,,Extract the largest organic fragment from a salt-containing SMILES (e.g. [Na+].[Cl-].CCO).
+L1Q53,stereochemistry,characterization,Output the R/S absolute configuration of all chiral centers in a molecule.
+L1Q54,stereochemistry,characterization,Output the E/Z configuration of all double bonds in a molecule.
+L1Q55,characterization,,Calculate the exact molecular weight of a deuterium-labeled molecule.
+L1Q56,characterization,,Extract the Murcko scaffold of a molecule.
+L1Q57,characterization,,Calculate the Gasteiger partial charge for each atom in a molecule.
+L1Q58,characterization,,Calculate the BertzCT complexity index of a molecule.
+L1Q59,characterization,,Calculate the Balaban J index of a molecule.
+L1Q60,characterization,,Determine whether a molecule is a macrocycle (contains a ring with ≥12 members).
+L1Q61,characterization,,Validate an invalid SMILES input and return a meaningful error message.
+L1Q62,characterization,,Output the SMARTS pattern representation of a molecule.
+L1Q63,characterization,,Get the hybridization type (sp/sp2/sp3) of each atom in a molecule.
+L1Q64,characterization,,Calculate the Labute approximate surface area (ASA) of a molecule.
+L1Q65,characterization,,"Break down the Crippen molar refractivity (MR) into contributions from individual atoms, including all hydrogens after expansion, and report their sum."
+L1Q66,characterization,,Calculate the synthetic accessibility score (SA Score) of a molecule.
+L1Q67,characterization,,Calculate the Fsp3 value (fraction of sp3-hybridized carbon atoms among all carbon atoms) of a molecule.
+L1Q68,characterization,,Calculate the heavy atom count (number of non-hydrogen atoms) of a molecule.
+L1Q69,characterization,,Calculate the fraction of aromatic atoms relative to total heavy atoms in a molecule.
+L1Q70,characterization,,Calculate the number of aliphatic rings in a molecule.
+L1Q71,characterization,,Calculate the number of aromatic rings in a molecule.
+L1Q72,filtering,,Determine whether a molecule satisfies Veber's rules (rotatable bonds <=10 AND TPSA <=140).
+L1Q73,filtering,,"Determine whether a molecule satisfies the Ghose filter. Require 160≤MW≤480, −0.4≤LogP≤5.6, 20≤total atom count including hydrogen≤70 and 40≤MR≤130."
+L1Q74,characterization,,Calculate the total count of NH and OH groups (NHOHCount) in a molecule.
+L1Q75,characterization,,Calculate the total count of nitrogen and oxygen atoms (NOCount) in a molecule.
+L2Q1,characterization,,Calculate the Tanimoto similarity of two molecules.
+L2Q2,characterization,,Calculate the Dice similarity of two molecules.
+L2Q3,characterization,,Calculate the Cosine similarity of two molecules.
+L2Q4,characterization,,Generate the Morgan fingerprint of a molecule (radius=2).
+L2Q5,characterization,,Generate the Morgan fingerprint of a molecule (radius=3).
+L2Q6,characterization,,Compare the Hamming distance of two molecular fingerprints.
+L2Q7,combinatorial,generation,"Given benzene or a substituted benzene with a single ring, list all distinct products of adding one methyl group at a ring hydrogen."
+L2Q8,combinatorial,generation,"Given benzene or a substituted benzene with a single ring, list products of replacing two ring hydrogens with methyl groups."
+L2Q9,generation,,"Add two identical substituents in the para positions of benzene, using methyl by default. Return the product SMILES."
+L2Q10,generation,,"Add two identical substituents in the ortho positions of benzene, using methyl by default. Return the product SMILES."
+L2Q11,generation,,"Add two identical substituents in the meta positions of benzene, using methyl by default. Return the product SMILES."
+L2Q12,generation,,Replace one ring hydrogen with chlorine on the given benzene or substituted benzene. Give one product.
+L2Q13,generation,,Replace the only methyl group directly bonded to the benzene ring with hydroxyl. Preserve other substituents.
+L2Q14,generation,,Convert the only phenolic hydroxyl group in the input molecule to methoxy. Leave other groups intact.
+L2Q15,generation,,Randomly replace one hydrogen in a molecule with fluorine.
+L2Q16,generation,,Randomly replace one hydrogen in a molecule with chlorine.
+L2Q17,generation,,Randomly replace one hydrogen in a molecule with bromine.
+L2Q18,generation,,Randomly replace one hydrogen in a molecule with iodine.
+L2Q19,characterization,,Generate a 3D conformer of a molecule.
+L2Q20,characterization,,Optimize a molecular conformer using the UFF force field.
+L2Q21,characterization,,Optimize a molecular conformer using the MMFF94 force field.
+L2Q22,characterization,,Calculate the energy of a 3D conformer.
+L2Q23,characterization,selection,Generate multiple conformers and select the one with the lowest energy.
+L2Q24,characterization,selection,Generate multiple conformers and select those with RMSD difference >0.5.
+L2Q25,characterization,,"I will give a SMILES and two coordinate arrays in angstroms in the same heavy-atom order. After alignment by translation and rotation only, is the RMSD below 0.5 angstroms?"
+L2Q26,characterization,,Generate two 3D conformers from one SMILES. Report their aligned RMSD in angstroms using corresponding atoms and include the coordinates for verification.
+L2Q27,characterization,,Attempt to generate ten 3D conformers from one SMILES. Return the successful coordinates and their pairwise aligned RMSD distance matrix in angstroms.
+L2Q28,files,,Export a molecule to an SDF file.
+L2Q29,files,,Export a molecule to a PDB file.
+L2Q30,files,,Export a molecule to a MOL file.
+L2Q31,files,,Read a molecule from an SDF file.
+L2Q32,files,,Read a molecule from a PDB file.
+L2Q33,files,,Read a molecule from a MOL file.
+L2Q35,generation,,Randomly generate a valid molecule.
+L2Q36,characterization,,Generate one conformer and optimize it with MMFF94. Return its energy in kcal/mol and whether it is strictly below the supplied threshold. Return null if the force field is unavailable.
+L2Q37,generation,,"Given a molecule, randomly delete one atom."
+L2Q38,generation,,"Given a molecule, randomly delete one side chain."
+L2Q39,generation,,"Given a molecule, randomly swap two atoms."
+L2Q40,generation,,"Given a molecule, randomly change the type of one bond."
+L2Q41,generation,,"Given a molecule, randomly add a methyl group."
+L2Q42,generation,,"Given a molecule, randomly add a hydroxyl group."
+L2Q43,generation,,"Given a molecule, randomly add a halogen."
+L2Q44,characterization,stereochemistry,"Sample up to 100 times to obtain distinct SMILES strings for the same molecule, preserving stereochemistry. Deduplicate by string and give at least two spellings when possible."
+L2Q46,characterization,,Generate a 3D visualization model of a molecule.
+L2Q47,modeling,characterization,Project fingerprints of a collection of molecules into two dimensions using PCA. Return a scatter plot and the coordinates corresponding to each input molecule.
+L2Q48,modeling,characterization,Project fingerprints of a collection of molecules into two dimensions using t-SNE. Return a scatter plot and the coordinates corresponding to each input molecule.
+L2Q49,selection,modeling,Perform K-means clustering on molecules (based on fingerprints).
+L2Q50,characterization,,Calculate the pairwise similarity matrix for a set of molecules.
+L2Q51,characterization,,Generate the MACCS Keys fingerprint of a molecule.
+L2Q52,characterization,,Generate the RDKit topological fingerprint of a molecule.
+L2Q53,characterization,,Generate the Atom Pair fingerprint of a molecule.
+L2Q54,characterization,,Generate the Topological Torsion fingerprint of a molecule.
+L2Q55,characterization,,Calculate the Maximum Common Substructure (MCS) of two molecules.
+L2Q56,combinatorial,characterization,Perform R-Group decomposition on a set of molecules sharing a common scaffold.
+L2Q57,characterization,,Align two molecules in 2D based on their MCS and visualize the result.
+L2Q58,combinatorial,characterization,Fragment a molecule using the BRICS method.
+L2Q59,combinatorial,characterization,Fragment a molecule using the RECAP method.
+L2Q60,characterization,,"Standardize a molecule (remove salts, normalize tautomers, standardize charges)."
+L2Q61,modeling,characterization,"Convert a molecule into a graph dictionary for PyG. Include per-atom features with their meanings, bidirectional edge indices and bond order for each edge. PyG need not be installed."
+L2Q62,reaction,,"Given a molecule and reaction SMARTS, generate atom mapping numbers for the reaction."
+L2Q63,files,characterization,"Read valid molecules from SDF text in input order. Return a DataFrame with SMILES, MW, LogP, TPSA, HBD, HBA, RotBonds, RingCount, HeavyAtomCount and QED columns."
+L2Q65,combinatorial,generation,"Given a core scaffold and multiple R-group SMILES lists, enumerate all combinatorial products and return a canonical SMILES list."
+L2Q66,screening,selection,"Given a query molecule and a molecule library, perform Tanimoto similarity search and return Top-K results (SMILES and similarity scores)."
+L2Q67,screening,characterization,"Given a SMARTS pattern and a molecule library, perform substructure search and return all matching molecules with their matched atom indices."
+L2Q68,characterization,,"Convert an amino acid one-letter sequence to the corresponding linear peptide SMILES (L-amino acids, neutral form)."
+L2Q69,combinatorial,reaction|generation,"Given two reactant lists and a reaction SMARTS, enumerate all possible products and return a deduplicated SMILES list."
+L2Q70,selection,,Cluster a set of molecules using the Butina algorithm (given a distance threshold) and return the cluster ID for each molecule.
+L2Q71,characterization,,Compute the 2D pharmacophore fingerprint (Pharm2D fingerprint) of a molecule.
+L2Q72,characterization,,"Given a molecule and a substructure SMARTS, return all matching atom index tuples."
+L3Q1,reaction,,Write a reaction SMARTS for replacing an aliphatic alcohol group with chlorine. Apply it to the supplied simple monohydric alcohol and return both the template and organic product.
+L3Q2,reaction,,Represent ester formation from a carboxylic acid and an alcohol using reaction SMARTS. Apply it to the given monocarboxylic acid and monohydric alcohol and return the template and ester.
+L3Q3,reaction,,Represent amide formation from a carboxylic acid and a primary amine using reaction SMARTS. Apply it to the given monocarboxylic acid and primary monoamine and return the template and amide.
+L3Q4,reaction,,Model a single ring nitration of the given benzene or substituted benzene. Give one structurally valid product.
+L3Q5,reaction,,Model a single ring sulfonation of the given benzene or substituted benzene. Give one structurally valid product.
+L3Q6,reaction,,"Given a simple monochloroalkane and water, model the structural substitution of chlorine by a hydroxyl group. Return the alcohol as SMILES."
+L3Q7,reaction,,Simulate the oxidation of an alcohol to an aldehyde.
+L3Q8,reaction,,Simulate the oxidation of an aldehyde to a carboxylic acid.
+L3Q9,reaction,,Simulate the reduction of a carboxylic acid to an alcohol.
+L3Q10,reaction,,Simulate the reduction of a ketone to an alcohol.
+L3Q11,reaction,,Simulate the dehydration of an alcohol to form an alkene.
+L3Q12,reaction,,Simulate the hydrogenation of an alkene to form an alkane.
+L3Q13,reaction,,Simulate the halogenation of an alkene.
+L3Q14,reaction,,Simulate the hydrogenation of an alkyne to form an alkene.
+L3Q15,reaction,,Simulate the complete hydrogenation of an alkyne to form an alkane.
+L3Q16,reaction,,Simulate the Friedel-Crafts alkylation of an aromatic compound.
+L3Q17,reaction,,Simulate the Friedel-Crafts acylation of an aromatic compound.
+L3Q18,reaction,,Simulate the Williamson synthesis of an alcohol and an alkyl halide.
+L3Q19,reaction,,Simulate the Diels-Alder reaction of an alkene.
+L3Q20,reaction,,Simulate the Fischer esterification of a carboxylic acid.
+L3Q21,reaction,,Simulate the amidation of a carboxylic acid.
+L3Q22,reaction,combinatorial,"Given reactant SMILES and a reaction SMARTS, enumerate the distinct valid product sets from one application of the template."
+L3Q23,reaction,,"Given one product and named reverse reaction SMARTS, list all distinct one-step reactant sets grouped by template."
+L3Q24,reaction,,Determine whether a reaction is balanced.
+L3Q25,reaction,,"Given reactants and a reaction SMARTS, determine whether applying it yields at least one candidate product set. Consider template execution only."
+L3Q26,reaction,,Simulate a free radical substitution reaction.
+L3Q27,reaction,,Simulate an electrophilic substitution reaction.
+L3Q28,reaction,,Simulate a nucleophilic addition reaction.
+L3Q29,reaction,,Simulate an elimination reaction.
+L3Q33,stereochemistry,,"Given a molecule, generate all chiral center configurations."
+L3Q35,stereochemistry,,Determine whether two molecules are enantiomers.
+L3Q36,stereochemistry,,Determine whether two molecules are diastereomers.
+L3Q37,characterization,,Are the two SMILES distinct resonance forms that the default RDKit ResonanceMolSupplier can enumerate from each other? Return false if they parse to the same structure.
+L3Q38,characterization,,Determine whether two molecules are tautomers.
+L3Q40,generation,,Randomly perturb a molecular structure (atom level).
+L3Q41,generation,,Randomly perturb a molecular structure (bond level).
+L3Q42,generation,,Randomly perturb a molecular structure (side chain level).
+L3Q43,generation,,Randomly perturb a molecular structure (ring level).
+L3Q44,admet,reaction,"Given a molecule and named metabolic transformation templates, apply each once and list distinct valid candidate structures by template."
+L3Q45,filtering,,"Given a molecule and a named SMARTS alert table, return the names of all matched alerts."
+L3Q46,characterization,,"Given a molecule and a named dictionary of 2D pharmacophore SMARTS, list the matching zero-based atom index sets by category."
+L3Q49,filtering,,"Given a molecule, predict whether it passes PAINS filtering rules."
+L3Q50,filtering,,"Given a molecule, predict whether it satisfies the Rule of Three (fragment library)."
+L3Q52,reaction,,"I will give one reactant, one product and a dictionary of reaction SMARTS keyed by category. Apply each template once and list every category that produces the supplied product. Return an empty list if none match."
+L3Q53,reaction,characterization,Calculate the reaction difference fingerprint of a chemical reaction.
+L3Q54,reaction,,Simulate adding a Boc protecting group to an amino group in a molecule.
+L3Q55,reaction,,Simulate removing a Boc protecting group from a molecule.
+L3Q56,optimization,generation,Perform scaffold hopping: retain molecular side chains and replace the core scaffold with a given new scaffold.
+L3Q57,optimization,characterization,Identify the Matched Molecular Pair (MMP) transformation between two molecules.
+L3Q60,reaction,,Simulate a Suzuki coupling reaction (aryl halide + aryl boronic acid).
+L3Q61,reaction,,Simulate a Click Chemistry (azide-alkyne cycloaddition) reaction.
+L3Q62,reaction,,Simulate a Buchwald-Hartwig amination reaction.
+L3Q64,reaction,,Simulate Michael addition of a covalent inhibitor (acrylamide warhead) with cysteine.
+L3Q65,filtering,,List all alerts matched by the molecule in the complete built-in RDKit Brenk catalog. Return an empty list for no matches.
+L3Q69,filtering,,"Report a separate pass or fail decision for Veber, Ghose and Egan. For Ghose require 160≤MW≤480, −0.4≤LogP≤5.6, 20≤total atom count including hydrogen≤70 and 40≤MR≤130."
+L3Q70,characterization,,Calculate the 2D pharmacophore fingerprint similarity between two molecules.
+L3Q71,modeling,selection,"Given a set of molecules, perform train/test split based on Murcko scaffolds (with a specified random seed) and return the split result."
+L3Q72,generation,,"Given a set of generated SMILES, compute their validity, uniqueness, and novelty metrics."
+L4Q1,generation,characterization,Given a molecule -> determine if it contains an aromatic ring -> if yes -> replace one hydrogen with a hydroxyl group -> calculate LogP.
+L4Q2,reaction,characterization,Given a molecule -> determine if it contains a carboxyl group -> if yes -> convert to ester -> calculate molecular weight.
+L4Q3,reaction,characterization,Given a molecule -> determine if it contains an amino group -> if yes -> acetylate -> calculate TPSA.
+L4Q4,generation,characterization,Given a molecule -> determine if it contains a halogen -> if yes -> replace with hydrogen -> calculate LogP.
+L4Q5,reaction,characterization,Given a molecule -> determine if it contains a benzene ring -> if yes -> nitrate -> calculate molar refractivity.
+L4Q6,reaction,characterization,Given a molecule -> determine if it contains a double bond -> if yes -> hydrogenate -> calculate molecular weight.
+L4Q7,reaction,characterization,Given a molecule -> determine if it contains a hydroxyl group -> if yes -> chlorinate -> calculate molecular formula.
+L4Q8,reaction,characterization,Given a molecule -> determine if it contains a ketone group -> if yes -> reduce to alcohol -> calculate QED.
+L4Q9,characterization,,Given a molecule -> determine if it contains an aromatic ring -> if yes -> generate conformer -> optimize energy.
+L4Q10,generation,characterization,Given a molecule -> determine if it contains a ring structure -> if yes -> open the ring -> calculate molecular weight.
+L4Q11,generation,characterization,Given a molecule -> calculate atom count -> if >20 -> remove side chains -> calculate new molecular weight.
+L4Q12,generation,characterization,Given a molecule -> determine if it contains heteroatoms -> if yes -> replace with oxygen -> calculate TPSA.
+L4Q13,stereochemistry,characterization,"The input molecule has at most one tetrahedral stereocenter, with configuration specified if present. If present, generate its enantiomer and calculate similarity to the original, identifying the similarity measure."
+L4Q14,reaction,characterization,Given a molecule -> determine if it contains a benzene ring -> if yes -> Friedel-Crafts alkylation -> calculate LogP.
+L4Q15,reaction,characterization,Given a molecule -> determine if it contains a carboxyl group -> if yes -> amidation -> calculate molecular formula.
+L4Q16,generation,characterization,"If the molecule has a free primary amino group attached to carbon, replace one such –NH2 with –NO2. Return the resulting structure and its average molecular weight."
+L4Q17,reaction,characterization,Given a molecule -> determine if it contains an ester group -> if yes -> hydrolyze to carboxylic acid + alcohol -> calculate molecular formula.
+L4Q18,reaction,characterization,Given a molecule -> determine if it contains an alkyne group -> if yes -> hydrogenate to alkene -> calculate molecular weight.
+L4Q19,reaction,characterization,Given a molecule -> determine if it contains an aromatic nitrogen -> if yes -> methylate -> calculate LogP.
+L4Q20,reaction,characterization,Given a molecule -> determine if it contains an alkene -> if yes -> halogenate -> calculate molecular formula.
+L4Q22,reaction,characterization,Given a molecule -> determine if it contains a hydroxyl group -> if yes -> etherify -> calculate TPSA.
+L4Q23,combinatorial,reaction,Given a molecule -> determine if it contains a benzene ring -> if yes -> di-substitute -> calculate the number of substitution products.
+L4Q24,reaction,characterization,Given a molecule -> determine if it contains an amino group -> if yes -> alkylate -> calculate LogP.
+L4Q25,reaction,characterization,Given a molecule -> determine if it contains a carboxylic acid -> if yes -> reduce to alcohol -> calculate molecular weight.
+L4Q26,reaction,characterization,Given a molecule -> determine if it contains an aldehyde group -> if yes -> oxidize to carboxylic acid -> calculate TPSA.
+L4Q27,reaction,characterization,Given a molecule -> determine if it contains a halogen -> if yes -> nucleophilic substitution reaction -> calculate new molecular weight.
+L4Q28,reaction,characterization,Given a molecule -> determine if it contains an aromatic ring -> if yes -> azidation -> calculate molar refractivity.
+L4Q29,reaction,characterization,Given a molecule -> determine if it contains an ester group -> if yes -> convert to amide -> calculate molecular formula.
+L4Q30,reaction,characterization,Given a molecule -> determine if it contains a nitrile group -> if yes -> hydrolyze to carboxylic acid -> calculate LogP.
+L4Q31,reaction,characterization,Given a molecule -> determine if it contains a phenol -> if yes -> sulfonate -> calculate molecular formula.
+L4Q32,reaction,characterization,Given a molecule -> determine if it contains an alkene -> if yes -> epoxidize -> calculate TPSA.
+L4Q33,reaction,characterization,Given a molecule -> determine if it contains an alcohol -> if yes -> dehydrate to alkene -> calculate molecular weight.
+L4Q34,reaction,characterization,Given a molecule -> determine if it contains an aromatic ring -> if yes -> fluorinate -> calculate LogP.
+L4Q35,reaction,characterization,Given a molecule -> determine if it contains a double bond -> if yes -> Diels-Alder reaction -> calculate product molecular weight.
+L4Q36,reaction,characterization,Given a molecule -> determine if it contains an aromatic nitrogen -> if yes -> protonate -> calculate charge count.
+L4Q37,reaction,characterization,Given a molecule -> determine if it contains a ketone group -> if yes -> enolize -> calculate molecular formula.
+L4Q38,reaction,characterization,Given a molecule -> determine if it contains an amine group -> if yes -> sulfonylate -> calculate TPSA.
+L4Q39,reaction,characterization,Given a molecule -> determine if it contains a hydroxyl group -> if yes -> esterify -> calculate molecular weight.
+L4Q40,reaction,characterization,Given a molecule -> determine if it contains an aromatic ring -> if yes -> double nitration -> calculate molecular formula.
+L4Q41,reaction,characterization,Given a molecule -> determine if it contains an aldehyde group -> if yes -> reduce to alcohol -> calculate LogP.
+L4Q42,reaction,characterization,Given a molecule -> determine if it contains an alkyne -> if yes -> halogenate -> calculate molecular formula.
+L4Q43,reaction,characterization,Given a molecule -> determine if it contains a carboxyl group -> if yes -> generate acyl chloride -> calculate molecular weight.
+L4Q44,reaction,characterization,Given a molecule -> determine if it contains an aromatic ring -> if yes -> methylate -> calculate TPSA.
+L4Q45,reaction,characterization,Given a molecule -> determine if it contains an ester group -> if yes -> cleave into two parts -> calculate fragment molecular weights.
+L4Q46,reaction,characterization,Given a molecule -> determine if it contains a hydroxyl group -> if yes -> halogenate -> then calculate QED.
+L4Q47,reaction,characterization,Given a molecule -> determine if it contains an amine group -> if yes -> acylate -> then calculate LogP.
+L4Q48,generation,characterization,Given a molecule -> determine if it contains a heterocyclic ring -> if yes -> open the ring -> then calculate molecular weight.
+L4Q49,reaction,characterization,Given a molecule -> determine if it contains an aromatic nitrogen -> if yes -> oxidize -> then calculate TPSA.
+L4Q50,stereochemistry,characterization,"For molecules containing a benzene ring, enumerate configurations at unassigned tetrahedral centers, identify enantiomeric pairs and report the similarity matrix of all paired structures with row and column order. Inputs have no other stereochemical elements."
+L4Q51,generation,combinatorial|characterization,"Given a molecule -> calculate MW -> if MW>300 then perform BRICS decomposition and take the largest fragment, otherwise perform fragment growing by adding a benzene ring -> calculate the final product's LogP."
+L4Q52,optimization,generation|characterization,"Given a molecule -> calculate LogP -> if LogP>3 then add a hydroxyl group, if LogP<0 then add a methyl group -> recalculate LogP -> check if it falls within [1,3]."
+L4Q53,filtering,selection,Given a list of molecules -> check each for PAINS substructures -> filter out PAINS-containing molecules -> calculate QED for remaining -> return the top 3 with highest QED.
+L4Q54,optimization,generation|characterization,"Given a molecule -> iteratively add polar groups at random positions -> calculate TPSA each round -> stop when TPSA falls within [60, 90] -> output the final molecule and iteration count."
+L4Q55,optimization,generation|characterization,Given a molecule -> iteratively replace different side chains -> calculate QED each round -> stop when QED does not improve for two consecutive rounds -> output the best molecule and its QED.
+L4Q56,optimization,generation|filtering,Given a starting molecule -> randomly mutate one atom each round -> keep only mutations that improve Lipinski metrics -> iterate for 10 rounds -> output the final molecule.
+L4Q57,optimization,generation|characterization,"Given a target molecular weight interval, add substituents to benzene step by step. Backtrack on overshooting the upper limit. Find a molecule in the interval."
+L4Q58,combinatorial,generation|selection,Given a set of candidate fragments -> try all pairwise BRICS combinations -> filter out chemically invalid molecules -> calculate similarity to a target for valid ones -> return the most similar.
+L4Q59,characterization,,"Given a list of potentially erroneous SMILES -> try parsing each one -> for invalid SMILES attempt repair (remove spaces, complete brackets) -> report counts of successfully parsed and failed."
+L4Q60,reaction,,"Given a molecule and a series of reaction SMARTS -> try each reaction sequentially -> if a reaction yields no products, skip and log it -> return the list of products from all successful reactions."
+L4Q61,optimization,generation,Each input molecule has a Murcko scaffold with just one side chain attached by a single bond. Exchange the side chains and return both new molecules and their Tanimoto similarities to the respective scaffold donors.
+L4Q62,selection,characterization,Given a set of molecules -> compute pairwise similarities -> build a similarity graph -> find the most similar pair -> compute their MCS.
+L4Q63,files,characterization,"Given input and output CSV paths, read the SMILES column, remove invalid records and duplicate structures, compute MW, LogP, TPSA and QED, and write a new CSV in descending QED order."
+L4Q64,selection,files|modeling|characterization,"Read molecules from an SDF file -> standardize (remove salts, normalize tautomers) -> compute Morgan fingerprints -> K-means clustering (K=5) -> select the highest-QED representative from each cluster -> export results."
+L4Q65,optimization,combinatorial|generation,"From a seed molecule -> Round 1: generate all mono-methyl substituted derivatives -> Round 2: for the best molecule, generate all mono-hydroxyl derivatives -> Round 3: for the best, generate all mono-halogen derivatives -> finally select the molecule with the highest QED."
+L4Q66,combinatorial,generation,Given a fragment library (5 fragments) -> iterative linking: each round pick one fragment from the library to connect to the current molecule -> 3 rounds total -> record MW change each round -> output the MW growth curve.
+L4Q67,filtering,,Given a molecule -> compute all Lipinski descriptors -> apply multi-condition decision (MW<500 AND LogP<5 AND HBD<=5 AND HBA<=10) -> output pass/fail for each condition with specific values.
+L4Q68,characterization,,"Determine whether two molecules are constitutional isomers. If so, sample up to ten conformers per molecule, compare the lowest observed MMFF94 energies after optimization and include the conformer records. Otherwise return a maximum common substructure by bond count as SMILES."
+L4Q69,combinatorial,generation|filtering|selection,"Given a molecule -> generate all mono-substituted derivatives -> check Lipinski for each -> for those passing, calculate SA Score -> select the top 3 with lowest SA Score -> output molecules and scores."
+L4Q70,filtering,,"Screen molecules with Veber, Ghose and the full RDKit Brenk catalog. For Ghose require 160≤MW≤480, −0.4≤LogP≤5.6, 20≤total atom count including hydrogen≤70 and 40≤MR≤130. Passing Brenk means no hits. Report counts labeled safe (all pass), risky (some pass) and reject (none pass)."
+L4Q71,screening,filtering|selection,Given a query molecule and molecule library -> Tanimoto similarity search Top-10 -> check PAINS and Brenk alerts on each hit -> return the list of molecules passing all checks.
+L4Q72,combinatorial,generation|filtering,Given a core scaffold and 3 R-group lists -> enumerate all combinatorial products -> Lipinski filter -> rank by QED descending -> output Top-5 molecules with their QED values.
+L4Q73,selection,characterization,Given a molecule set -> Butina clustering -> extract MCS for each cluster -> output each scaffold SMILES and its frequency in the cluster.
+L4Q74,filtering,,Given a molecule library -> perform cascade filtering (Lipinski -> Veber -> PAINS -> Brenk) -> output the number of surviving molecules after each stage.
+L4Q75,screening,characterization,"Given a query molecule and molecule library -> substructure search for matches -> compute descriptors (MW, LogP, QED, SA Score) for hits -> sort by SA Score ascending -> output Top-5."
+L5Q1,generation,characterization,"Given a set of known active molecules, generate new molecule candidates with similarity >0.7."
+L5Q2,combinatorial,generation,"Given a SMILES, replace one carbon-bound hydrogen with F, Cl, OH, NH2 or methyl and list all distinct valid monosubstitution products."
+L5Q3,combinatorial,generation,"Given a scaffold (core skeleton), generate 10 molecules with different side chain modifications."
+L5Q4,generation,,"Given a known pharmacophore, generate molecules that meet the pharmacophore requirements."
+L5Q5,characterization,,"Given a set of molecules, extract their common substructure scaffold."
+L5Q6,combinatorial,generation,"Given a fragment with a labeled attachment point and a library of compatible fragments, generate extensions retaining the original fragment. Identify the fragments used."
+L5Q7,generation,characterization,"Find at least one constitutional isomer of the input molecule formed by ring opening or closure, preserving the molecular formula. Inputs admit such a structure."
+L5Q8,stereochemistry,characterization|selection,Enumerate distinct configurations at unspecified stereocenters of a small molecule. Attempt ten 3D conformers per configuration and return coordinates of retained conformers whose pairwise aligned heavy-atom RMSD is at least 0.5 angstroms.
+L5Q9,combinatorial,generation,"Given a SMILES, replace one carbon-bound hydrogen with F, Cl, Br or I and enumerate all distinct valid monohalogenated products."
+L5Q10,screening,selection,"Given a set of molecules, build a candidate library based on structural similarity."
+L5Q11,filtering,,"Given a set of molecules, screen those that satisfy Lipinski's Rule of Five."
+L5Q12,filtering,,"Given a set of molecules, screen those with TPSA < 140 angstrom squared."
+L5Q13,filtering,,"Given a set of molecules, screen those with LogP in the range of 0~5."
+L5Q14,filtering,,"Given a set of molecules, screen those with molecular weight < 500 Da."
+L5Q15,filtering,,"Given a set of molecules, screen those with rotatable bonds < 10."
+L5Q16,filtering,,"Given a set of molecules, screen those with QED > 0.6."
+L5Q17,filtering,,"Given a set of molecules, filter out PAINS (false positive) substructures."
+L5Q18,filtering,,"Given molecules and a SMARTS alert list, exclude molecules matching any pattern and return all remaining molecules."
+L5Q19,admet,filtering,"Given a set of molecules, screen those that satisfy CNS drug distribution rules."
+L5Q20,filtering,,"Given a set of molecules, screen those that satisfy the Rule of Three (fragment discovery rules)."
+L5Q21,optimization,generation|characterization,Generate derivatives that retain the parent scaffold and have higher TPSA. Report TPSA before and after the change.
+L5Q22,optimization,generation|characterization,Generate derivatives that retain the parent scaffold and have higher Crippen LogP. Report LogP before and after the change.
+L5Q23,optimization,generation|characterization,"Given a candidate molecule, optimize its LogP to fall within 2~3."
+L5Q24,optimization,generation|characterization,"Given a candidate molecule, optimize its TPSA to be < 100 angstrom squared."
+L5Q26,optimization,generation|characterization,"Given a candidate molecule, generate smaller derivatives to reduce molecular weight."
+L5Q27,optimization,generation|characterization,"Given a candidate molecule, generate larger derivatives while maintaining QED > 0.5."
+L5Q28,optimization,generation|characterization,Generate derivatives that retain the parent scaffold and reduce the RDKit Contrib SA Score. Report the scores before and after the change.
+L5Q29,optimization,generation|characterization,"Given a candidate molecule, replace the heterocyclic core -> calculate similarity maintaining >0.6."
+L5Q30,optimization,generation|characterization,"Given a candidate molecule, explore different aromatic ring substitution patterns and compare LogP."
+L5Q31,characterization,,"Plot one point per molecule with mean structural similarity to the other molecules on the x-axis and QED on the y-axis. Return the scatter plot and plotted data, identifying the similarity measure."
+L5Q32,selection,characterization,"Given a set of molecules, find the top 5 molecules with optimal QED and TPSA."
+L5Q33,filtering,,"Given a set of molecules, find molecules that simultaneously satisfy conditions on LogP and molecular weight."
+L5Q34,selection,characterization,"Given a set of molecules, perform Pareto optimization (objectives: LogP ~2, TPSA < 120)."
+L5Q35,selection,characterization,Select the five molecules with the lowest RDKit Contrib SA Scores and return them with their scores. Break ties freely and return all if fewer than five are available.
+L5Q36,selection,,"Given a set of molecules, select the top 10 with the greatest structural diversity."
+L5Q37,selection,,"Given a set of molecules, perform clustering and select the molecule with the highest QED in each cluster."
+L5Q38,selection,characterization,"Given a set of molecules, calculate the scaffold diversity index."
+L5Q39,selection,filtering,"Given a set of molecules, find molecules with similarity <0.4 that satisfy Lipinski's rules (to increase chemical space coverage)."
+L5Q40,characterization,,"Plot a pairwise structural similarity heatmap with an aligned color strip for each molecule’s QED. Return the plot, matrix and QED values, identifying the similarity measure."
+L5Q41,combinatorial,generation|filtering,Extract scaffolds from a set of known drugs -> generate substituted derivatives -> screen molecules that satisfy Lipinski's rules.
+L5Q42,optimization,combinatorial|generation|filtering,Grow fragments from a fragment library -> generate candidates -> filter out PAINS -> optimize LogP.
+L5Q43,generation,characterization|selection,Generate a set of constitutional isomers of the input molecule with the same molecular formula and different ring connectivity. List the set and report a member with minimum TPSA and its QED. Break ties freely.
+L5Q44,combinatorial,generation|filtering|characterization,Starting from a candidate molecule -> generate halogenated derivatives -> screen those with molecular weight < 450 -> calculate synthetic complexity.
+L5Q45,combinatorial,generation|filtering|characterization,Given a scaffold -> generate various side chain modifications -> retain those with QED > 0.7 -> compare similarity.
+L5Q46,generation,characterization,Extract a common substructure from a collection of molecules and generate new molecules retaining it. Generate 3D conformers and keep those whose MMFF94 optimization converges within 200 steps. Include optimization status.
+L5Q47,combinatorial,generation|filtering|characterization,Given a fragment -> generate candidates by fragment linking -> select molecules with LogP between 2~4 -> calculate QED.
+L5Q48,generation,filtering|selection,From a pharmacophore -> generate matching molecules -> screen those with TPSA < 90 -> select the top 3 with the smallest molecular weight.
+L5Q49,selection,filtering,From a set of candidates -> screen by Rule of Five -> perform clustering -> retain one representative molecule per cluster.
+L5Q51,selection,,"Given a set of molecules, use the MaxMin algorithm to select a maximally diverse subset (N=20)."
+L5Q52,combinatorial,generation|characterization,Use BRICS to fragment a set of molecules -> recombine fragments to generate new molecules -> filter invalid ones -> evaluate drug-likeness (QED) of new molecules.
+L5Q53,optimization,generation|characterization,"Given a starting molecule, systematically perform scaffold morphing (replace core ring systems) -> evaluate property changes (LogP, TPSA, QED) for each replacement."
+L5Q54,modeling,,"Given a set of molecules with activity data, extract fingerprints and descriptors, build a QSAR regression model, and predict activity for new molecules."
+L5Q55,modeling,,"Given a set of molecules with activity labels, build a classification model to distinguish active/inactive molecules and evaluate accuracy."
+L5Q56,optimization,characterization,Perform Matched Molecular Pair analysis on candidate molecules -> identify the structural transformation with the greatest impact on activity.
+L5Q57,generation,selection,"Design a focused library: given known actives for a target, generate similar but diverse candidates and evaluate coverage."
+L5Q58,optimization,generation|characterization,"Implement multi-objective evolutionary optimization of molecules: use a genetic algorithm to simultaneously optimize QED, LogP, and SA Score."
+L5Q59,screening,admet|selection,Build a complete virtual screening pipeline: read molecule library -> compute descriptors -> similarity screening -> ADMET filtering -> scoring and ranking -> output Top-10 report.
+L5Q60,combinatorial,generation|filtering|selection,Combinatorial library design pipeline: given scaffold and R-group lists -> enumerate all combinations -> cascade filter (Lipinski + Veber + PAINS + Brenk) -> MaxMin diversity selection Top-50 -> output final candidates with property summary.
+L5Q61,screening,admet|selection,Similarity-driven virtual screening: given active query molecules -> Top-100 similarity search in library -> cascade ADMET filtering -> Butina clustering -> select best per cluster -> output report.
+L5Q62,generation,characterization,"Generated molecule quality assessment: given a set of generated SMILES and a reference molecule set -> compute validity/uniqueness/novelty/internal diversity -> compute property distributions (MW, LogP, QED) -> output comprehensive evaluation report."
+L5Q63,modeling,,QSAR modeling pipeline (scaffold-split): given molecules with activity data -> scaffold-based train/test split -> Morgan fingerprint featurization -> Random Forest regression -> output R-squared and RMSE.
+L5Q64,modeling,characterization,Applicability domain analysis: given training set molecular fingerprints -> compute fingerprint space boundaries -> determine if new molecules fall within the applicability domain -> output decision and distance.

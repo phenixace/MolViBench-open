@@ -1,0 +1,73 @@
+question
+Write a reaction SMARTS for replacing an aliphatic alcohol group with chlorine. Apply it to the supplied simple monohydric alcohol and return both the template and organic product.
+Represent ester formation from a carboxylic acid and an alcohol using reaction SMARTS. Apply it to the given monocarboxylic acid and monohydric alcohol and return the template and ester.
+Represent amide formation from a carboxylic acid and a primary amine using reaction SMARTS. Apply it to the given monocarboxylic acid and primary monoamine and return the template and amide.
+Model a single ring nitration of the given benzene or substituted benzene. Give one structurally valid product.
+Model a single ring sulfonation of the given benzene or substituted benzene. Give one structurally valid product.
+"Given a simple monochloroalkane and water, model the structural substitution of chlorine by a hydroxyl group. Return the alcohol as SMILES."
+Simulate the oxidation of an alcohol to an aldehyde.
+Simulate the oxidation of an aldehyde to a carboxylic acid.
+Simulate the reduction of a carboxylic acid to an alcohol.
+Simulate the reduction of a ketone to an alcohol.
+Simulate the dehydration of an alcohol to form an alkene.
+Simulate the hydrogenation of an alkene to form an alkane.
+Simulate the halogenation of an alkene.
+Simulate the hydrogenation of an alkyne to form an alkene.
+Simulate the complete hydrogenation of an alkyne to form an alkane.
+Simulate the Friedel-Crafts alkylation of an aromatic compound.
+Simulate the Friedel-Crafts acylation of an aromatic compound.
+Simulate the Williamson synthesis of an alcohol and an alkyl halide.
+Simulate the Diels-Alder reaction of an alkene.
+Simulate the Fischer esterification of a carboxylic acid.
+Simulate the amidation of a carboxylic acid.
+"Given reactant SMILES and a reaction SMARTS, enumerate the distinct valid product sets from one application of the template."
+"Given one product and named reverse reaction SMARTS, list all distinct one-step reactant sets grouped by template."
+Determine whether a reaction is balanced.
+"Given reactants and a reaction SMARTS, determine whether applying it yields at least one candidate product set. Consider template execution only."
+Simulate a free radical substitution reaction.
+Simulate an electrophilic substitution reaction.
+Simulate a nucleophilic addition reaction.
+Simulate an elimination reaction.
+Predict the regioselectivity of a reaction.
+Predict the stereoselectivity of a reaction.
+"Given a molecule, generate all possible isomers."
+"Given a molecule, generate all chiral center configurations."
+"Given a molecule, generate all conformational isomers."
+Determine whether two molecules are enantiomers.
+Determine whether two molecules are diastereomers.
+Are the two SMILES distinct resonance forms that the default RDKit ResonanceMolSupplier can enumerate from each other? Return false if they parse to the same structure.
+Determine whether two molecules are tautomers.
+Determine whether two molecules are constitutional isomers.
+Randomly perturb a molecular structure (atom level).
+Randomly perturb a molecular structure (bond level).
+Randomly perturb a molecular structure (side chain level).
+Randomly perturb a molecular structure (ring level).
+"Given a molecule and named metabolic transformation templates, apply each once and list distinct valid candidate structures by template."
+"Given a molecule and a named SMARTS alert table, return the names of all matched alerts."
+"Given a molecule and a named dictionary of 2D pharmacophore SMARTS, list the matching zero-based atom index sets by category."
+"Given a molecule, predict possible target activity."
+"Given a molecule, predict whether it meets REACH environmental standards."
+"Given a molecule, predict whether it passes PAINS filtering rules."
+"Given a molecule, predict whether it satisfies the Rule of Three (fragment library)."
+"Given a product molecule, use retrosynthetic analysis to find possible precursor reactants."
+"I will give one reactant, one product and a dictionary of reaction SMARTS keyed by category. Apply each template once and list every category that produces the supplied product. Return an empty list if none match."
+Calculate the reaction difference fingerprint of a chemical reaction.
+Simulate adding a Boc protecting group to an amino group in a molecule.
+Simulate removing a Boc protecting group from a molecule.
+Perform scaffold hopping: retain molecular side chains and replace the core scaffold with a given new scaffold.
+Identify the Matched Molecular Pair (MMP) transformation between two molecules.
+Apply the supplied SMARTS rules and their combination criteria to return the molecule’s blood–brain barrier (BBB) screening label and matched rules.
+Apply the supplied substructure rules for CYP450 inhibition and their combination criteria. Return the screening label and matched rules.
+Simulate a Suzuki coupling reaction (aryl halide + aryl boronic acid).
+Simulate a Click Chemistry (azide-alkyne cycloaddition) reaction.
+Simulate a Buchwald-Hartwig amination reaction.
+Generate multiple 3D conformers of a macrocyclic molecule and evaluate ring strain.
+Simulate Michael addition of a covalent inhibitor (acrylamide warhead) with cysteine.
+List all alerts matched by the molecule in the complete built-in RDKit Brenk catalog. Return an empty list for no matches.
+"Given a molecule and an hERG-related SMARTS alert table, list the identifiers of matching entries."
+"Given a molecule and an Ames-related SMARTS alert table, list the identifiers of matching entries."
+"Given a molecule and an NIH MLSMR structural alert table with a stated source and version, list the identifiers of matching entries."
+"Report a separate pass or fail decision for Veber, Ghose and Egan. For Ghose require 160≤MW≤480, −0.4≤LogP≤5.6, 20≤total atom count including hydrogen≤70 and 40≤MR≤130."
+Calculate the 2D pharmacophore fingerprint similarity between two molecules.
+"Given a set of molecules, perform train/test split based on Murcko scaffolds (with a specified random seed) and return the split result."
+"Given a set of generated SMILES, compute their validity, uniqueness, and novelty metrics."

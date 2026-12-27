@@ -1,0 +1,13 @@
+workflow,name,criterion
+characterization,Molecular characterization,"Compute or inspect representations, properties, substructures, similarities or molecular geometry."
+admet,ADMET screening,"Apply a specified distribution, exposure or ADMET filter, or model metabolic transformations. A descriptor alone is insufficient."
+screening,Virtual screening,"Retrieve library hits using a query, a similarity criterion or an explicit screening pipeline."
+combinatorial,Combinatorial chemistry,"Enumerate substitution patterns, assemble fragments or handle combinatorial building blocks."
+optimization,Lead optimization,"Modify a lead under a design objective, optimize properties, or analyze a matched molecular change."
+reaction,Reaction chemistry,"Apply or analyze a chemical reaction, reaction template or named chemical transformation."
+selection,Clustering and selection,"Group candidates, select representatives, rank alternatives or assess diversity."
+modeling,QSAR and machine learning,"Prepare model features or splits, reduce dimensionality, fit a model or assess its domain."
+generation,Molecular generation,"Produce new molecular graphs or analogues, or evaluate generated structures. Conformers alone retain the same graph."
+files,File handling,"Read or write molecular files or structured records, including SDF text and MOL blocks."
+stereochemistry,Stereochemistry,"Assign, enumerate, preserve or compare stereochemical configurations."
+filtering,Rule-based filtering,"Check explicit physicochemical limits, drug-likeness rules or structural alerts. A reaction prerequisite alone is insufficient."

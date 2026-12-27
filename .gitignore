@@ -40,3 +40,17 @@ data/zinc250k/
 *.pkl
 *.joblib
 
+# Local credentials, review records and generated files
+.env
+.env.*
+!.env.example
+*.key
+key.txt
+openrouterkey.txt
+*.sqlite
+*.sqlite-*
+*.db
+/output/
+/tmp/
+/kdd/local/
+/kdd/build/

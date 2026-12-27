@@ -1,0 +1,322 @@
+﻿task_id,status,stage,cn,en
+L1Q1,active,P1,请注明采用的质量口径和单位。,Identify the mass convention and units used.
+L1Q1,active,P2,这次我要平均分子量，用常规平均原子量，保留至少两位小数。,"For this use average molecular weight based on conventional average atomic weights, with at least two decimal places."
+L1Q3,active,P1,为了和我的旧数据比较，这次用 Crippen 口径。,Use the Crippen estimate for comparison with my previous data.
+L1Q7,active,P1,只要有 O–H 就算，羧酸中的也算。,Count an O–H group even when part of a carboxylic acid.
+L1Q8,active,P1,我只想找未解离的羧酸基。,Look for the protonated carboxylic acid group only.
+L1Q9,active,P1,只看中性的 –NH₂，包括酰胺里的 –NH₂。,"Look for neutral –NH2 groups, including those in amides."
+L1Q10,active,P1,我关心 F、Cl、Br、I，单独的卤离子也算。,"Consider F, Cl, Br and I, including separate halide ions."
+L1Q14,active,P1,请在图里保留输入的立体化学标记。画布大小和配色由你决定。,Keep the stereochemical annotations from the input in the drawing. Choose the canvas size and colors freely.
+L1Q15,active,P1,按读入的分子图计数，不另外展开隐式氢。,Count on the parsed molecular graph without expanding implicit hydrogens.
+L1Q16,active,P1,按读入的分子图计数，不另外展开隐式氢。,Count on the parsed molecular graph without expanding implicit hydrogens.
+L1Q17,active,P1,为了和现有数据对齐，按 RDKit 默认感知到的环计数。,Use the default rings perceived by RDKit for consistency with my data.
+L1Q21,active,P1,按读入分子图的顺序逐项列出，重复项也保留。,"List each entry in parsed graph order, keeping repetitions."
+L1Q22,active,P1,按读入分子图的顺序逐项列出，重复项也保留。,"List each entry in parsed graph order, keeping repetitions."
+L1Q23,active,P1,请注明你把“带电”理解为有带电原子，还是整个输入净电荷非零。,State whether charged means having any formally charged atom or having nonzero net charge over the whole input.
+L1Q23,active,P2,我关心所有片段加在一起的总形式电荷是否非零。,I care about whether the sum of formal charges across all fragments is nonzero.
+L1Q24,active,P1,采用 RDKit 的 Strict 定义。,Use the Strict definition in RDKit.
+L1Q25,active,P1,只统计原子立体中心，也包括可能存在但尚未指定构型的中心。,"Count atom stereocenters only, including potential unassigned centers."
+L1Q26,active,P1,四项都不能违规，刚好等于上限也算通过。,Require all four criteria to pass. Values at the upper limits qualify.
+L1Q29,active,P1,按读入顺序列出各原子的价电子数，按形式电荷调整，不单列隐式氢。,"List valence electron counts in parsed atom order, adjusted for formal charge, with no separate entries for implicit hydrogens."
+L1Q31,active,P1,按读入原子顺序给出 0/1 矩阵，只关心是否相连。,Use parsed atom order and a binary matrix indicating connectivity only.
+L1Q32,active,P1,我得知道每行对应哪个原子、每列是什么特征。附上行列说明即可。,I need to know which atom each row represents and what each feature column means. Include a brief key.
+L1Q33,active,P1,我需要能把文本读回为同一分子，保留原有电荷和立体信息。,I need to read the text back as the same molecule with charges and stereochemistry preserved.
+L1Q37,active,P1,如果有多处匹配，这次请把各组下标都列出来。相同原子集合只保留一次。,"If there are multiple matches, list all of them this time. Keep just one occurrence of each atom set."
+L1Q38,active,P1,我会给分子 SMILES 和查询 SMARTS。无效查询返回空值，合法查询返回是否命中。,I will give you a molecule SMILES and a SMARTS query. Return null for an invalid query and a Boolean for a valid one.
+L1Q42,active,P1,请写明你把哪些元素算作金属，特别说明类金属。,"State which elements you treat as metals, including how you handle metalloids."
+L1Q42,active,P2,和我的表对齐，B、Si、Ge、As、Sb、Te 都不计入金属，Po 计入。,"For comparison with my table, exclude B, Si, Ge, As, Sb and Te from metals and include Po."
+L1Q43,active,P1,每种命中的类别只列一次。不同类别可以重叠，注明匹配定义。,List each matched category once. Allow overlapping categories and document the definitions.
+L1Q43,active,P2,羧酸里的羟基这次不要单列。分子里另有醇羟基或酚羟基时仍要列出羟基。,Do not list a hydroxyl solely because a carboxylic acid is present. Still list hydroxyl if there is a separate alcoholic or phenolic OH.
+L1Q48,active,P1,我关心 F、Cl、Br、I，单独的卤离子也计数。,"Count F, Cl, Br and I, including separate halide ions."
+L1Q50,active,P1,输入的立体信息已标全，连接方式或立体构型不同都考虑。,Inputs have complete stereochemistry. Consider both connectivity and stereochemical differences.
+L1Q52,active,P1,含碳的片段按重原子数比较，并列任选一个，没有就返回空值。,Rank carbon-containing fragments by heavy-atom count. Pick any tie and return null if none qualify.
+L1Q52,active,P2,并列最大的有机片段现在全部保留。按结构去重，给我 SMILES 列表，没有就给空列表。,"Now keep all largest organic fragments tied by heavy atom count. Return a SMILES list of distinct structures, or an empty list if none qualify."
+L1Q53,active,P1,带上从 0 开始的原子下标，未指定构型请单独标出。,Include zero-based atom indices and flag unassigned configurations separately.
+L1Q54,active,P1,给出每条双键两端的原子下标，区分未指定和不适用。,Identify each double bond by endpoint atom indices. Distinguish unassigned and inapplicable cases.
+L1Q57,active,P1,按读入分子图的原子顺序返回，未能确定的值用空值占位。,Return entries in parsed atom order with a null placeholder for each undetermined value.
+L1Q61,active,P1,请区分空输入、语法错误和无法通过化学有效性检查的情况。,"Please distinguish empty input, syntax errors and structures that fail chemical validity checks."
+L1Q62,active,P1,我想把它用作子结构查询，保留元素、键类型和形式电荷，允许外围继续连接。,"I want a substructure query that preserves elements, bond types and formal charges while allowing additional attachments."
+L1Q63,active,P1,按读入分子图的原子顺序返回，未能确定的值用空值占位。,Return entries in parsed atom order with a null placeholder for each undetermined value.
+L1Q66,active,P1,用当前环境中 RDKit Contrib 自带的 SA Score 和配套片段分数。,Use the installed RDKit Contrib SA Score implementation with its bundled fragment scores.
+L1Q72,active,P1,只需返回通过与否。,A single pass or fail decision suffices.
+L2Q1,active,P1,请说明用了哪种分子表示及参数，让我能复算。,Tell me the molecular representation and parameters so I can reproduce the value.
+L2Q1,active,P2,我们要和已有数据比较，使用半径 2、2048 位、不含手性的 Morgan 位指纹。,"For comparability with existing data, use 2048-bit Morgan bit fingerprints of radius 2 without chirality."
+L2Q2,active,P1,用同一套结构指纹，说明类型和参数，保持输入顺序。,"Use one structural fingerprint definition throughout, report its type and parameters and keep input order."
+L2Q3,active,P1,用同一套结构指纹，说明类型和参数，保持输入顺序。,"Use one structural fingerprint definition throughout, report its type and parameters and keep input order."
+L2Q4,active,P1,我要 2048 位二进制指纹，不编码手性。,I need 2048-bit binary fingerprints without chirality.
+L2Q5,active,P1,我要 2048 位二进制指纹，不编码手性。,I need 2048-bit binary fingerprints without chirality.
+L2Q6,active,P1,用同一套结构指纹，说明类型和参数，保持输入顺序。,"Use one structural fingerprint definition throughout, report its type and parameters and keep input order."
+L2Q8,active,P1,原有取代基保持不变。由对称位置得到的同一结构只保留一个，顺序不限。,Keep all original substituents. Return each structure only once even if equivalent positions generate it. Order does not matter.
+L2Q8,active,P2,我现在只关心两个新甲基在环上相邻的产物。仍按结构去重，用 SMILES 列表返回，没有就返回空列表。,"Now keep only products where the two newly added methyl groups are on adjacent ring carbons. Return a list of distinct SMILES, or an empty list if none qualify."
+L2Q12,active,P1,请给出所选环碳的输入下标，从 0 开始。其他取代基都要保留。,Identify the chosen ring carbon by its zero-based input index. Preserve all other substituents.
+L2Q15,active,P1,只替换碳原子上的一个氢。返回产物和被选中的碳在输入中的下标，没有可选位点时告诉我。,Replace a single carbon-bound hydrogen. Return the product and the selected carbon’s input index. Indicate when no site qualifies.
+L2Q16,active,P1,只替换碳原子上的一个氢。返回产物和被选中的碳在输入中的下标，没有可选位点时告诉我。,Replace a single carbon-bound hydrogen. Return the product and the selected carbon’s input index. Indicate when no site qualifies.
+L2Q17,active,P1,只替换碳原子上的一个氢。返回产物和被选中的碳在输入中的下标，没有可选位点时告诉我。,Replace a single carbon-bound hydrogen. Return the product and the selected carbon’s input index. Indicate when no site qualifies.
+L2Q18,active,P1,只替换碳原子上的一个氢。返回产物和被选中的碳在输入中的下标，没有可选位点时告诉我。,Replace a single carbon-bound hydrogen. Return the product and the selected carbon’s input index. Indicate when no site qualifies.
+L2Q19,active,P1,还需要能读出每个原子对应的三维坐标，单位用 Å，注明是否补了氢。,I also need recoverable 3D coordinates in angstroms for each atom. Indicate whether hydrogens were added.
+L2Q20,active,P1,输入是 SMILES，请先构建构象，再优化。返回优化后的逐原子坐标（Å）、补氢情况、能量（kcal/mol）和收敛状态。,"Start from SMILES, build a conformer and optimize it. Return final per-atom coordinates in angstroms, hydrogen handling, energy in kcal/mol and convergence status."
+L2Q21,active,P1,输入是 SMILES，请先构建构象，再优化。返回优化后的逐原子坐标（Å）、补氢情况、能量（kcal/mol）和收敛状态。,"Start from SMILES, build a conformer and optimize it. Return final per-atom coordinates in angstroms, hydrogen handling, energy in kcal/mol and convergence status."
+L2Q22,active,P1,我会给 SMILES。请生成一个构象，注明所用力场和能量单位，并附坐标。,"I will give a SMILES. Generate one conformer, identify the force field and energy units and include the coordinates."
+L2Q23,active,P1,最多采样 50 个构象，给出最低能量构象的坐标、各候选能量和统一的力场口径。,"Sample up to 50 conformers and give the lowest-energy coordinates, all candidate energies and the common force field."
+L2Q24,active,P1,最多采样 50 个，保留的构象两两对齐后重原子 RMSD 都要超过 0.5 Å，附筛选前后记录。,Sample up to 50. Require pairwise aligned heavy-atom RMSD above 0.5 angstroms among retained conformers. Include before and after records.
+L2Q24,active,P2,按生成顺序扫描，保留第一个成功构象。之后仅当它和每个已保留构象都相差超过 0.5 Å 时才保留，返回保留的下标。,"Scan successful conformers in generation order. Keep the first, then keep a conformer only when its RMSD from every retained one exceeds 0.5 angstroms. Return the retained indices."
+L2Q26,active,P1,这次比较只考虑重原子，保持原子对应关系，允许平移和旋转。,"For this comparison use heavy atoms only, maintaining atom correspondence and allowing translations and rotations."
+L2Q27,active,P1,这次比较只考虑重原子，保持原子对应关系，允许平移和旋转。,"For this comparison use heavy atoms only, maintaining atom correspondence and allowing translations and rotations."
+L2Q28,active,P1,会传入 SMILES 和输出路径，请把结果写到该文件。,I will supply SMILES and an output path. Write the result to that file.
+L2Q29,active,P1,会传入 SMILES 和输出路径，请把结果写到该文件。,I will supply SMILES and an output path. Write the result to that file.
+L2Q30,active,P1,会传入 SMILES 和输出路径，请把结果写到该文件。,I will supply SMILES and an output path. Write the result to that file.
+L2Q31,active,P1,传入 SDF 路径，按文件顺序返回所有有效记录的 SMILES。,"Given an SDF path, return SMILES for all valid records in file order."
+L2Q32,active,P1,会传入单分子文件的路径，请返回读到的分子结构并说明表示格式。,I will supply the path to a single-molecule file. Return the parsed structure and identify its representation.
+L2Q33,active,P1,会传入单分子文件的路径，请返回读到的分子结构并说明表示格式。,I will supply the path to a single-molecule file. Return the parsed structure and identify its representation.
+L2Q35,active,P1,给我一个只含 C、N、O 和氢的单片段中性分子，重原子数在 4 到 8 之间。,"Give me one neutral, connected molecule containing only C, N, O and hydrogen with four to eight heavy atoms."
+L2Q36,active,P1,请附上优化后用来算能量的坐标和优化状态。,Include the optimization status and final coordinates used for the energy calculation.
+L2Q37,active,P1,只做一次改动。告诉我改了哪个位置，保留有效的单片段产物。若找不到可行改动，请说明。,Make a single edit. Identify the site and keep a valid connected product. Indicate when no feasible edit is found.
+L2Q38,active,P1,只做一次改动。告诉我改了哪个位置，保留有效的单片段产物。若找不到可行改动，请说明。,Make a single edit. Identify the site and keep a valid connected product. Indicate when no feasible edit is found.
+L2Q39,active,P1,我想交换两个不同元素所在的位置，保留其他原子和连接关系。没有有效且不同的产物时请标明。,Swap the positions of two different elements while keeping the remaining atoms and connectivity fixed. Indicate when there is no distinct valid product.
+L2Q40,active,P1,只做一次改动。告诉我改了哪个位置，保留有效的单片段产物。若找不到可行改动，请说明。,Make a single edit. Identify the site and keep a valid connected product. Indicate when no feasible edit is found.
+L2Q41,active,P1,只做一次改动。告诉我改了哪个位置，保留有效的单片段产物。若找不到可行改动，请说明。,Make a single edit. Identify the site and keep a valid connected product. Indicate when no feasible edit is found.
+L2Q42,active,P1,只做一次改动。告诉我改了哪个位置，保留有效的单片段产物。若找不到可行改动，请说明。,Make a single edit. Identify the site and keep a valid connected product. Indicate when no feasible edit is found.
+L2Q43,active,P1,只做一次改动。告诉我改了哪个位置，保留有效的单片段产物。若找不到可行改动，请说明。,Make a single edit. Identify the site and keep a valid connected product. Indicate when no feasible edit is found.
+L2Q44,active,P1,请保留本次实际尝试的次数，重复采到的字符串只展示一次。,Report the number of attempts in this run and show each sampled string only once.
+L2Q46,active,P1,还需要能读出每个原子对应的三维坐标，单位用 Å，注明是否补了氢。,I also need recoverable 3D coordinates in angstroms for each atom. Indicate whether hydrogens were added.
+L2Q47,active,P1,图上标明每条记录的输入下标，按输入顺序给出坐标，告诉我指纹和降维参数。,Label the points with input indices and give coordinates in input order. State your fingerprint and projection parameters.
+L2Q47,active,P2,改用半径 2、2048 位、无手性 Morgan 位指纹。PCA 前只按列中心化，不按方差缩放。,Use 2048-bit radius-2 Morgan fingerprints without chirality. Center each column before PCA without scaling by variance.
+L2Q48,active,P1,图上标明每条记录的输入下标，按输入顺序给出坐标，告诉我指纹和降维参数。,Label the points with input indices and give coordinates in input order. State your fingerprint and projection parameters.
+L2Q48,active,P2,我只有十几条记录。用半径 2、2048 位的 Morgan 位指纹，困惑度设为 3，随机种子用 42。,"I have only a dozen records. Use 2048-bit radius-2 Morgan bit fingerprints, perplexity 3 and random seed 42."
+L2Q49,active,P1,分成三个非空组，给出每组成员的输入下标和所用指纹。,Form three nonempty groups. Give each group’s input indices and identify the fingerprint used.
+L2Q49,active,P2,为方便复现，使用半径 2、2048 位的 Morgan 位指纹，按欧氏距离聚类，用随机种子 42 做 10 次初始化，取簇内平方和最小的一次。,"For reproducibility, use 2048-bit radius-2 Morgan bit fingerprints and Euclidean distance. Run ten initializations with random seed 42 and keep the one with the smallest within-cluster sum of squares."
+L2Q50,active,P1,用同一套结构指纹，说明类型和参数，保持输入顺序。,"Use one structural fingerprint definition throughout, report its type and parameters and keep input order."
+L2Q50,active,P2,我要与现有矩阵逐项比较。用半径 2、2048 位、无手性 Morgan 位指纹的 Tanimoto 相似度，重复记录不合并。,I need an entrywise comparison with an existing matrix. Use Tanimoto similarity on 2048-bit radius-2 Morgan bit fingerprints without chirality. Keep duplicate records separate.
+L2Q51,active,P1,请给出可以还原指纹的结果，并注明长度、编码方式和所用默认参数。,"Return a reconstructable fingerprint and document its length, encoding and defaults."
+L2Q52,active,P1,请给出可以还原指纹的结果，并注明长度、编码方式和所用默认参数。,"Return a reconstructable fingerprint and document its length, encoding and defaults."
+L2Q53,active,P1,请给出可以还原指纹的结果，并注明长度、编码方式和所用默认参数。,"Return a reconstructable fingerprint and document its length, encoding and defaults."
+L2Q54,active,P1,请给出可以还原指纹的结果，并注明长度、编码方式和所用默认参数。,"Return a reconstructable fingerprint and document its length, encoding and defaults."
+L2Q55,active,P1,按公共键数比较大小，给出一个最大解以及它在两个输入中的原子对应。,Measure size by common bond count. Give one maximum solution and the corresponding atoms in both inputs.
+L2Q56,active,P1,请标出核心上的连接点，以及每个输入在各连接点上对应的侧链。,Label the attachment sites on the core and identify the corresponding side chains of every input.
+L2Q57,active,P1,请在两幅图上用同一种颜色标出用于对齐的公共子结构。,Use the same color in both drawings to highlight the shared substructure used for alignment.
+L2Q58,active,P1,只保留最终片段，保留连接点标记，相同片段仅列一次。,"Keep terminal fragments only, retain attachment labels and list each distinct fragment once."
+L2Q59,active,P1,只保留最终片段，保留连接点标记，相同片段仅列一次。,"Keep terminal fragments only, retain attachment labels and list each distinct fragment once."
+L2Q60,active,P1,请附上每一步得到的结构，并说明多片段输入时保留哪个片段。,Include each intermediate structure and explain how you select the retained fragment in a multicomponent input.
+L2Q61,active,P1,我还需要能从图数据中还原元素、形式电荷和键级。,"I also need to recover elements, formal charges and bond orders from the graph data."
+L2Q62,active,P1,请沿用模板中已有的映射号，给出一组匹配下反应物和产物的原子对应。,Reuse existing template map numbers and show the atom correspondence for one reactant–product match.
+L2Q65,active,P1,核心上的 [*:1]、[*:2] 等分别对应各组，每组取一个同时连接，连接点按组内片段的首原子确定。,"Core sites [*:1], [*:2] and so on correspond to successive lists. Attach one choice per list simultaneously using each fragment’s first atom."
+L2Q66,active,P1,K 由我给出，请说明指纹定义，按相似度降序，边界并列任选。,"I will supply K. Specify the fingerprint, sort by decreasing similarity and break cutoff ties freely."
+L2Q66,active,P2,用半径 2、2048 位、无手性 Morgan 位指纹。分数相同按原库下标升序排。,Use 2048-bit radius-2 Morgan bit fingerprints without chirality. Break equal-score ties by ascending library index.
+L2Q67,active,P1,重复的库记录分别保留，每条列出所有不同匹配的原子下标，从 0 开始。,Keep repeated library records separate. List all distinct matches using zero-based atom indices per record.
+L2Q70,active,P1,请说明距离如何计算，阈值由我提供，按原顺序输出，非法项单独标记。,Describe the distance. I will supply the threshold. Preserve input order and flag invalid entries separately.
+L2Q70,active,P2,距离用 1 减去半径 2、2048 位 Morgan 位指纹的 Tanimoto 相似度。非法输入保留原位置并填空值。,Use one minus Tanimoto similarity of 2048-bit radius-2 Morgan fingerprints as distance. Keep invalid entries in place with null labels.
+L2Q71,active,P1,请给出可以还原指纹的结果，并注明长度、编码方式和所用默认参数。,"Return a reconstructable fingerprint and document its length, encoding and defaults."
+L3Q1,active,P1,我还会拿别的同类底物试用。请让模板能重复使用，并保留未参与变化的部分。,I will test other substrates of the same type. Make the template reusable and preserve regions outside the transformation.
+L3Q2,active,P1,我还会拿别的同类底物试用。请让模板能重复使用，并保留未参与变化的部分。,I will test other substrates of the same type. Make the template reusable and preserve regions outside the transformation.
+L3Q3,active,P1,我还会拿别的同类底物试用。请让模板能重复使用，并保留未参与变化的部分。,I will test other substrates of the same type. Make the template reusable and preserve regions outside the transformation.
+L3Q4,active,P1,只将一个芳环碳上的氢替换为硝基。给出产物 SMILES 和原环碳下标，位置任选。,Replace just one aromatic carbon-bound hydrogen by a nitro group. Return product SMILES and the original ring carbon index. Any such site is fine.
+L3Q5,active,P1,用 –SO₃H 替换一个芳环碳上的氢，给出产物 SMILES 和原环碳下标，位置任选。,Replace one aromatic carbon-bound hydrogen with –SO3H. Return product SMILES and the original ring carbon index. Any such site is fine.
+L3Q7,active,P1,输入只含一个伯醇位点，给出醛产物的结构。,The input has one primary alcohol site. Return the aldehyde structure.
+L3Q8,active,P1,我会提供只有一个目标官能团的简单底物，只做题中这一步，若有多个合理产物给一个即可。,I will supply a simple substrate with a single target group. Model only the requested step and return any one valid product.
+L3Q9,active,P1,我会提供只有一个目标官能团的简单底物，只做题中这一步，若有多个合理产物给一个即可。,I will supply a simple substrate with a single target group. Model only the requested step and return any one valid product.
+L3Q10,active,P1,我会提供只有一个目标官能团的简单底物，只做题中这一步，若有多个合理产物给一个即可。,I will supply a simple substrate with a single target group. Model only the requested step and return any one valid product.
+L3Q11,active,P1,我会提供只有一个目标官能团的简单底物，只做题中这一步，若有多个合理产物给一个即可。,I will supply a simple substrate with a single target group. Model only the requested step and return any one valid product.
+L3Q11,active,P2,我需要所有可能的直接消除产物。只看相邻碳上的脱水，不考虑重排和 E/Z 差异，按连接关系去重。,"I need all direct elimination products. Consider dehydration across adjacent carbons only, ignore rearrangements and E/Z differences and deduplicate by connectivity."
+L3Q12,active,P1,我会提供只有一个目标官能团的简单底物，只做题中这一步，若有多个合理产物给一个即可。,I will supply a simple substrate with a single target group. Model only the requested step and return any one valid product.
+L3Q13,active,P1,在一个烯键上做一次氯加成，只看产物连接关系。,"Consider one chlorine addition to an alkene, comparing product connectivity only."
+L3Q14,active,P1,我会提供只有一个目标官能团的简单底物，只做题中这一步，若有多个合理产物给一个即可。,I will supply a simple substrate with a single target group. Model only the requested step and return any one valid product.
+L3Q15,active,P1,我会提供只有一个目标官能团的简单底物，只做题中这一步，若有多个合理产物给一个即可。,I will supply a simple substrate with a single target group. Model only the requested step and return any one valid product.
+L3Q16,active,P1,我提供芳烃和氯代烷，给出一个有效的单取代产物。,I supply an arene and an alkyl chloride. Give one valid monosubstituted product.
+L3Q17,active,P1,我提供芳烃和酰氯，给出一个有效的单取代产物。,I supply an arene and an acyl chloride. Give one valid monosubstituted product.
+L3Q18,active,P1,传入醇和一个伯卤代烷，返回醚产物。,"Given an alcohol and a primary alkyl halide, return the ether product."
+L3Q19,active,P1,第一个输入是共轭二烯，第二个是亲二烯体，返回一种合理的环加成产物。,The first input is a conjugated diene and the second a dienophile. Return one valid cycloadduct.
+L3Q20,active,P1,我会给羧酸和醇，只要酯产物，无需返回模板。,"I supply a carboxylic acid and an alcohol. Return just the ester, without the template."
+L3Q21,active,P1,我会给羧酸和胺，只要酰胺产物，无需返回模板。,"I supply a carboxylic acid and an amine. Return just the amide, without the template."
+L3Q24,active,P1,反应物、产物各给一个 SMILES 列表，重复项计入化学计量。,Reactants and products are two SMILES lists. Repetition represents stoichiometric multiplicity.
+L3Q24,active,P2,请同时核对各元素和总形式电荷守恒，计入隐式氢，返回一个布尔值。,Check both elemental balance including implicit hydrogens and conservation of total formal charge. Return one Boolean.
+L3Q26,active,P1,只考察烷烃单氯取代，给出任一合法位置的产物即可。,Consider monochlorination of an alkane at any valid site.
+L3Q27,active,P1,只看芳环上的一次溴取代，任一合法位点均可。,Consider one aromatic bromine substitution at any valid position.
+L3Q27,active,P2,现在把所有不同位置的单溴代产物都列出来。对称位置只算一次。,Now list every distinct ring monobromination product. Count symmetry-equivalent positions only once.
+L3Q28,active,P1,我会提供羰基底物和亲核试剂，给出一次加成后的中性结构。,I supply a carbonyl substrate and a nucleophile. Return the neutral structure after one addition.
+L3Q29,active,P1,限定为卤代烷消去一分子卤化氢，给出一个合法烯烃。,Consider elimination of one hydrogen halide from a haloalkane. Give one valid alkene.
+L3Q33,active,P1,只变化未指定的四面体中心，保留已有构型，按结构去重。测试输入至多四个未指定中心。,Vary unassigned tetrahedral centers only. Preserve assigned stereochemistry and deduplicate structures. Inputs have at most four unassigned centers.
+L3Q35,active,P1,两个输入的四面体构型已完整指定，也可能是相同结构或连接方式不同。,Both inputs have fully specified tetrahedral stereochemistry. Identical structures and different connectivities are possible.
+L3Q36,active,P1,两个输入的四面体构型已完整指定，也可能是相同结构或连接方式不同。,Both inputs have fully specified tetrahedral stereochemistry. Identical structures and different connectivities are possible.
+L3Q38,active,P1,我要找两个不同的互变异构体。若只是同一结构的不同 SMILES，返回假。用 RDKit 默认互变异构规范化判断是否同族。,I need distinct tautomers. Return false for two SMILES of the same structure. Use RDKit default tautomer canonicalization to test whether they belong to the same family.
+L3Q40,active,P1,这次只允许一个局部变化，标出受影响的原子或键。若没有可行变化请说明。,Allow a single local change and identify the affected atoms or bonds. Indicate when no feasible change exists.
+L3Q40,active,P2,这次只允许替换一个重原子的元素，替换后为 C、N 或 O。保留所有重原子间的连接和键级。,"Change the element of just one heavy atom to C, N or O. Keep all heavy-atom connections and bond orders."
+L3Q41,active,P1,让一条非芳香键的键级只增减一级，保持连接不变，标出两个端点。无有效改动请说明。,Increase or decrease the order of one nonaromatic bond by one. Keep connectivity fixed and identify both endpoints. Flag when no valid edit exists.
+L3Q42,active,P1,保留环骨架和原连接点，仅将一条侧链换成另一条，标明新旧侧链和连接位置。,Preserve the ring scaffold and attachment site. Replace a single side chain and identify the original and replacement groups and the site.
+L3Q43,active,P1,这次只允许一个局部变化，标出受影响的原子或键。若没有可行变化请说明。,Allow a single local change and identify the affected atoms or bonds. Indicate when no feasible change exists.
+L3Q43,active,P2,只断开一个非芳香环上的单键，补足氢。要得到一个连通的开环结构。,Break one single bond in a nonaromatic ring and complete the hydrogens. Keep the ring-opened structure connected.
+L3Q49,active,P1,采用 RDKit 内置完整 PAINS 目录，未命中任何警报算通过。,Use the full built-in RDKit PAINS catalog. Pass only when no alerts match.
+L3Q50,active,P1,按 MW≤300、LogP≤3、HBD≤3、HBA≤3、旋转键≤3、TPSA≤60 同时判断。,"Require MW≤300, LogP≤3, HBD≤3, HBA≤3, rotatable bonds≤3 and TPSA≤60 together."
+L3Q53,active,P1,输入为反应 SMILES，请说明差异指纹的方向、特征和编码。,"Input is a reaction SMILES. Document the difference direction, features and encoding."
+L3Q54,active,P1,如果有多个可行位点，只处理一个，给出产物和处理的位置。,"If several sites qualify, change just one and give the product and chosen site."
+L3Q55,active,P1,如果有多个可行位点，只处理一个，给出产物和处理的位置。,"If several sites qualify, change just one and give the product and chosen site."
+L3Q56,active,P1,输入只有一条以单键连到环上的侧链，新骨架用 [*:1] 标明连接点。保留侧链及其原连接原子，标出新旧骨架上的连接位置。,The input has one side chain joined to a ring by a single bond. The new scaffold marks the attachment with [*:1]. Preserve the side chain and its original attachment atom. Identify the attachment sites on the old and new scaffolds.
+L3Q57,active,P1,只考虑切断一个非环单键就能分出共同核心和变化片段的情况。请标出连接点和变换方向。,Consider only pairs whose common core and changed fragment can be separated by cutting one non-ring single bond. Mark the attachment site and direction of change.
+L3Q57,active,P2,共同核心的重原子数要分别大于两个变化片段。找不到这样的变换时返回空列表。,The shared core must have more heavy atoms than either variable fragment. Return an empty list of transformations if none qualify.
+L3Q60,active,P1,我会提供两种反应物，各有一个目标位点。请给出一次转化的产物结构，区域异构体任选一个。,"I will supply two reactants, each with one target site. Give the product structure after one transformation. Any valid regioisomer is fine."
+L3Q61,active,P1,我会提供两种反应物，各有一个目标位点。请给出一次转化的产物结构，区域异构体任选一个。,"I will supply two reactants, each with one target site. Give the product structure after one transformation. Any valid regioisomer is fine."
+L3Q62,active,P1,我会提供两种反应物，各有一个目标位点。请给出一次转化的产物结构，区域异构体任选一个。,"I will supply two reactants, each with one target site. Give the product structure after one transformation. Any valid regioisomer is fine."
+L3Q64,active,P1,我会提供两种反应物，各有一个目标位点。请给出一次转化的产物结构，区域异构体任选一个。,"I will supply two reactants, each with one target site. Give the product structure after one transformation. Any valid regioisomer is fine."
+L3Q69,active,P1,Veber 用旋转键 ≤10 且 TPSA ≤140，Egan 用 TPSA ≤131.6 且 Crippen LogP ≤5.88。,Use at most 10 rotatable bonds and TPSA at most 140 for Veber. For Egan use TPSA at most 131.6 and Crippen LogP at most 5.88.
+L3Q70,active,P1,请注明药效团特征词典、指纹参数和相似度度量。,"Identify the pharmacophore feature dictionary, fingerprint parameters and similarity measure."
+L3Q70,active,P2,为了和旧结果比较，使用 RDKit 默认 Gobbi_Pharm2D 特征工厂，同时报告 Tanimoto 和 Dice。,"For comparison with previous results, use the default RDKit Gobbi_Pharm2D factory and report both Tanimoto and Dice."
+L3Q71,active,P1,尽量按 8 比 2 划分。同一骨架的分子放在一起，返回两边各自的原输入序号。,Aim for an 80/20 split. Keep molecules with the same scaffold together and report original indices for both sets.
+L3Q71,active,P2,把所有无环分子视作同一空骨架。训练和测试都必须非空，在不拆散骨架的前提下让测试比例最接近 20%。,Treat all acyclic molecules as one empty scaffold. Keep both sets nonempty and get the test fraction as close to 20% as possible without splitting a scaffold.
+L3Q72,active,P1,给出生成集和参照集。有效率按全部输入，唯一率按有效输入，新颖率按去重后的有效结构计算。,"I supply generated and reference sets. Use all inputs for validity, valid inputs for uniqueness and distinct valid structures for novelty."
+L4Q1,active,P1,选择一个带氢的芳香碳引入羟基，给出输入位点和产物。无可用位点请标明。,Introduce OH at any aromatic carbon bearing hydrogen. Give the input site and product. Flag when no site is available.
+L4Q2,active,P1,这里选甲酯，给出产物和它的平均分子量。,Use the methyl ester and return its structure and average molecular weight.
+L4Q3,active,P1,只乙酰化一个与碳相连的游离伯氨基，不动酰胺氮。给出产物。没有合适位点时请标明。,Acetylate one free primary amino group attached to carbon. Leave amide nitrogens unchanged. Give the product or flag that there is no eligible site.
+L4Q4,active,P1,若有多个可行位点，任选一个只做一次，附产物结构供核对。未命中请明确标记。,"If several sites qualify, choose one and apply the change once. Include the product structure for checking. Flag cases with no match."
+L4Q5,active,P1,请附上所选位点和产物。若有多个合理位置，展示一组即可。没有合适位置时请标明。,Include the selected sites and product. One valid choice of positions suffices. Flag inputs without suitable sites.
+L4Q6,active,P1,只将一个非芳香碳碳双键还原成单键，给出产物，无此双键时请标明。,Reduce just one nonaromatic carbon–carbon double bond to a single bond. Return the product or indicate no such bond.
+L4Q7,active,P1,把一个饱和碳上的醇羟基换成氯，附产物。没有这种位点时请标明。,Replace one alcoholic OH on a saturated carbon with chlorine. Include the product or flag that no such site exists.
+L4Q8,active,P1,若有多个可行位点，任选一个只做一次，附产物结构供核对。未命中请明确标记。,"If several sites qualify, choose one and apply the change once. Include the product structure for checking. Flag cases with no match."
+L4Q9,active,P1,有芳香环时，请保留优化前后的构象，注明力场和对应能量。,"For inputs with an aromatic ring, include the conformers before and after optimization, the force field and both energies."
+L4Q10,active,P1,在目标环上只打开一个单键，补足氢并保持产物连通。请指出断开的键。,"Open just one single bond in the target ring, complete the hydrogens and keep the product connected. Identify the broken bond."
+L4Q11,active,P1,按重原子数判断，保留环及连接环的骨架。若骨架为空请标明。,Count heavy atoms and retain the scaffold of rings and their linkers. Flag an empty scaffold.
+L4Q12,active,P1,挑一个非氧杂原子做替换，若没有能得到有效结构的位点请标明。,Choose a heteroatom other than oxygen. Indicate when no replacement site yields a valid structure.
+L4Q13,active,P1,同时返回原结构和镜像的异构 SMILES。没有立体中心时直接说明，不必给相似度。,"Include isomeric SMILES of the original and its mirror. If there is no stereocenter, say so and omit the similarity."
+L4Q13,active,P2,相似度用半径 2、2048 位、编码手性的 Morgan 位指纹和 Tanimoto 系数。,Use Tanimoto similarity of chirality-aware 2048-bit radius-2 Morgan bit fingerprints.
+L4Q14,active,P1,我需要在苯环上只引入一个甲基，给出产物和对应的 LogP。,I need a single methyl group introduced on a benzene ring. Give the product and its LogP.
+L4Q15,active,P1,目标是未取代的一级酰胺，只做一次转化。,Target a primary amide with no N-substituents. Apply one transformation.
+L4Q16,active,P1,请附上原分子的氮原子下标，从 0 开始。酰胺不算，找不到位点时标明。,Include the zero-based nitrogen index in the input. Exclude amides and indicate when no site qualifies.
+L4Q17,active,P1,分开标注羧酸和醇及各自的分子式。,Identify the carboxylic acid and alcohol separately with their respective formulas.
+L4Q18,active,P1,只还原一个炔键，停在烯烃，按平均分子量计算。,Reduce one triple bond to the alkene stage and use average molecular weight.
+L4Q19,active,P1,只考虑吡啶型芳香氮，一次处理一个位点。保留产物形式电荷，未命中请标明。,"Consider pyridine-like aromatic nitrogen only, one site at a time. Retain formal charges and flag no match."
+L4Q20,active,P1,只加一分子溴，给出一个产物及其分子式。,Add one equivalent of bromine and return one product with its formula.
+L4Q22,active,P1,我想要甲醚，若有多个醇羟基只选一个。,I want a methyl ether. Choose one alcohol site when there are several.
+L4Q23,active,P1,取代基都用溴，只替换同一个苯环上的两个氢。按结构去重，附产物列表。,"Use bromine for both substituents, replacing two hydrogens on the same benzene ring. List distinct product structures."
+L4Q24,active,P1,只考虑伯胺上的一次 N-甲基化。,Consider a single N-methylation of a primary amine.
+L4Q25,active,P1,若有多个可行位点，任选一个只做一次，附产物结构供核对。未命中请明确标记。,"If several sites qualify, choose one and apply the change once. Include the product structure for checking. Flag cases with no match."
+L4Q26,active,P1,若有多个可行位点，任选一个只做一次，附产物结构供核对。未命中请明确标记。,"If several sites qualify, choose one and apply the change once. Include the product structure for checking. Flag cases with no match."
+L4Q27,active,P1,这里把一个连在饱和碳上的卤素替换为羟基。,Replace one halogen on a saturated carbon with a hydroxyl group.
+L4Q28,active,P1,请附上所选位点和产物。若有多个合理位置，展示一组即可。没有合适位置时请标明。,Include the selected sites and product. One valid choice of positions suffices. Flag inputs without suitable sites.
+L4Q29,active,P1,目标是未取代的一级酰胺，只做一次转化。,Target a primary amide with no N-substituents. Apply one transformation.
+L4Q30,active,P1,羧酸按未解离形式计算，有多个腈基只处理一个。,Use the protonated carboxylic acid form and transform just one nitrile if several are present.
+L4Q31,active,P1,若有多个可行位点，任选一个只做一次，附产物结构供核对。未命中请明确标记。,"If several sites qualify, choose one and apply the change once. Include the product structure for checking. Flag cases with no match."
+L4Q32,active,P1,若有多个可行位点，任选一个只做一次，附产物结构供核对。未命中请明确标记。,"If several sites qualify, choose one and apply the change once. Include the product structure for checking. Flag cases with no match."
+L4Q33,active,P1,若有多个可行位点，任选一个只做一次，附产物结构供核对。未命中请明确标记。,"If several sites qualify, choose one and apply the change once. Include the product structure for checking. Flag cases with no match."
+L4Q34,active,P1,请附上所选位点和产物。若有多个合理位置，展示一组即可。没有合适位置时请标明。,Include the selected sites and product. One valid choice of positions suffices. Flag inputs without suitable sites.
+L4Q35,active,P1,"给定烯烃作为亲二烯体，二烯默认为 1,3-丁二烯，给一个合法产物即可。","Use the input alkene as the dienophile and 1,3-butadiene as the default diene. One valid product suffices."
+L4Q36,active,P1,只考虑吡啶型芳香氮，一次处理一个位点。保留产物形式电荷，未命中请标明。,"Consider pyridine-like aromatic nitrogen only, one site at a time. Retain formal charges and flag no match."
+L4Q37,active,P1,若有多个可行位点，任选一个只做一次，附产物结构供核对。未命中请明确标记。,"If several sites qualify, choose one and apply the change once. Include the product structure for checking. Flag cases with no match."
+L4Q38,active,P1,选择一个伯胺或仲胺位点做一次甲磺酰化。,Choose one primary or secondary amine site for a single methanesulfonylation.
+L4Q39,active,P1,目标是乙酸酯，只处理一个醇羟基。,Target an acetate ester at one alcohol site.
+L4Q40,active,P1,请附上所选位点和产物。若有多个合理位置，展示一组即可。没有合适位置时请标明。,Include the selected sites and product. One valid choice of positions suffices. Flag inputs without suitable sites.
+L4Q41,active,P1,若有多个可行位点，任选一个只做一次，附产物结构供核对。未命中请明确标记。,"If several sites qualify, choose one and apply the change once. Include the product structure for checking. Flag cases with no match."
+L4Q42,active,P1,只加一分子溴，给出一个产物及其分子式。,Add one equivalent of bromine and return one product with its formula.
+L4Q43,active,P1,若有多个可行位点，任选一个只做一次，附产物结构供核对。未命中请明确标记。,"If several sites qualify, choose one and apply the change once. Include the product structure for checking. Flag cases with no match."
+L4Q44,active,P1,请附上所选位点和产物。若有多个合理位置，展示一组即可。没有合适位置时请标明。,Include the selected sites and product. One valid choice of positions suffices. Flag inputs without suitable sites.
+L4Q45,active,P1,按水解拆成羧酸和醇，分别报告平均分子量。,Split by hydrolysis into the acid and alcohol and report average molecular weights separately.
+L4Q46,active,P1,这里指定氯，只替换一个醇羟基。,Use chlorine and replace a single alcohol hydroxyl group.
+L4Q47,active,P1,这里选乙酰化，伯胺或仲胺均可，只做一次。,Use one acetylation at a primary or secondary amine.
+L4Q48,active,P1,在目标环上只打开一个单键，补足氢并保持产物连通。请指出断开的键。,"Open just one single bond in the target ring, complete the hydrogens and keep the product connected. Identify the broken bond."
+L4Q49,active,P1,只考虑吡啶型芳香氮，一次处理一个位点。保留产物形式电荷，未命中请标明。,"Consider pyridine-like aromatic nitrogen only, one site at a time. Retain formal charges and flag no match."
+L4Q50,active,P1,保留已指定的构型。配对的两者都必须在枚举集中，不能和自身配对。每对只报一次，并注明相似度算法。,"Preserve assigned stereochemistry. Both partners must be in the enumerated set. Exclude self-pairs, report each pair once and state the similarity method."
+L4Q50,active,P2,相似度用半径 2、2048 位、编码手性的 Morgan 位指纹和 Tanimoto 系数。,Use Tanimoto similarity of chirality-aware 2048-bit radius-2 Morgan bit fingerprints.
+L4Q51,active,P1,按平均分子量选分支。分解后选重原子最多的终端片段，断点补氢，并列任选。生长时接一个苯基。给出分支和最终结构。,Branch by average molecular weight. On decomposition choose a terminal fragment with the most heavy atoms and cap cuts with H. Break ties freely. For growth attach one phenyl group. Report the branch and final structure.
+L4Q52,active,P1,每个输入至多改一次，不触发分支时保留原分子。把前后的 LogP 都给我。,Make at most one change per input and keep the original if neither condition applies. Give me both LogP values.
+L4Q53,active,P1,按 RDKit 的 PAINS 目录检查，跳过无效项，不足三个就全部返回，并列任选。,"Use the RDKit PAINS catalog, skip invalid entries, return all if fewer than three qualify and break ties freely."
+L4Q54,active,P1,给我每轮的候选、指标和取舍记录。最多试 30 轮，遇到原定停止条件就提前停止，没达到目标要说明。,"Show the candidates, measurements and decisions for each round. Stop at the original stopping condition or after 30 rounds, whichever comes first. Indicate an unmet goal."
+L4Q55,active,P1,每轮改一条侧链，记录候选和 QED。连续两轮未严格超过此前最佳值就停，最多 30 轮。母体也参与最佳值比较。,"Replace one side chain per round and log each candidate and QED. Stop after two consecutive rounds without strictly improving the best so far, or after 30 rounds. Include the starting molecule among contenders."
+L4Q56,active,P1,这里的改善指违反 Lipinski 规则的条数严格减少。没有改善就保留上一轮的分子。,Improvement means a strict decrease in the number of Lipinski violations. Otherwise keep the previous molecule.
+L4Q57,active,P1,给我每轮的候选、指标和取舍记录。最多试 30 轮，遇到原定停止条件就提前停止，没达到目标要说明。,"Show the candidates, measurements and decisions for each round. Stop at the original stopping condition or after 30 rounds, whichever comes first. Indicate an unmet goal."
+L4Q57,active,P2,只允许用甲基、氯或溴替换环上氢。按平均分子量判断，包含两个端点。记录失败尝试和回退后的结构。,"Replace ring hydrogens only with methyl, chlorine or bromine. Use average molecular weight and include both endpoints. Record rejected attempts and the structure after backtracking."
+L4Q58,active,P1,给定带 BRICS 标记的片段和目标分子，请说明相似度定义，并列时任选一个。,I supply BRICS-labeled fragments and a target molecule. Identify the similarity measure and choose any tied best match.
+L4Q58,active,P2,按半径 2、2048 位 Morgan 位指纹的 Tanimoto 相似度排，两个片段必须来自不同输入记录。,Rank by Tanimoto similarity on 2048-bit radius-2 Morgan fingerprints. Use two distinct input records for each join.
+L4Q59,active,P1,只允许去空格和补缺失的圆括号。请把原本合法、修复成功、仍然失败的数量分开。,"Only remove spaces and insert missing parentheses. Report initially valid, repaired and still invalid counts separately."
+L4Q60,active,P1,每条模板都作用于最初的输入。按模板分别记录成功产物和未命中情况。,Apply each template to the original input. Record products and nonmatches by template.
+L4Q61,active,P1,请保留两个侧链各自原本用于连接的原子。给出交换前后的侧链和相似度定义。,Keep each side chain’s original attachment atom. Show the side chains before and after exchange and define the similarity measure.
+L4Q61,active,P2,改用半径 2、2048 位、无手性 Morgan 位指纹。按提供骨架的输入顺序给出两个结果。,Use 2048-bit radius-2 Morgan bit fingerprints without chirality. Order the two results by scaffold donor input order.
+L4Q62,active,P1,请给出所用相似度定义和最大值对应的输入下标，只选不同记录，并列任选一对。,Identify the similarity measure and the input indices for the maximum. Use distinct records and choose any tied pair.
+L4Q62,active,P2,采用半径 2、2048 位 Morgan 位指纹的 Tanimoto 相似度。MCS 按公共键数最大化。,Use Tanimoto similarity of 2048-bit radius-2 Morgan fingerprints. Maximize common bond count for the MCS.
+L4Q63,active,P1,同一个分子的不同 SMILES 只留一条，但请保留不同的立体异构体。,"Keep one record per molecule across different SMILES spellings, but retain distinct stereoisomers."
+L4Q63,active,P2,输出列名用 SMILES、MW、LogP、TPSA、QED。QED 并列顺序不限，没有有效记录时也保留表头。,"Use the column names SMILES, MW, LogP, TPSA and QED. Ties in QED may be in any order. Keep the header even if there are no valid records."
+L4Q64,active,P1,程序会收到完整的 SDF 文件文本。把导出结果作为可序列化的分组表返回，附每组原记录下标、标准化结构、QED 和代表。,"The program receives the complete SDF file as text. Return the export as a serializable group table with original indices, standardized structures, QED values and representatives."
+L4Q64,active,P2,去盐时按 RDKit LargestFragmentChooser 默认规则保留一个片段，取标准互变异构体，再用半径 2、2048 位的 Morgan 位指纹聚类。,Use the default RDKit LargestFragmentChooser to retain one fragment. Canonicalize its tautomer and cluster with 2048-bit radius-2 Morgan bit fingerprints.
+L4Q65,active,P1,每轮只替换一个碳上的氢，枚举所有不同产物，按 QED 选最优，并列任选。第三轮卤素用 F、Cl、Br。,"In each round replace one carbon-bound hydrogen. Enumerate all distinct products and select a highest-QED one, breaking ties freely. Round three uses F, Cl and Br."
+L4Q66,active,P1,从库中任选一个片段起步，再拼接三次。给出每步结构及分子量，并把起点标在曲线上。,Start from any library fragment and make three further joins. Give the structures and molecular weights at each step and mark the starting value on the plot.
+L4Q68,active,P1,能量请用 kcal/mol。公共子结构若有并列，任选一个并标明在两个输入中的对应位置。,"Use kcal/mol for energies. If several common substructures tie, choose one and mark its positions in both inputs."
+L4Q69,active,P1,只在带氢的芳香碳上考察甲基、羟基、氨基、氟、氯、甲氧基和羧基，去重后再筛选，并列任选。,"Consider methyl, hydroxyl, amino, fluoro, chloro, methoxy and carboxyl only at aromatic carbons bearing hydrogen. Deduplicate before screening and break ties freely."
+L4Q70,active,P1,Veber 用旋转键 ≤10 和 TPSA ≤140。每个输入记录计一次，三个标签只表示通过规则的数量。,For Veber require at most 10 rotatable bonds and TPSA at most 140. Count each input record once. The three labels reflect only the number of rules passed.
+L4Q71,active,P1,先确定前十名再查警报，不递补。请说明指纹和目录，并列任选。,"Take the top ten before checking alerts, with no backfilling. Identify the fingerprints and catalogs. Any cutoff tie is fine."
+L4Q71,active,P2,使用半径 2、2048 位 Morgan 位指纹和 RDKit 完整 PAINS、Brenk 目录。相似度并列按原库顺序。,Use 2048-bit radius-2 Morgan fingerprints with the full RDKit PAINS and Brenk catalogs. Break similarity ties in library order.
+L4Q72,active,P1,骨架上的三个编号位置依次对应三组，每组取一个，按结构去重，不足五个全返，并列任选。,"Match the three numbered sites to the three lists in order. Choose one per list, deduplicate structures, return all if fewer than five qualify and break ties freely."
+L4Q73,active,P1,每个簇单列最大公共子结构。骨架频数另外按簇内不同的 Murcko 骨架统计，无环分子单列。,"Report the maximum common substructure separately for each cluster. For frequencies, count distinct Murcko scaffolds within the cluster and group acyclic molecules separately."
+L4Q73,active,P2,用 1 减去半径 2、2048 位 Morgan 位指纹的 Tanimoto 相似度作距离，Butina 距离阈值为 0.7。每簇附成员下标。,Use one minus Tanimoto similarity of 2048-bit radius-2 Morgan fingerprints as distance and 0.7 as the Butina distance cutoff. Include the member indices per cluster.
+L4Q74,active,P1,按题中顺序逐级筛选，标明所用阈值和目录，每一级只统计上一步保留且本次通过的记录。,Filter in the given order. State thresholds and catalogs. Count only records passing the current and all previous steps.
+L4Q75,active,P1,重复命中按库记录计数，说明子结构查询表示和 SA 版本，并列任选。,Count repeated library entries separately. State the query representation and SA version. Any cutoff tie is fine.
+L5Q1,active,P1,候选不能是已有输入。请指出每个候选对应的至少一个达标参照分子及其相似度，注明度量。,"Exclude the original inputs. For each candidate identify at least one qualifying reference molecule and its similarity, stating the measure."
+L5Q1,active,P2,用半径 2、2048 位 Morgan 位指纹的 Tanimoto 相似度。至少给出一个与任一参照严格超过 0.7 的新结构。,Use Tanimoto similarity of 2048-bit radius-2 Morgan fingerprints. Give at least one new structure with similarity strictly above 0.7 to a reference.
+L5Q3,active,P1,请标出保留的部分和每个候选相对母体的改动，相同结构只展示一次。,Mark the retained region and each candidate’s changes from its parent. Show each distinct structure once.
+L5Q4,active,P1,我会给一个二维 SMARTS 条件，请生成至少一个满足条件的有效分子，说明生成范围。,I will give a 2D SMARTS pattern. Generate at least one valid matching molecule and describe the scope of generation.
+L5Q5,active,P1,这次要找所有输入共有的、按键数最大的连通子结构，并列时任选一个。,Find a connected substructure common to all inputs that maximizes bond count. Choose any tied maximum.
+L5Q6,active,P1,母片段与各库片段各有一个 [*:1]。去掉两个标记后用单键相连。至少给一个不同产物，并标出所用库下标。,Each fragment has one [*:1]. Remove both markers and join their neighbors with a single bond. Give at least one distinct product and identify the library index used.
+L5Q7,active,P1,只考虑单环烷烃与开链单烯之间的转换。保留碳数，返回一个连通结构和分子式。,Consider only conversions between a monocyclic cycloalkane and an acyclic monoalkene. Preserve carbon count. Return one connected structure and its formula.
+L5Q8,active,P1,还请列出各构型尝试和保留的构象数，标出没能生成三维构象的情形。,Also list attempted and retained conformer counts per configuration and flag cases where no 3D conformer could be generated.
+L5Q10,active,P1,请从我提供的候选池中选出与任一输入的结构相似度至少为 0.6 的分子。去掉原有分子和重复结构，说明采用的相似度定义。,Select molecules from the supplied candidate pool with structural similarity of at least 0.6 to any input. Exclude the original molecules and duplicate structures and specify the similarity measure.
+L5Q10,active,P2,用半径 2、2048 位、无手性 Morgan 位指纹的 Tanimoto 相似度。原有分子和重复项按结构判定。,Use Tanimoto similarity of 2048-bit radius-2 Morgan bit fingerprints without chirality. Identify existing and duplicate molecules by structure.
+L5Q11,active,P1,四项都不能违规，刚好等于上限也算通过。,Require all four criteria to pass. Values at the upper limits qualify.
+L5Q15,active,P1,请返回所有满足条件的输入分子，顺序不限。,Return all qualifying input molecules in any order.
+L5Q15,active,P2,旋转键按 RDKit 的 Strict 定义计算，重复输入保留次数，返回 SMILES 列表。,Use the RDKit Strict definition of rotatable bonds. Preserve duplicates and return a list of SMILES.
+L5Q17,active,P1,请移除命中 RDKit PAINS 目录中任一警报的整条分子记录，剩下的结构保持原样。,Remove each entire molecule record matching any alert in the RDKit PAINS catalog. Leave the remaining structures unchanged.
+L5Q19,active,P1,这里按 MW≤400、1≤LogP≤5、HBD≤3、HBA≤7、TPSA≤90、旋转键≤8 同时筛选。,"For this screen require MW≤400, 1≤LogP≤5, HBD≤3, HBA≤7, TPSA≤90 and rotatable bonds≤8 together."
+L5Q20,active,P1,请同时满足 MW≤300、LogP≤3、HBD≤3、HBA≤3、旋转键≤3、TPSA≤60。,"Require MW≤300, LogP≤3, HBD≤3, HBA≤3, rotatable bonds≤3 and TPSA≤60 together."
+L5Q21,active,P1,输入带环。保留原 Murcko 骨架，只修改侧链。给出至少一个不同且连通的衍生物，注明改动。,The input contains a ring. Preserve its Murcko scaffold and edit side chains only. Give at least one distinct connected derivative and identify the change.
+L5Q21,active,P2,我需要 TPSA 至少提高 15 Å²，同时平均分子量增加不超过 40 Da。,Increase TPSA by at least 15 square angstroms while increasing average molecular weight by at most 40 Da.
+L5Q22,active,P1,输入带环。保留原 Murcko 骨架，只修改侧链。给出至少一个不同且连通的衍生物，注明改动。,The input contains a ring. Preserve its Murcko scaffold and edit side chains only. Give at least one distinct connected derivative and identify the change.
+L5Q23,active,P1,请标出保留的骨架或侧链、改动位置，以及改动前后题中涉及的性质值。没有找到合格结果时请说明。,"Identify the retained scaffold or side chains, the modified sites and the relevant property values before and after editing. Flag when no qualifying result is found."
+L5Q23,active,P2,这次保留母体的 Murcko 骨架，只改侧链。按 Crippen LogP 判断，2 和 3 都算达标。,Preserve the parent Murcko scaffold and edit only side chains. Use Crippen LogP and count both 2 and 3 as qualifying.
+L5Q24,active,P1,我会提供 TPSA 不低于 100 Å² 的带环分子。只改侧链，保留 Murcko 骨架，附改动和前后数值。,I will supply a cyclic molecule with TPSA at least 100 square angstroms. Modify side chains only. Retain the Murcko scaffold and report the edit and both values.
+L5Q26,active,P1,保留母体的 Murcko 骨架，同时减少重原子数和平均分子量。附修改位置和前后数值。,Keep the parent Murcko scaffold. Reduce both heavy atom count and average molecular weight. Report the site and both sets of measurements.
+L5Q27,active,P1,保留母体的 Murcko 骨架，增加重原子数，仍要满足 QED > 0.5。附改动位置和前后数值。,Preserve the parent Murcko scaffold and increase heavy atom count while keeping QED above 0.5. Report the site and before and after values.
+L5Q28,active,P1,输入带环。保留原 Murcko 骨架，只修改侧链。给出至少一个不同且连通的衍生物，注明改动。,The input contains a ring. Preserve its Murcko scaffold and edit side chains only. Give at least one distinct connected derivative and identify the change.
+L5Q28,active,P2,保留至少一个侧链重原子，并保证最终分子量不超过母体。,Keep at least one heavy atom outside the scaffold and do not exceed the parent molecular weight.
+L5Q29,active,P1,请标出保留的骨架或侧链、改动位置，以及改动前后题中涉及的性质值。没有找到合格结果时请说明。,"Identify the retained scaffold or side chains, the modified sites and the relevant property values before and after editing. Flag when no qualifying result is found."
+L5Q29,active,P2,保留原侧链及其连接原子，换成不同的杂环。用半径 2、2048 位 Morgan 位指纹的 Tanimoto 相似度。,Keep the original side chain and its attachment atom and use a different heterocycle. Use Tanimoto similarity on 2048-bit radius-2 Morgan bit fingerprints.
+L5Q30,active,P1,在带氢的芳香碳上做一次取代，给出至少两种不同结构。标出位点和取代基，比较它们与母体的 Crippen LogP。,Make one substitution at a hydrogen-bearing aromatic carbon. Give at least two distinct structures. Identify the sites and groups and compare their Crippen LogP values with the parent.
+L5Q31,active,P1,请让图上的分子和输入序号一一对应，方便我查回原始记录。,Link each molecule in the plot to its input index so I can trace it back to the original record.
+L5Q32,active,P1,我偏好更高的 QED 和更低的 TPSA。请说明取舍规则，并列出入选分子的两项数值。,I prefer higher QED and lower TPSA. Describe your trade-off and give both values for each selected molecule.
+L5Q32,active,P2,这次按 QED − (TPSA / 200) 降序排列。并列任选，不足五个全部返回。,"For this comparison rank by QED − (TPSA / 200), highest first. Break ties freely and return all when fewer than five are available."
+L5Q33,active,P1,LogP 取 0 到 5，含两端。平均分子量严格低于 500。,Require LogP from 0 to 5 inclusive and average molecular weight strictly below 500.
+L5Q34,active,P1,TPSA 低于 120 是硬条件。对达标分子，同时最小化 LogP 与 2 的绝对差和 TPSA，列出全部非支配解。,Require TPSA below 120. Among qualifying molecules minimize both the absolute deviation of LogP from 2 and TPSA. Return all nondominated solutions.
+L5Q36,active,P1,以所选分子两两距离的最小值衡量多样性。用半径 2、2048 位 Morgan 指纹的 Tanimoto 距离。输入最多 14 个不同分子，不足 10 个全选，并列任选。,Maximize the minimum pairwise Tanimoto distance using 2048-bit radius-2 Morgan fingerprints. There are at most 14 distinct input molecules. Take all if fewer than ten are available and break ties freely.
+L5Q37,active,P1,请保留原来的分组和代表，补充每组成员和代表的输入下标，从 0 开始，并说明如何分组以便我复核。,Keep the original groups and representatives. Include zero-based input indices of members and representatives and describe the clustering so I can verify it.
+L5Q37,active,P2,现在按结构相似性分成三个非空组，每条输入恰好归入一组。最高 QED 并列时任选其一。相同输入重复运行要得到同样的划分。,"Now use structural similarity to form three nonempty groups, assigning each input exactly once. Any tied maximum QED is fine. Repeated runs on the same input should reproduce the partition."
+L5Q38,active,P1,用不同 Murcko 骨架数除以有效输入数。重复输入计入分母，无环结构归为一个空骨架类别。,Divide distinct Murcko scaffold count by valid input count. Include duplicates in the denominator and group acyclic structures into one empty scaffold category.
+L5Q39,active,P1,每个候选都要和输入中其余每个分子分别比较。没有合格项就返回空列表。,Compare each candidate individually with every other input molecule. Return an empty list if none qualify.
+L5Q39,active,P2,用半径 2、2048 位 Morgan 位指纹的 Tanimoto 相似度。要求 MW≤500、LogP≤5、HBD≤5、HBA≤10 全部成立。,"Use Tanimoto similarity on 2048-bit radius-2 Morgan bit fingerprints. Require MW≤500, LogP≤5, HBD≤5 and HBA≤10 together."
+L5Q40,active,P1,请让图上的分子和输入序号一一对应，方便我查回原始记录。,Link each molecule in the plot to its input index so I can trace it back to the original record.
+L5Q41,active,P1,请标出保留的部分和每个候选相对母体的改动，相同结构只展示一次。,Mark the retained region and each candidate’s changes from its parent. Show each distinct structure once.
+L5Q42,active,P1,我想让 LogP 尽可能接近 2。请列出生成集和 PAINS 筛选结果，从留下的候选里选最接近的一个。,I want LogP as close to 2 as possible. Show the generated set and PAINS results and choose a closest survivor.
+L5Q42,active,P2,每个片段都尝试把一个碳上的氢换成甲基、氨基、羟基或氟。枚举去重，用 RDKit PAINS 目录和 Crippen LogP。,"For every fragment replace one carbon-bound hydrogen with methyl, amino, hydroxyl or fluorine. Enumerate distinct products using the RDKit PAINS catalog and Crippen LogP."
+L5Q43,active,P1,输入是单环烷醇。生成环大小不同于母体的单环构造异构体，至少包含一种醇和一种环醚。按结构去重，附每个候选的环大小、分子式和 TPSA。,"The input is a cycloalkanol with one ring. Generate distinct monocyclic constitutional isomers with ring sizes different from the parent. Include at least one alcohol and one cyclic ether. Give the ring size, formula and TPSA of each."
+L5Q44,active,P1,在碳上做一次卤代。给出位点、去重后的生成集及平均分子量筛选结果。对通过者报告 RDKit Contrib SA Score。,"Make one halogen substitution on carbon. Give sites, distinct products and the average molecular weight screening result. Report the RDKit Contrib SA Score for survivors."
+L5Q45,active,P1,给出至少两个不同的侧链修饰，保留原骨架，列出每项改动和 QED。把每个通过者与输入骨架比较，说明相似度口径。,Give at least two distinct side-chain variants retaining the scaffold. List each edit and QED. Compare each survivor to the input scaffold and identify the similarity definition.
+L5Q46,active,P1,公共子结构至少含一个键。至少生成一个不在输入中的候选。保留逐个尝试的初始坐标、优化步数上限、返回码和收敛构象的末态坐标，显式补氢。,"Use a shared substructure containing a bond. Generate at least one candidate absent from the input. Include explicit hydrogens and record initial coordinates, iteration limit, return code and final coordinates for converged attempts."
+L5Q47,active,P1,保留给定片段，以单键连接另一个片段。给出拼接来源、去重后的生成集和筛选结果，按 Crippen LogP 判断，包含两端。,"Keep the supplied fragment and join another fragment by a single bond. List both sources, distinct products and survivors. Use Crippen LogP with both endpoints included."
+L5Q48,active,P1,我会给出药效团名称及对应的二维模式。请记录生成的候选集，只在该集合内筛选和排名，不足三个全返。,I will give a pharmacophore name and its 2D pattern. Record your generated candidates and filter and rank within that set. Return all qualifiers if fewer than three.
+L5Q49,active,P1,请保留每个通过筛选的分子的组别，说明选择代表的原则，并标出代表。,Retain the group assignment for each molecule passing the filter. State the selection principle and mark each representative.
+L5Q49,active,P2,先要求 Lipinski 四项全部通过，再按结构相似性分为三个非空组。每组取 QED 最高者，并列任选。,"Require all four Lipinski criteria, then make three nonempty groups by structural similarity. Pick a highest-QED member per group, breaking ties freely."
+L5Q51,active,P1,请说明距离度量、起点和每步选中的输入下标。并列时任选，分子数不足时全部返回。,"Give the distance measure, starting point and input indices in selection order. Break ties freely and return all when the input is too small."
+L5Q51,active,P2,从第一个输入开始。距离采用 1 减去半径 2、2048 位 Morgan 位指纹的 Tanimoto 相似度。,Start at the first input. Use one minus Tanimoto similarity on 2048-bit radius-2 Morgan bit fingerprints as distance.
+L5Q52,active,P1,只用两个不同输入的 BRICS 终端片段各一个，枚举一次拼接后不含连接点的有效产物。注明片段和来源，去重并移除原输入，再给出 QED。,"Join two terminal BRICS fragments, one from each of two different inputs. Enumerate valid products without attachment markers after one join. Identify fragments and sources, deduplicate, exclude original inputs and report QED."
+L5Q53,active,P1,输入只有一个带侧链的环。尝试至少两种不同的新环，保留侧链和它的连接原子，给出新旧环及每项性质的变化。,The input has one ring and one side chain. Try at least two different replacement rings. Keep the side chain and its attachment atom and report the old and new rings and changes in each property.
+L5Q54,active,P1,我会另给一批待预测的分子。请保持输入顺序，为每个新分子单独返回预测值，说明你如何验证模型。,I will provide a separate set of new molecules. Return individual predictions in input order and explain how you validated the model.
+L5Q55,active,P1,精度用测试集分类准确率表示。请标出训练和测试记录的原始下标，并列出每条测试记录的真实标签和预测标签。,Use classification accuracy on a held-out test set. Give the original training and test indices and list the true and predicted label for every test record.
+L5Q55,active,P2,这次按 Murcko 骨架划分，测试集尽量占 20%。同一骨架只能出现在一边，测试记录不能参与拟合。,Split by Murcko scaffold and aim for 20% test records. Keep each scaffold on one side only and exclude test records from fitting.
+L5Q56,active,P1,给出与分子顺序一致的活性值。请说明如何认定匹配分子对，按活性差绝对值选最大，并列任选一对。,Activities follow molecule order. State your matched-pair criteria and maximize absolute activity difference. Pick any tied pair.
+L5Q56,active,P2,只考虑切断一个非环单键、共同核心比各自变化片段大的分子对，大小按重原子数计算。按输入下标由小到大报告带符号的活性差（后者减前者）。,"Use a single non-ring single bond cut with a shared core larger than either variable fragment by heavy atom count. In ascending input index order, report signed activity change as later minus earlier."
+L5Q57,active,P1,请分别说明相似、多样和覆盖度的定义，附候选及与已知活性物的对应关系。,"Define similarity, diversity and coverage. Include the candidates and their relationship to the known actives."
+L5Q57,active,P2,用半径 2、2048 位 Morgan 指纹的 Tanimoto 相似度。候选与至少一个已知物相似度达到 0.6。覆盖度为有达标候选的已知物比例，多样性为候选两两距离的平均值。,"Use Tanimoto similarity of radius-2, 2048-bit Morgan fingerprints. Each candidate must reach 0.6 against an active. Coverage is the fraction of actives with a qualifying candidate. Diversity is mean pairwise candidate distance."
+L5Q58,active,P1,我希望提高 QED、降低 SA Score，让 LogP 接近 2。最多进化 10 代，报告初始种群和末代种群中的非支配解及三项指标。,"Increase QED, decrease SA Score and bring LogP closer to 2. Run for at most ten generations. Report nondominated solutions and all three measurements for both the initial and final populations."
+L5Q59,active,P1,请列出各阶段保留的分子及数量，说明相似度、筛选规则和排序依据。边界并列任选。,"List the molecules retained at each stage and their counts. Document similarity, filters and ranking criteria. Any cutoff tie is fine."
+L5Q59,active,P2,我会给查询分子和一份带阈值的筛选规则表。保留与查询分子 Tanimoto 相似度至少 0.5 且通过全部规则的分子，按 QED 降序取前十。并列任选，不足十个全返。,"I will supply a query molecule and a screening rule table with thresholds. Keep molecules with Tanimoto similarity to the query of at least 0.5 that pass every rule. Take the ten highest QED scores, breaking ties freely and returning all if fewer qualify."
+L5Q60,active,P1,逐级报告保留数量，给出最终选择的先后顺序。合格候选不足 50 个时全部保留。,Give the number retained at each stage and the final selection order. Keep all eligible candidates if fewer than 50 remain.
+L5Q60,active,P2,用片段首原子连接同序的带编号位点。产物按规范 SMILES 去重排序，从首项开始 MaxMin。用半径 2、2048 位 Morgan 位指纹的 Tanimoto 距离。,"Attach each fragment by its first atom to the corresponding numbered site. Deduplicate and sort by canonical SMILES. Start MaxMin at the first survivor and use Tanimoto distance on radius-2, 2048-bit Morgan fingerprints."
+L5Q61,active,P1,请列出各阶段保留的分子及数量，说明相似度、筛选规则和排序依据。边界并列任选。,"List the molecules retained at each stage and their counts. Document similarity, filters and ranking criteria. Any cutoff tie is fine."
+L5Q61,active,P2,我会提供查询分子、候选库和筛选规则表。按与查询分子的 Tanimoto 相似度取前 100 个，不足时全取。按表逐级筛选后聚类，逐簇选 QED 最高者，并列任选。,"I will supply a query molecule, candidate library and screening rule table. Take the top 100 by Tanimoto similarity to the query or all if fewer are available. Apply the filters in table order, cluster the survivors and choose a highest-QED member per cluster. Break ties freely."
+L5Q62,active,P1,有效率以全部输入为分母，唯一率以有效输入为分母，新颖率按去重后的有效结构对照参考集。请说明内部多样性的计算口径。,"Use all inputs for validity, valid inputs for uniqueness and distinct valid structures against the reference set for novelty. State the internal diversity convention."
+L5Q62,active,P2,计算内部多样性和性质分布时只用去重后的有效结构。多样性取不同结构两两之间的平均 Tanimoto 距离，指纹用半径 2、2048 位 Morgan 位指纹。,"For internal diversity and property distributions use unique valid structures only. Average pairwise Tanimoto distances over distinct structures using radius-2, 2048-bit Morgan bit fingerprints."
+L5Q63,active,P1,请列明训练和测试记录的原始下标，保留每条测试记录的预测值。测试集不能参与训练或调参。,List the original training and test indices and retain per-test predictions. Keep test data out of fitting and tuning.
+L5Q64,active,P1,请给出距离定义及由训练集确定的边界，逐个列出新分子的距离和判断。,"Report the distance definition and boundary derived from training data, then list each new molecule’s distance and decision."
+L5Q64,active,P2,距离用 1 减去二进制指纹的 Tanimoto 相似度。边界取训练集中留一最近邻距离的最大值。新样本的最近距离等于边界也算域内。,Use one minus binary Tanimoto similarity. Use the maximum leave-one-out nearest-neighbor distance in training as the boundary. Count new samples at the boundary as inside.

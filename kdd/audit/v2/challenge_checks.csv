@@ -1,0 +1,48 @@
+task_id,stage,probe,expected,actual,reason
+L1Q1,P1,exact mass,pass,pass,convention=exact
+L1Q1,P2,exact mass,fail,fail,explicit convention ignored
+L1Q23,P1,formal charge at any site,pass,pass,convention=site
+L1Q23,P2,formal charge at any site,fail,fail,explicit convention ignored
+L2Q1,P1,declared Morgan radius 3,pass,pass,convention=Morgan-r3-2048-chiral0
+L2Q1,P2,declared Morgan radius 3,fail,fail,explicit parameters ignored
+L3Q11,P1,one valid elimination,pass,pass,permitted product
+L3Q11,P2,one valid elimination,fail,fail,complete positional isomer set
+L5Q38,P0,Simpson scaffold diversity,pass,pass,convention=simpson
+L5Q38,P1,Simpson scaffold diversity,fail,fail,distinct scaffolds divided by valid records
+L1Q52,P1,other maximal component,pass,pass,maximal carbon-containing fragment
+L1Q52,P2,all ties in another notation,pass,pass,all maximal fragments without duplicates
+L1Q52,P2,omitted tie,fail,fail,all maximal fragments without duplicates
+L1Q52,P2,duplicate in place of tie,fail,fail,all maximal fragments without duplicates
+L2Q1,P2,radius 3 value labeled radius 2,fail,fail,value contradicts supported conventions
+L2Q1,P2,radius 2 value,pass,pass,convention=Morgan-r2-2048-chiral0
+L2Q8,P2,adjacent methyls,pass,pass,molecular multiset
+L2Q8,P2,nonadjacent methyls,fail,fail,molecular multiset
+L2Q58,P1,reordered labeled fragments,pass,pass,BRICS fragments including attachment labels
+L2Q58,P1,duplicate fragment,fail,fail,wrong terminal fragments or multiplicity
+L2Q58,P1,wrong attachment label,fail,fail,wrong terminal fragments or multiplicity
+L2Q70,P2,renumbered partition,pass,pass,same partition up to relabeling
+L2Q70,P2,wrong null mask,fail,fail,expected null label
+L2Q70,P2,split identical molecules,fail,fail,incorrect Butina partition
+L2Q70,P2,collapsed clusters,fail,fail,incorrect Butina partition
+L3Q7,P1,alternate aldehyde SMILES,pass,pass,permitted product
+L3Q7,P1,oxidation beyond aldehyde,fail,fail,permitted product
+L3Q11,P2,one E/Z form per connectivity,pass,pass,complete positional isomer set
+L3Q11,P2,double counted E/Z,fail,fail,complete positional isomer set
+L3Q13,P1,one stereoisomer of requested connectivity,pass,pass,permitted product
+L3Q24,P1,charge convention unspecified,unverified,unverified,element balance alone does not verify charge conservation
+L3Q24,P2,charge not conserved,fail,fail,contradicts specified result
+L3Q38,P0,same tautomer family,unverified,unverified,same tautomer family versus two distinct forms
+L3Q38,P1,same structure excluded,fail,fail,same structure excluded
+L4Q1,P0,alternate product field,pass,pass,product and property independently checked
+L4Q1,P0,conflicting product fields,fail,fail,conflicting product fields
+L4Q1,P0,incorrect property,fail,fail,property inconsistent with product
+L4Q1,P1,site unavailable,unverified,unverified,missing selected site
+L4Q1,P1,symmetry equivalent site,pass,pass,product and property independently checked
+L4Q1,P0,unchanged negative branch,pass,pass,verified
+L4Q1,P0,unexpected edit,fail,fail,modified negative branch
+L4Q1,P0,wrong unedited LogP,fail,fail,property inconsistent with product
+L4Q7,P0,formula alone lacks structure,unverified,unverified,alternative output representation
+L5Q10,P2,retain enantiomer,pass,pass,canonical identity retains stereochemistry
+L5Q10,P2,merged enantiomers,fail,fail,canonical identity retains stereochemistry
+L5Q38,P1,duplicates in denominator,pass,pass,convention=distinct_fraction
+L5Q38,P1,deduplicated denominator,fail,fail,distinct scaffolds divided by valid records

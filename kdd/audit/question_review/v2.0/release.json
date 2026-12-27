@@ -1,0 +1,28 @@
+{
+  "active": 338,
+  "edition": "MolViBench-v2.0",
+  "followups": {
+    "P1": 268,
+    "P2": 53
+  },
+  "openness": {
+    "O1": 161,
+    "O2": 138,
+    "O3": 39
+  },
+  "sha256": {
+    "active.csv": "d2e5bc66246aa8f5afc53e4bc00e1f8e23979b23caf8cf8ec9e64e90e5fe92be",
+    "cn/level1.csv": "2887dd6604f7660564afaf02eb4c968f93e6530b899ea1819ff4ee42f881689e",
+    "cn/level2.csv": "12629b41b5de4403ebbea4a352eaedc20cb44dcb7cdb655bda9db4e8426036ac",
+    "cn/level3.csv": "22a1c7dbbbde393e66e1d699cc0635a15f0305acc0859c00a1dd711e65a4eb90",
+    "cn/level4.csv": "64f81b4ce051b66960eb3223a50e5ae548a5f11daad9ef44e5954b48440e07ae",
+    "cn/level5.csv": "d2a6a02f61ffb5267c1d111b1462c4461c190c532107bae29cf2bb0427c9e827",
+    "en/level1.csv": "a599c077aafdd6d47429da253e4a50cae9866aa8233a75b27aa01abe56cb82ea",
+    "en/level2.csv": "0abd2476de54aa9a30a08a0e91ec278450ce4dbc2b3540709a93332f861e68b3",
+    "en/level3.csv": "269fa3ab740f69db999c73dd064502bda8bb9c0729ebb364394fd1c08f02c276",
+    "en/level4.csv": "8d1b3e18194291a57a6b517f5676ce1b7072957d7ee4643f6667fea770b90a9f",
+    "en/level5.csv": "b315f604263e1e93c2fb86cb7dbc6093cf09e565672fcd2f79d98d68bb8eb5c4",
+    "followups.csv": "02d633f57e9153513ecfb604cb295dfb981e0490d76269d7284f97ad2a7d1405",
+    "questions.csv": "654460978bf59d869e2ffa1ec666fc343e7184934dbc06fb29d634a895b9b442"
+  }
+}

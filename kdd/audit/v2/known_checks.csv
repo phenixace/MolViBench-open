@@ -1,0 +1,186 @@
+task_id,args,field,expected,actual
+L1Q2,"[""CCO""]",[],"""C2H6O""","""C2H6O"""
+L1Q4,"[""CCO""]",[],1,1
+L1Q5,"[""COC""]",[],1,1
+L1Q12,"[""OCC""]",[],"""CCO""","""CCO"""
+L1Q15,"[""CCO""]",[],3,3
+L1Q16,"[""CCO""]",[],2,2
+L1Q17,"[""c1ccccc1""]",[],1,1
+L1Q24,"[""CCCC""]",[],1,1
+L1Q25,"[""CC(F)O""]",[],1,1
+L1Q29,"[""CCO""]",[],"[4, 4, 6]","[4, 4, 6]"
+L1Q29,"[""[NH4+].[Cl-]""]",[],"[4, 8]","[4, 8]"
+L1Q31,"[""CCO""]",[],"[[0, 1, 0], [1, 0, 1], [0, 1, 0]]","[[0, 1, 0], [1, 0, 1], [0, 1, 0]]"
+L1Q34,"[""OCC"", ""CCO""]",[],true,true
+L1Q34,"[""CCO"", ""COC""]",[],false,false
+L1Q36,"[""C[C@H](F)O"", ""C[C@@H](F)O""]",[],false,false
+L1Q36,"[""CCO"", ""COC""]",[],true,true
+L1Q38,"[""CO"", ""[#8]""]",[],true,true
+L1Q38,"[""C"", ""[#8]""]",[],false,false
+L1Q44,"[""CC(=O)O""]",[],2,2
+L1Q45,"[""NCCN""]",[],2,2
+L1Q46,"[""CCO""]",[],2,2
+L1Q47,"[""CSSC""]",[],2,2
+L1Q48,"[""ClCCF""]",[],2,2
+L1Q49,"[""CCO""]",[],6,6
+L1Q50,"[""C[C@H](F)O"", ""C[C@@H](F)O""]",[],true,true
+L1Q50,"[""OCC"", ""CCO""]",[],false,false
+L1Q52,"[""[Na+].[Cl-].CCO.CCCC""]",[],"""CCCC""","""CCCC"""
+L1Q52,"[""[Na+].[Cl-]""]",[],null,null
+L1Q56,"[""Cc1ccccc1""]",[],"""c1ccccc1""","""c1ccccc1"""
+L1Q67,"[""CC=C""]",[],0.3333,0.3333
+L1Q68,"[""CCO""]",[],3,3
+L1Q69,"[""c1ccccc1""]",[],1.0,1.0
+L1Q70,"[""C1CCCCC1""]",[],1,1
+L1Q71,"[""C1CCCCC1""]",[],0,0
+L1Q74,"[""CCO""]",[],1,1
+L1Q75,"[""NCCO""]",[],2,2
+L1Q6,"[""c1ccccc1""]",[],true,true
+L1Q6,"[""C1CCCCC1""]",[],false,false
+L1Q7,"[""CO""]",[],true,true
+L1Q7,"[""COC""]",[],false,false
+L1Q8,"[""CC(=O)O""]",[],true,true
+L1Q8,"[""CC(=O)OC""]",[],false,false
+L1Q9,"[""CCN""]",[],true,true
+L1Q9,"[""CC""]",[],false,false
+L1Q10,"[""CCF""]",[],true,true
+L1Q10,"[""CO""]",[],false,false
+L1Q18,"[""c1ccccc1""]",[],true,true
+L1Q18,"[""C1CCCC1""]",[],false,false
+L1Q19,"[""C1CCCC1""]",[],true,true
+L1Q19,"[""c1ccccc1""]",[],false,false
+L1Q20,"[""C1CCOC1""]",[],true,true
+L1Q20,"[""C1CCCC1""]",[],false,false
+L1Q23,"[""[NH4+]""]",[],true,true
+L1Q23,"[""N""]",[],false,false
+L1Q26,"[""CCO""]",[],true,true
+L1Q26,"[""CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC""]",[],false,false
+L1Q30,"[""C[C@H](F)O""]",[],true,true
+L1Q30,"[""CCO""]",[],false,false
+L1Q35,"[""CCO""]",[],true,true
+L1Q35,"[""C1CC""]",[],false,false
+L1Q39,"[""c1ccncc1""]",[],true,true
+L1Q39,"[""CCN""]",[],false,false
+L1Q40,"[""CS""]",[],true,true
+L1Q40,"[""CC""]",[],false,false
+L1Q41,"[""CP""]",[],true,true
+L1Q41,"[""CS""]",[],false,false
+L1Q42,"[""[Na+]""]",[],true,true
+L1Q42,"[""N""]",[],false,false
+L1Q60,"[""C1CCCCCCCCCCC1""]",[],true,true
+L1Q60,"[""C1CCCCCCCCCC1""]",[],false,false
+L2Q7,"[""c1ccccc1""]",[],"[""Cc1ccccc1""]","[""Cc1ccccc1""]"
+L2Q8,"[""c1ccccc1""]",[],"[""Cc1ccc(C)cc1"", ""Cc1cccc(C)c1"", ""Cc1ccccc1C""]","[""Cc1ccc(C)cc1"", ""Cc1cccc(C)c1"", ""Cc1ccccc1C""]"
+L2Q9,"[""c1ccccc1""]",[],"""Cc1ccc(C)cc1""","""Cc1ccc(C)cc1"""
+L2Q10,"[""c1ccccc1""]",[],"""Cc1ccccc1C""","""Cc1ccccc1C"""
+L2Q11,"[""c1ccccc1""]",[],"""Cc1cccc(C)c1""","""Cc1cccc(C)c1"""
+L2Q12,"[""c1ccccc1""]",[],"""Clc1ccccc1""","""Clc1ccccc1"""
+L2Q13,"[""Cc1ccccc1""]",[],"""Oc1ccccc1""","""Oc1ccccc1"""
+L2Q14,"[""Oc1ccccc1""]",[],"""COc1ccccc1""","""COc1ccccc1"""
+L2Q60,"[""CC(=O)[O-].[Na+]""]",[],"""CC(=O)O""","""CC(=O)O"""
+L2Q68,"[""G""]",[],"""NCC(=O)O""","""NCC(=O)O"""
+L2Q68,"[""GG""]",[],"""NCC(=O)NCC(=O)O""","""NCC(=O)NCC(=O)O"""
+L2Q68,"[""X""]",[],null,null
+L3Q24,"[[""CC(=O)O"", ""CCO""], [""CC(=O)OCC"", ""O""]]",[],true,true
+L3Q24,"[[""CC(=O)O"", ""CCO""], [""CC(=O)OCC""]]",[],false,false
+L3Q35,"[""C[C@H](F)O"", ""C[C@@H](F)O""]",[],true,true
+L3Q36,"[""C[C@H](F)O"", ""C[C@@H](F)O""]",[],false,false
+L3Q38,"[""CC(=O)C"", ""CC(O)=C""]",[],true,true
+L4Q58,"[[""[3*]OC"", ""[16*]c1ccccc1"", ""[4*]CC""], ""CCOC""]",[],"""CCOC""","""CCOC"""
+L4Q58,"[[""[3*]OC"", ""[16*]c1ccccc1"", ""[4*]CC""], ""COc1ccccc1""]",[],"""COc1ccccc1""","""COc1ccccc1"""
+L5Q12,"[[""C"", ""OCC(O)C(O)C(O)C(O)C(O)CO""]]",[],"[""C""]","[""C""]"
+L5Q14,"[[""CCO"", ""CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC""]]",[],"[""CCO""]","[""CCO""]"
+L5Q15,"[[""CCCCCCCCCCCC"", ""CCCCCCCCCCCCC""]]",[],"[""CCCCCCCCCCCC""]","[""CCCCCCCCCCCC""]"
+L3Q52,"[""CCO"", ""CC=O"", {""oxidation"": ""[CH2:1][OH:2]>>[CH:1]=[O:2]"", ""alcohol"": ""[C:1][OH:2]>>[C:1]=[O:2]"", ""substitution"": ""[C:1]Cl>>[C:1]O""}]",[],"[""alcohol"", ""oxidation""]","[""alcohol"", ""oxidation""]"
+L3Q52,"[""CCO"", ""CCN"", {""oxidation"": ""[CH2:1][OH:2]>>[CH:1]=[O:2]"", ""alcohol"": ""[C:1][OH:2]>>[C:1]=[O:2]"", ""substitution"": ""[C:1]Cl>>[C:1]O""}]",[],[],[]
+L3Q37,"[""C=C[O-]"", ""[CH2-]C=O""]",[],true,true
+L3Q37,"[""CC(=O)C"", ""CC(O)=C""]",[],false,false
+L4Q16,"[""CC(N)=O""]","[""matched""]",false,false
+L4Q16,"[""CCN""]","[""product""]","""CC[N+](=O)[O-]""","""CC[N+](=O)[O-]"""
+L5Q7,"[""C1CCC1""]","[""formula""]","""C4H8""","""C4H8"""
+L3Q56,"[""CC(=O)Nc1ccccc1"", ""[*:1]c1ccncc1""]","[""product""]","""CC(=O)Nc1ccncc1""","""CC(=O)Nc1ccncc1"""
+L1Q23,"[""[NH4+].[Cl-]""]",[],false,false
+L1Q25,"[""CC(O)C(O)C""]",[],2,2
+L1Q37,"[""CCO"", ""CO""]",[],"[1, 2]","[1, 2]"
+L1Q37,"[""CCO"", ""N""]",[],[],[]
+L1Q43,"[""CC(=O)O""]",[],"[""hydroxyl"", ""carboxyl""]","[""hydroxyl"", ""carboxyl""]"
+L1Q43,"[""CC(=O)C""]",[],"[""ketone""]","[""ketone""]"
+L2Q61,"[""C=C""]","[""edge_attr""]","[2, 2]","[2.0, 2.0]"
+L2Q61,"[""[NH4+]""]","[""node_features"", 0, 2]",1,1
+L2Q62,"[""CCO"", ""[OH:7]>>[Cl:7]""]","[0, ""correspondence""]","[{""reactant_index"": 2, ""map_number"": 7}]","[{""reactant_index"": 2, ""map_number"": 7}]"
+L2Q70,"[[""CCO"", ""invalid"", ""OCC"", ""c1ccccc1""], 0.5]",[],"[0, null, 0, 1]","[0, null, 0, 1]"
+L3Q1,"[""CCO""]","[""products""]","[""CCCl""]","[""CCCl""]"
+L3Q2,"[""CC(=O)O"", ""CCO""]","[""products""]","[""CCOC(C)=O""]","[""CCOC(C)=O""]"
+L3Q3,"[""CC(=O)O"", ""CCN""]","[""products""]","[""CCNC(C)=O""]","[""CCNC(C)=O""]"
+L3Q6,"[""CCCl"", ""O""]",[],"""CCO""","""CCO"""
+L3Q22,"[[""CC(=O)OCC""], ""[C:1](=[O:2])[O:3][C:4]>>[C:1](=[O:2])O.[O:3][C:4]""]",[],"[[""CC(=O)O"", ""CCO""]]","[[""CC(=O)O"", ""CCO""]]"
+L3Q23,"[""CC(=O)OCC"", {""hydrolysis"": ""[C:1](=O)[O:2][C:3]>>[C:1](=O)[OH].[OH:2][C:3]""}]",[],"{""hydrolysis"": [[""CC(=O)O"", ""CCO""]]}","{""hydrolysis"": [[""CC(=O)O"", ""CCO""]]}"
+L3Q24,"[[""[Na+]""], [""[Na]""]]",[],false,false
+L3Q24,"[[""O"", ""O""], [""O""]]",[],false,false
+L3Q24,"[[""C=C"", ""[H][H]""], [""CC""]]",[],true,true
+L3Q25,"[[""CC(=O)O"", ""CCN""], ""[C:1](=[O:2])O.[N:3]>>[C:1](=[O:2])[N:3]""]",[],true,true
+L3Q25,"[[""CCCC"", ""CN""], ""[C:1](=[O:2])O.[N:3]>>[C:1](=[O:2])[N:3]""]",[],false,false
+L3Q44,"[""CCO"", {""oxidation"": ""[CH2:1][OH:2]>>[CH:1]=[O:2]"", ""hydrolysis"": ""[C:1](=[O:2])[O:3][C:4]>>[C:1](=[O:2])O.[O:3][C:4]""}]",[],"{""oxidation"": [[""CC=O""]], ""hydrolysis"": []}","{""oxidation"": [[""CC=O""]], ""hydrolysis"": []}"
+L3Q45,"[""NCCO"", {""halogen"": ""[F,Cl,Br,I]"", ""hydroxyl"": ""[OX2H]"", ""nitrogen"": ""[#7]""}]",[],"[""hydroxyl"", ""nitrogen""]","[""hydroxyl"", ""nitrogen""]"
+L3Q46,"[""OCCO"", {""oxygen"": ""[#8]"", ""carbonyl"": ""[C](=O)""}]",[],"{""oxygen"": [[0], [3]], ""carbonyl"": []}","{""oxygen"": [[0], [3]], ""carbonyl"": []}"
+L4Q3,"[""CCN""]","[""product""]","""CCNC(C)=O""","""CCNC(C)=O"""
+L4Q3,"[""CCC""]","[""matched""]",false,false
+L4Q59,"[[""CCO"", ""C1CC"", ""C C O"", ""N"", ""C(C""]]",[],"{""valid"": 2, ""repaired"": 2, ""failed"": 1}","{""valid"": 2, ""repaired"": 2, ""failed"": 1}"
+L4Q63,"[[""CCO"", ""OCC"", ""invalid""]]","[""rows"", 0, ""SMILES""]","""CCO""","""CCO"""
+L4Q63,[[]],"[""header""]","[""SMILES"", ""MW"", ""LogP"", ""TPSA"", ""QED""]","[""SMILES"", ""MW"", ""LogP"", ""TPSA"", ""QED""]"
+L4Q68,"[""CCO"", ""CCN""]","[""common""]","""CC""","""CC"""
+L5Q2,"[""CO""]",[],"[""CCO"", ""NCO"", ""OCCl"", ""OCF"", ""OCO""]","[""CCO"", ""NCO"", ""OCCl"", ""OCF"", ""OCO""]"
+L5Q9,"[""CO""]",[],"[""OCBr"", ""OCCl"", ""OCF"", ""OCI""]","[""OCBr"", ""OCCl"", ""OCF"", ""OCI""]"
+L5Q18,"[[""CO"", ""CCN"", ""CCN""], {""oxygen"": ""[#8]""}]",[],"[""CCN"", ""CCN""]","[""CCN"", ""CCN""]"
+L5Q38,"[[""CCO"", ""OCC"", ""invalid""]]","[""scaffold_diversity_index""]",0.5,0.5
+L5Q56,"[[""Cc1ccccc1"", ""Oc1ccccc1"", ""Fc1ccccc1""], [5.0, 4.0, 7.0]]","[""best"", ""delta""]",3.0,3.0
+L5Q64,"[[[1, 1, 0, 0], [1, 0, 0, 0], [1, 1, 1, 0]], [[1, 1, 0, 0], [0, 0, 0, 1], [0, 1, 1, 0]]]","[""inside""]","[true, false, true]","[true, false, true]"
+L1Q11,"[""CCC""]",[],0.0,0.0
+L1Q13,"[""C""]",[],"""InChI=1S/CH4/h1H4""","""InChI=1S/CH4/h1H4"""
+L1Q53,"[""CC(O)F""]",[],"[[1, ""?""]]","[[1, ""?""]]"
+L1Q57,"[""C[Na]""]",[],"{""0"": null, ""1"": null}","{""0"": null, ""1"": null}"
+L1Q63,"[""*C""]",[],"{""0"": null, ""1"": ""SP3""}","{""0"": null, ""1"": ""SP3""}"
+L2Q2,"[""CCO"", ""OCC""]",[],1.0,1.0
+L2Q3,"[""CCO"", ""OCC""]",[],1.0,1.0
+L2Q6,"[""CCO"", ""OCC""]",[],0,0
+L2Q65,"[""[*:1]C"", {""1"": [""O"", ""N""]}]",[],"[""CN"", ""CO""]","[""CN"", ""CO""]"
+L2Q66,"[""OCC"", [""CO"", ""CCO"", ""OCC""], 2]",[],"[{""smiles"": ""CCO"", ""similarity"": 1.0}, {""smiles"": ""CCO"", ""similarity"": 1.0}]","[{""smiles"": ""CCO"", ""similarity"": 1.0}, {""smiles"": ""CCO"", ""similarity"": 1.0}]"
+L2Q72,"[""COC"", ""[#6]""]",[],"[[0], [2]]","[[0], [2]]"
+L3Q7,"[""CCCCO""]",[],"[""CCCC=O""]","[""CCCC=O""]"
+L3Q8,"[""CCC=O""]",[],"[""CCC(=O)O""]","[""CCC(=O)O""]"
+L3Q9,"[""CCC(=O)O""]",[],"[""CCCO""]","[""CCCO""]"
+L3Q10,"[""CCC(=O)CC""]",[],"[""CCC(O)CC""]","[""CCC(O)CC""]"
+L3Q11,"[""CCO""]",[],"[""C=C""]","[""C=C""]"
+L3Q12,"[""CC=CC""]",[],"[""CCCC""]","[""CCCC""]"
+L3Q13,"[""C=C""]",[],"[""ClCCCl""]","[""ClCCCl""]"
+L3Q14,"[""CC#C""]",[],"[""C=CC""]","[""C=CC""]"
+L3Q15,"[""CC#C""]",[],"[""CCC""]","[""CCC""]"
+L3Q16,"[""c1ccccc1"", ""CCCl""]",[],"[""CCc1ccccc1""]","[""CCc1ccccc1""]"
+L3Q17,"[""c1ccccc1"", ""CCC(=O)Cl""]",[],"[""CCC(=O)c1ccccc1""]","[""CCC(=O)c1ccccc1""]"
+L3Q18,"[""CCO"", ""CBr""]",[],"[""CCOC""]","[""CCOC""]"
+L3Q19,"[""C=CC=C"", ""C=C""]",[],"[""C1=CCCCC1""]","[""C1=CCCCC1""]"
+L3Q20,"[""CC(=O)O"", ""CO""]",[],"[""COC(C)=O""]","[""COC(C)=O""]"
+L3Q21,"[""CC(=O)O"", ""CN""]",[],"[""CNC(C)=O""]","[""CNC(C)=O""]"
+L3Q26,"[""CC""]",[],"[""CCCl""]","[""CCCl""]"
+L3Q27,"[""c1ccccc1""]",[],"[""Brc1ccccc1""]","[""Brc1ccccc1""]"
+L3Q28,"[""CC=O"", ""CN""]",[],"[""CNC(C)O""]","[""CNC(C)O""]"
+L3Q29,"[""CCBr""]",[],"[""C=C""]","[""C=C""]"
+L3Q60,"[""Brc1ccccc1"", ""OB(O)c1ccccc1""]",[],"[""c1ccc(-c2ccccc2)cc1""]","[""c1ccc(-c2ccccc2)cc1""]"
+L3Q61,"[""[NH3+]CCN=[N+]=[N-]"", ""C#C""]",[],"[""[NH3+]CCn1ccnn1""]","[""[NH3+]CCn1ccnn1""]"
+L3Q62,"[""Brc1ccccc1"", ""CCN""]",[],"[""CCNc1ccccc1""]","[""CCNc1ccccc1""]"
+L3Q64,"[""C=CC(=O)N"", ""NC(CS)C(=O)O""]","[""product""]","[""NC(=O)CCSCC(N)C(=O)O""]","[""NC(=O)CCSCC(N)C(=O)O""]"
+L3Q72,"[["""", ""CCO"", ""OCC"", ""CCN""], [""OCC""]]","[""validity""]",0.75,0.75
+L5Q62,"[["""", ""CCO"", ""OCC"", ""CCN""], [""OCC""]]","[""metrics"", ""validity""]",0.75,0.75
+L3Q72,"[["""", ""CCO"", ""OCC"", ""CCN""], [""OCC""]]","[""uniqueness""]",0.6667,0.6667
+L5Q62,"[["""", ""CCO"", ""OCC"", ""CCN""], [""OCC""]]","[""metrics"", ""uniqueness""]",0.6667,0.6667
+L3Q72,"[["""", ""CCO"", ""OCC"", ""CCN""], [""OCC""]]","[""novelty""]",0.5,0.5
+L5Q62,"[["""", ""CCO"", ""OCC"", ""CCN""], [""OCC""]]","[""metrics"", ""novelty""]",0.5,0.5
+L4Q11,"[""CCCCCCCCCCCCCCCCCCCCC""]","[""empty_scaffold""]",true,true
+L4Q11,"[""CCCCCCCCCCCCCCCc1ccccc1""]","[""product""]","""c1ccccc1""","""c1ccccc1"""
+L4Q17,"[""CC(=O)Oc1ccccc1""]","[""formula_alcohol""]","""C6H6O""","""C6H6O"""
+L4Q17,"[""CC(=O)Oc1ccccc1""]","[""formula_acid""]","""C2H4O2""","""C2H4O2"""
+L4Q23,"[""c1ccncc1""]",[],null,null
+L4Q23,"[""c1ccccc1""]","[""num_products""]",3,3
+L4Q23,"[""c1ccccc1-c1ccccc1""]","[""num_products""]",6,6
+L4Q35,"[""C=C""]","[""product""]","""C1=CCCCC1""","""C1=CCCCC1"""
+L4Q72,"[""[*:1]C([*:2])[*:3]"", {""1"": [""F""], ""2"": [""Cl""], ""3"": [""Br""]}]","[""top_k"", 0, ""smiles""]","""FC(Cl)Br""","""FC(Cl)Br"""

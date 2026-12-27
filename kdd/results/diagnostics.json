@@ -1,0 +1,138 @@
+{
+  "primary": 61.5,
+  "judge": 60.7,
+  "rules": 49.3,
+  "top_model": {
+    "model": "Claude Opus 5",
+    "passed": 300,
+    "n": 338,
+    "primary": 88.8,
+    "L1": 96.0,
+    "L2": 91.3,
+    "L3": 91.4,
+    "L4": 81.1,
+    "L5": 83.9,
+    "O1": 95.0,
+    "O2": 83.3,
+    "O3": 82.1,
+    "rules": 65.4,
+    "judge": 82.5,
+    "length": 0,
+    "filtered": 0
+  },
+  "top_failures": {
+    "O1": 8,
+    "O2": 23,
+    "O3": 7
+  },
+  "by_openness": {
+    "O1": 161,
+    "O2": 138,
+    "O3": 39
+  },
+  "negative_controls": {
+    "flagged": 341,
+    "judge_pass": 208
+  },
+  "fixed_call_disagreements": 344,
+  "opus55": {
+    "by_level": {
+      "L1": 0,
+      "L2": 1,
+      "L3": 11,
+      "L4": 16,
+      "L5": 45
+    },
+    "answers": {
+      "empty": 65,
+      "partial": 8
+    },
+    "shared": 265,
+    "opus5": 238,
+    "opus55": 213,
+    "opus5_on_refused": 62
+  },
+  "paired_chemistry": {
+    "Chem-R-8B": {
+      "correct_answers": 14,
+      "all_correct_tasks": 6,
+      "code_passes_on_those_tasks": 0
+    },
+    "ChemDFM-R-14B": {
+      "correct_answers": 25,
+      "all_correct_tasks": 17,
+      "code_passes_on_those_tasks": 0
+    },
+    "Llama-3.1-8B-Instruct": {
+      "correct_answers": 18,
+      "all_correct_tasks": 9,
+      "code_passes_on_those_tasks": 1
+    }
+  },
+  "dialogue": {
+    "claude-opus-4.6": {
+      "P0-P1": {
+        "n": 268,
+        "before": 213,
+        "after": 225,
+        "gains": 31,
+        "losses": 19
+      },
+      "P1-P2": {
+        "n": 53,
+        "before": 40,
+        "after": 43,
+        "gains": 7,
+        "losses": 4
+      }
+    },
+    "qwen4-max": {
+      "P0-P1": {
+        "n": 268,
+        "before": 197,
+        "after": 219,
+        "gains": 36,
+        "losses": 14
+      },
+      "P1-P2": {
+        "n": 53,
+        "before": 42,
+        "after": 44,
+        "gains": 5,
+        "losses": 3
+      }
+    },
+    "gpt-6-astra": {
+      "P0-P1": {
+        "n": 268,
+        "before": 214,
+        "after": 232,
+        "gains": 26,
+        "losses": 8
+      },
+      "P1-P2": {
+        "n": 53,
+        "before": 46,
+        "after": 47,
+        "gains": 3,
+        "losses": 2
+      }
+    }
+  },
+  "temperature": {
+    "opus46-repeat-t0": {
+      "n": 338,
+      "before": 283,
+      "after": 275,
+      "gains": 7,
+      "losses": 15
+    },
+    "opus46-t1": {
+      "n": 338,
+      "before": 283,
+      "after": 276,
+      "gains": 15,
+      "losses": 22
+    }
+  }
+}

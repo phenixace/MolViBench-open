@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+build/
+local/
+!results/
+!evaluate/inputs/input*.mol
+!evaluate/inputs/input*.pdb
+!evaluate/inputs/input*.sdf

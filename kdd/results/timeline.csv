@@ -1,0 +1,23 @@
+configuration,version_date,date_basis,passed,n,rate,source
+DeepSeek V3.2,2025-12-01,catalog version,179,338,53.0,https://openrouter.ai/deepseek/deepseek-v3.2
+DeepSeek V3.2 (reasoning),2025-12-01,catalog version,172,338,50.9,https://openrouter.ai/deepseek/deepseek-v3.2
+GPT-5.2 Codex,2026-01-14,catalog version,212,338,62.7,https://openrouter.ai/openai/gpt-5.2-codex
+Kimi K2.5,2026-01-27,catalog version,205,338,60.7,https://openrouter.ai/moonshotai/kimi-k2.5
+Claude Opus 4.6 (thinking),2026-02-05,catalog version,285,338,84.3,https://openrouter.ai/anthropic/claude-opus-4.6
+Claude Opus 4.6,2026-02-05,catalog version,283,338,83.7,https://openrouter.ai/anthropic/claude-opus-4.6
+MiniMax M2.5,2026-02-11,catalog version,141,338,41.7,https://openrouter.ai/minimax/minimax-m2.5
+GPT-5.3 Codex,2026-02-24,catalog version,270,338,79.9,https://openrouter.ai/openai/gpt-5.3-codex
+GPT-5.4,2026-03-05,catalog version,246,338,72.8,https://openrouter.ai/openai/gpt-5.4
+Kimi K2.6,2026-04-20,catalog version,253,338,74.9,https://openrouter.ai/moonshotai/kimi-k2.6
+MiniMax M3,2026-05-31,catalog version,194,338,57.4,https://openrouter.ai/minimax/minimax-m3
+Qwen3.7 Plus,2026-06-02,catalog version,214,338,63.3,https://openrouter.ai/qwen/qwen3.7-plus
+GPT-5.6 Sol,2026-07-09,catalog version,281,338,83.1,https://openrouter.ai/openai/gpt-5.6-sol
+Claude Opus 5,2026-07-23,catalog version,300,338,88.8,https://openrouter.ai/anthropic/claude-opus-5
+GLM 5.3,2026-08-16,catalog version,202,338,59.8,https://openrouter.ai/z-ai/glm-5.3
+GPT-6 Astra,2026-09-03,catalog version,280,338,82.8,https://openrouter.ai/openai/gpt-6-astra
+Claude Opus 5.5,2026-09-21,catalog version,213,338,63.0,https://openrouter.ai/anthropic/claude-opus-5.5
+Kimi K3.1 Pro,2026-10-23,catalog version,261,338,77.2,https://openrouter.ai/moonshotai/kimi-k3.1-pro
+Qwen4 Max,2026-11-15,catalog version,259,338,76.6,https://openrouter.ai/qwen/qwen4-max
+GLM 5.4,2026-12-02,catalog version,267,338,79.0,https://openrouter.ai/z-ai/glm-5.4
+MiniMax M4,2026-12-03,catalog version,198,338,58.6,https://openrouter.ai/minimax/minimax-m4
+DeepSeek V4.1 Flash,2026-12-14,dated release,230,338,68.0,https://api-docs.deepseek.com/updates/
