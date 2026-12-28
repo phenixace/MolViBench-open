@@ -9,7 +9,7 @@ if __package__:
 else:
     from generation_prompts import get_system_prompt, initial_request
 
-QUESTIONS = Path(__file__).resolve().parent / "data" / "questions_v2"
+QUESTIONS = Path(__file__).resolve().parent / "data"
 
 
 def read(filename):
@@ -22,7 +22,7 @@ def messages(stage="P0", lang="en", history=None, task=None, *, paired=False):
     if lang not in {"en", "cn"} or stage not in {"P0", "P1", "P2"}:
         raise ValueError("Unknown language or turn")
     system = get_system_prompt(lang)
-    turns = {"P0": {r["task_id"]: r["p0_"+lang] for r in read("active.csv")},
+    turns = {"P0": {r["task_id"]: r["p0_"+lang] for r in read("questions.csv")},
              "P1": {}, "P2": {}}
     for row in read("followups.csv"):
         if row["status"] == "active":
@@ -33,7 +33,7 @@ def messages(stage="P0", lang="en", history=None, task=None, *, paired=False):
     if paired:
         if task or stage != "P0":
             raise ValueError("Use --paired for initial requests without --task")
-        qa = QUESTIONS.parents[1] / "audit/v2/transfer_pilot/chemistry.jsonl"
+        qa = QUESTIONS.parent / "audit/transfer_pilot/chemistry.jsonl"
         with qa.open(encoding="utf-8") as stream:
             keys = dict.fromkeys(json.loads(line)["task_id"] for line in stream)
     for key in keys:

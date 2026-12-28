@@ -8,11 +8,11 @@ The four practice submissions use actual benchmark prompts and reference outputs
 
 ## Prepare new material
 
-Use the [evaluation environment](../README.md#verify-references-and-test-a-program). From the release root, run the following commands with a new output directory.
+Use the [evaluation environment](../README.md#verify-references-and-test-a-program). From the `kdd` directory, run the following commands with a new output directory.
 
 ```sh
 mkdir -p build
-python -m evaluate.v2 examples --task L1Q2 --out build/check.json --run-id demo --evidence build/run.jsonl
+python -m evaluate examples --task L1Q2 --out build/check.json --run-id demo --evidence build/run.jsonl
 python review/prepare.py build/run.jsonl build/review.jsonl --structures
 ```
 

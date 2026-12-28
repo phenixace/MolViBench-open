@@ -1,0 +1,19 @@
+{
+  "active": 338,
+  "edition": "MolViBench",
+  "followups": {
+    "P1": 268,
+    "P2": 53
+  },
+  "openness": {
+    "O1": 161,
+    "O2": 138,
+    "O3": 39
+  },
+  "sha256": {
+    "followups.csv": "71f6c98942441b7b39fcaa4dd3bb4809fe8e1644e9c94f00c05b59dd27b6285e",
+    "questions.csv": "7be7d45ce94ebcd8c8acf4443b2c8e89ff9af46e116f41a079dc8b7ecddd8fab",
+    "task_workflows.csv": "5a2c86d50aaffd1502c3ad975bf95605dc94d30bf4cb346d974af8fbcbdfecb5",
+    "workflow_families.csv": "0daa06df2a2b7b1c5acb4dab5460d23e7cf695451c7fae5d250b8cc7ed93d850"
+  }
+}

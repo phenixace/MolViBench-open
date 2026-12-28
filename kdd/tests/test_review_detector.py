@@ -5,9 +5,9 @@ import unittest
 from rdkit import Chem
 from rdkit.Chem import QED, Crippen, rdMolDescriptors
 
-from audit.v2 import evaluation_compare as scores
-from audit.v2 import review_controls, review_detector, review_pipeline
-from audit.v2 import review_witnesses as rules
+from audit import evaluation_compare as scores
+from audit import review_controls, review_detector, review_pipeline
+from audit import review_witnesses as rules
 
 
 class OfflineDetectorTest(unittest.TestCase):
@@ -56,18 +56,12 @@ class OfflineDetectorTest(unittest.TestCase):
         rec["source"] = "P1"
         self.assertIsNone(rules.verify("L2Q54", "P1", rec, card, ""))
 
-    def test_conformer_needs_valid_coordinates(self):
-        meta = {
-            "three": 1,
-            "atoms": 4,
-            "xyz": [[0, 0, 0], [1.4, 0, 0], [1.4, 1.4, 0], [1.4, 1.4, 1.4]],
-            "bonds": [[0, 1], [1, 2], [2, 3]],
-        }
-        r = {"value": "CCCC", "meta": {"kind": "Mol", "mols": [meta]}}
-        self.assertTrue(rules.conformer("CCCC", "CCCC", r))
-        meta["xyz"][0] = [1.4, 0, 0]
-        with self.assertRaises(ValueError):
-            rules.conformer("CCCC", "CCCC", r)
+    def test_smiles_and_metadata_cannot_replace_geometry(self):
+        row = dict(task="L2Q19", stage="P0", route="different", blind_id="probe")
+        case = dict(value="CCO")
+        rec = dict(rows=[case, case], source="P0", control_rows=[case, case])
+        card = dict(examples=[(("CCO",), None), (("CCC",), None)])
+        self.assertIsNone(review_detector.decide(row, rec, card, dict(answer=""), None))
 
     def test_no_partial_receipts(self):
         rec = {"rows": [{"value": "CCO"}]}

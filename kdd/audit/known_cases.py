@@ -1,13 +1,4 @@
-"""Small independently specified examples. Expectations never come from executing a reference."""
-import csv
-import json
-import sys
-from pathlib import Path
-
-HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent
-sys.path.insert(0, str(ROOT))
-from evaluate.executor import load_function_from_file
+"""Literal cases for the reference checks."""
 
 BENZENE = "c1ccccc1"
 STEREO = ("C[C@H](F)O", "C[C@@H](F)O")
@@ -71,25 +62,3 @@ for q, yes, no in [
     (60, "C1CCCCCCCCCCC1", "C1CCCCCCCCCC1"),
 ]:
     EXAMPLES[1].extend([(q, (yes,), True), (q, (no,), False)])
-
-
-def check():
-    rows = []
-    for level, examples in EXAMPLES.items():
-        for q, args, expected in sorted(examples, key=lambda x:x[0]):
-            func = load_function_from_file(ROOT / f"solutions/level{level}/temp{q}.py")
-            actual = func(*args)
-            if type(actual) is not type(expected) or actual != expected:
-                raise AssertionError((level, q, args, expected, actual))
-            rows.append({"task_id":f"L{level}Q{q}", "args":json.dumps(args),
-                         "expected":json.dumps(expected), "actual":json.dumps(actual)})
-    return rows
-
-
-if __name__ == "__main__":
-    rows = check()
-    with (HERE / "known_checks.csv").open('w', encoding='utf-8', newline='') as f:
-        writer = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator='\n')
-        writer.writeheader()
-        writer.writerows(rows)
-    print(len(rows), 'checks for', len({r["task_id"] for r in rows}), 'tasks')

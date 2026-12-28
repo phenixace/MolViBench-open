@@ -58,8 +58,8 @@ def workflow_scores(main, tasks):
 
 
 def reproduce(*, output=None):
-    tasks = {r["task_id"]: r for r in read("data/questions_v2/questions.csv") if r["status"] == "active"}
-    follow = read("data/questions_v2/followups.csv")
+    tasks = {r["task_id"]: r for r in read("data/questions.csv") if r["status"] == "active"}
+    follow = read("data/followups.csv")
     keys = {s: {r["task_id"] for r in follow if r["stage"] == s and r["status"] == "active"}
             for s in ("P1", "P2")}
     check((len(tasks), len(keys["P1"]), len(keys["P2"])) == (338, 268, 53)
@@ -68,7 +68,7 @@ def reproduce(*, output=None):
     settings = {r["configuration"]: r["display"] for r in cfg if r["main"] == "1"}
     configured = {r["configuration"] for r in cfg}
     check(len(cfg) == len(configured), "Duplicate configuration")
-    qa_path = ROOT / "audit/v2/transfer_pilot/chemistry.jsonl"
+    qa_path = ROOT / "audit/transfer_pilot/chemistry.jsonl"
     cases = {q["case_id"]: q["task_id"] for q in map(json.loads, qa_path.read_text().splitlines())}
     rows = read("results/outcomes.csv")
     scopes = Counter(r["scope"] for r in rows)
@@ -78,6 +78,10 @@ def reproduce(*, output=None):
     by = defaultdict(dict)
     for r in rows:
         scope, config = r["scope"], r["configuration"]
+        if r["output_review"]:
+            check(scope == "P0" and r["primary"] == "0"
+                  and r["output_review"] in {"code_cut", "no_answer_after_think", "syntax_error"},
+                  "Invalid output review")
         check(config in configured and (scope != "P0" or config in settings), "Unlisted configuration")
         check(r["stage"] == (scope if scope in {"P1", "P2", "chemistry"} else "P0"), "Turn mismatch")
         if scope == "chemistry":
@@ -95,6 +99,7 @@ def reproduce(*, output=None):
         check(r["primary"] in ("0", "1"), "Unresolved primary score")
         if r["scope"] != "chemistry":
             check((r["rules"], r["judge"]) in {("0","0"),("1","0"),("0","1"),("1","1")}
+                  and r["rule_state"] in {"pass", "fail", "insufficient"}
                   and (r["rules"] == "1") == (r["rule_state"] == "pass"), "Invalid comparison")
         part[key] = r
     check(set(by["dialogue_P0", "claude-opus-4.6"]) == keys["P1"], "Dialogue baseline mismatch")

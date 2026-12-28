@@ -26,7 +26,7 @@ class ReleaseTests(unittest.TestCase):
 
         first = {row["task_id"]: row for row in messages()}
         paired = list(messages(paired=True))
-        with (ROOT / "audit/v2/transfer_pilot/chemistry.jsonl").open(encoding="utf-8") as f:
+        with (ROOT / "audit/transfer_pilot/chemistry.jsonl").open(encoding="utf-8") as f:
             tasks = list(dict.fromkeys(json.loads(line)["task_id"] for line in f))
         self.assertEqual(paired, [first[task] for task in tasks])
         self.assertEqual(len(paired), 24)
@@ -41,12 +41,13 @@ class ReleaseTests(unittest.TestCase):
 
     def test_single_instruction_across_turns(self):
         from generation_prompts import get_system_prompt, initial_request
-        import evaluate
+        from evaluate.catalog import prompt
 
         for lang in ("en", "cn"):
             initial = list(messages(lang=lang))
-            self.assertEqual(getattr(evaluate, "SYSTEM_PROMPT_" + lang.upper()), get_system_prompt(lang))
-            self.assertEqual(evaluate.make_prompt_basic("test", lang), initial_request("test", lang))
+            for row in initial:
+                question = prompt(row["task_id"], lang)[0]
+                self.assertEqual(row["messages"][1]["content"], initial_request(question, lang))
             history = {(r["task_id"], s): "visible" for r in initial for s in ("P0", "P1")}
             for stage in ("P0", "P1", "P2"):
                 for row in messages(stage=stage, lang=lang, history=history):

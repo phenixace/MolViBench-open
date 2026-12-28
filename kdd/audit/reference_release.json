@@ -1,0 +1,2262 @@
+{
+  "sha256": {
+    "answer_extraction.py": "35a5d203d9e7390ff3e51ffedeb26070eb70e8bb8ab73d36d63575c961950a5b",
+    "audit/__init__.py": "332f0c09880c9c7336c35dad1182a4385baccf3e4fe8c4e814d2ca24a2585ac9",
+    "audit/challenge_checks.csv": "ee97e7e583274e8cedb8a3eb2b16e585fdcf66e7ae436e391fffacc774153f69",
+    "audit/challenges.py": "4c5c6edc5c72aea34ccdd9e2839f9fb8e066c6e48f2bb92980759f04875c7f11",
+    "audit/evaluation_compare.py": "0e3220d091f63d0cdbd7f213073156c729868dea178050e5a90a262aa321b19c",
+    "audit/known.py": "0b1a856ab01928f27431eaec4ae46f6d62164a0361f84d1567beb992fcdf0bd5",
+    "audit/known_cases.py": "58c76750b44b86b60d43163c9e8df7d4cd442b42eb34e12953811dbb5be4a114",
+    "audit/known_checks.csv": "56919b13a6b906a431203fc0199174da2e50e317c08e032f214e48d1f72ba9d4",
+    "audit/positional_check.py": "c8cd08b3401b280b5adf1c70f3e4fa4d47959497a5fbd5caf78cd7cfe1b7ebc0",
+    "audit/review_accuracy.py": "5b9b0906c22cd26795a854d25c5dfb5477eb64498220ac2f9bbf0774911b8166",
+    "audit/review_ad_inputs.py": "3e10ed6965d594aa9d959f7126259ab91a3b67e5133c78c0ac7835be0e75ef73",
+    "audit/review_analogues.py": "3e39702f7bba236c041abcab006917b04bc18ed4c831ea4b655357ba0e4901d6",
+    "audit/review_assist.py": "d61fc563b3c7354f6ec51f8b123a8f941d40a8e10a3dceced01a266fe0cdca38",
+    "audit/review_audit.py": "08c9f9c374b00a496bac7c3b87c488dd77ab43cc5e01698b97f679386d583c39",
+    "audit/review_binding.py": "7e5a0f4e78c1b7d9ac6952c408680ad8d3579f105598dfea85b267bf95d93b46",
+    "audit/review_brics.py": "e09bd2c153004e27302ef6d67991a84f4550265008f0bb2917d3c090517f1045",
+    "audit/review_calls.py": "27bab6c0a153b0a1d47711f020a4a28e290e563f65bf98adfadc080cff9fe5b2",
+    "audit/review_casework.py": "41b01f264cff290830938d575eb4a99818ae189ccc2209a069aee65bac1e6e94",
+    "audit/review_challenges.py": "2e1931221cc8cc42c7c668b8967cf3f5570d67abfe946dccec124b73b06ac048",
+    "audit/review_chart.py": "46e3b4ef4af1c428de0a213922dfdd2e6b3f44bb12a88a85dc51d6bd91e04d91",
+    "audit/review_choices.py": "576fa00e85de41b9b130d4503a921c2143e0eb50e8f9cfdfb76497c830c63da3",
+    "audit/review_conformers.py": "364c55cb79fe4ffb76f1ac34c4318bcf5b62595ece7be05ac9902a994fd00433",
+    "audit/review_constraints.py": "f2a95f62b803bf6e85328ef00fd3ad6d848fa2d93ddf8d481fedd67c6d8fcdd8",
+    "audit/review_controls.py": "877c5f0f6291e1e8882cb4b17d9a15e940e86765d12ab7306e5c1986b7e97f84",
+    "audit/review_coverage.py": "fa1a9a2fa1f3f0dbece4a51c17668d8008cd713d73b7c8a4e094c2d2d7d4c42e",
+    "audit/review_descriptor_trace.py": "dca3295747c13b6cd94cb3603e3743595d3602037ff232f87dc4ca86eaf9f9f9",
+    "audit/review_detector.py": "e1bc3cd3ca68f6aeb2addb05a87dfcf96105e952cb36165a8baf4d82e02e0c2f",
+    "audit/review_diversity.py": "015a19d1d4b8ce864a9b7ae70c1492642ef3331588e3f28f27880af3d490b530",
+    "audit/review_equivalence.py": "accc027eaf8186b60394a433114c177b5b826c1eb0f2ea2f1d02679be6f513a8",
+    "audit/review_examples.py": "a12bc7326579b1c3061e0762f3bc8c5cd8f7c6fda55d1d1accab2f5e5a1f30f3",
+    "audit/review_exports.py": "c3b9741e17429b47896cd511e23c0ed28223a71e6dbd32443eac10197cee161b",
+    "audit/review_filtering.py": "5a700bb14f70890fbc9b7f11b6cd6b45b41102b3f7daef5ddf9e50eefc476dc5",
+    "audit/review_fingerprints.py": "cb34ee37bf14bf7d5894577ceafec7feb7f3c18de67d563909c9dcadea83000b",
+    "audit/review_five.py": "de4b2a41e19d743367d33da1164e5344bda89d6ef809073e02935cfaee5a7c4b",
+    "audit/review_followup.py": "c63b62285e227865491944427ecef2d3a210509f636ab8fa445b3d961da1578d",
+    "audit/review_geometry.py": "48b19627f4e70620f8b3e6d6f6e3562bf0efa3deacc026d49bb925865f67ffc0",
+    "audit/review_halogen.py": "102a7960d207f405865e7e3bead6e9b3a588e73f9d66bd61cf78c9a82298fcca",
+    "audit/review_hydrogenation.py": "264d319314b54f8f54911dd01c488fd898f16aa31bbe4d7da6e62936dfdaf3bd",
+    "audit/review_hydrogens.py": "0a5edfa43f22ebebff80191472d08fef88810c784d1322d04dd316daecd295d1",
+    "audit/review_l3.py": "d9cdd0ccb7dc3f430b9a226087acb361a9ad5d20c8c483a2dd246ac3fda29638",
+    "audit/review_l5.py": "b60de0c6146085ac4f31865e745708df50e65d2b2a7a7ff367c55d8e93bf9212",
+    "audit/review_l5_trace.py": "788e0cc3f66e88f06ae9d5a5d6d58e42d6acb3aaf6d9baec1fa0aa99edf03efc",
+    "audit/review_library.py": "e994119f6c4aea28cfa50da337f52138af98100dc0538e0eae294efda48f5bdd",
+    "audit/review_measure.py": "1c41b79dc1b5df4a3bf5a89b786a75bfc6670df620501e70ef2325ad3b6ac87b",
+    "audit/review_media.py": "f4610e954c78597907915f439562bbb64d6111eedcc89a0bb6cdf402b4bd4471",
+    "audit/review_model_trace.py": "a0a915e9c587802f97f2bc0d4091f3395514d147449b7fb7c82825f45f1cb77f",
+    "audit/review_more.py": "afc0ca3d37c20a37496c975d7d39f66113d448c886cb0169c9818e1cdb1eaf54",
+    "audit/review_neighbors.py": "bee322d2d9bc5bd1e8c588d3cedab2145b66b53b6e8361cf681f7778ee32d3dc",
+    "audit/review_nulls.py": "342df2c0989b00800dd9c464e3167c9deaa667c3cbd51fa5c4db2c73a2b6b3f0",
+    "audit/review_outputs.py": "30431687ea0bcd5cc4ede8fd748586e25f6fa32d4ad309a963e28ac55db2d2a5",
+    "audit/review_pipeline.py": "b37c8f6bfb2b001c7b64bbcae9c87f42e85140c8cd432bba82bc5f8fde0218b8",
+    "audit/review_random.py": "17b8cf47096cad56425844f1832412f77c6d8e501db5d3228330115b71a3543b",
+    "audit/review_random_checks.py": "b028be0166e50f5aa497e7bd14ee774b6c934d09de8a0a4c61ccfe41e19c83b4",
+    "audit/review_ranges.py": "93abd6c549eee91cc71eafb71f26dd63fb1ed17d8b4dc159788251657da4c679",
+    "audit/review_sa.py": "0962c54ab25d1f738a6eaa9e74bf0041f1ac65a0116043b1d48c862cad770acb",
+    "audit/review_scaffolds.py": "4e561f5e28ed7ce29498f271ec7e521a071e57871f44139b101520e64d61407b",
+    "audit/review_screen.py": "8f2d2e6337cdda35d4223c9a8e29da019b48e08a6479c6ec1167a57240544bd6",
+    "audit/review_service.py": "5a762c56281e07695c0b013d5d9c62cdcc2c32b18ec67895aa3b7d50966a82c9",
+    "audit/review_shapes.py": "1821f5647ea5a4ab1dce498afe13348b862670477665f61c3d952566a96ec4d1",
+    "audit/review_sources.py": "fb825ab00db6cabb4a6213fc52b2f103973634d2085ef7b83afdc06bbaa091d7",
+    "audit/review_stress.py": "132f183e297c5b46fc83a53dc2bd230a9e2cead883ccd0aef594dadec274c0e8",
+    "audit/review_tpsa.py": "4e2674dcaef3359e0902e477179079f7c5d154cd792147e5e62391dc19979830",
+    "audit/review_triage.py": "faeb048de9eb336dfea26bb36da44de408208c235cb28e50c66b0189a276f412",
+    "audit/review_witnesses.py": "3864e0428c9b3c22cdd499807935942689a89d6de9aad9537db823103e558518",
+    "audit/seal.py": "ebc8a83467e386b9fb80e1b0253cafe2e4c905f9c1f5ef7523f654fa9193a9a4",
+    "audit/verify.py": "4c3f3cde763add3b621568f22b8a24edc24c9a5f847d31ae79131de666aa524a",
+    "data/followups.csv": "71f6c98942441b7b39fcaa4dd3bb4809fe8e1644e9c94f00c05b59dd27b6285e",
+    "data/questions.csv": "7be7d45ce94ebcd8c8acf4443b2c8e89ff9af46e116f41a079dc8b7ecddd8fab",
+    "data/release.json": "c616e248d652d4e2258d7280abe3b906d219de138dc2304f3aef62461d0ed5bb",
+    "data/task_workflows.csv": "5a2c86d50aaffd1502c3ad975bf95605dc94d30bf4cb346d974af8fbcbdfecb5",
+    "data/workflow_families.csv": "0daa06df2a2b7b1c5acb4dab5460d23e7cf695451c7fae5d250b8cc7ed93d850",
+    "evaluate/__init__.py": "7672ecb49b780517eeff01f797a34bcb1a650ca7ea525cb8629bfedc4e806dbb",
+    "evaluate/__main__.py": "5cd26f78e1fa163d905459eac32af75f7073d294591683ac594b2b28157e37be",
+    "evaluate/analysis_tasks.py": "70f71b88ca7a3615020763758870ee948c9d34d28e087964affa48ff0d29c6cb",
+    "evaluate/artifacts.py": "5cf90ea20214e5f82eadc494efb062259cb76fe3b6f806a9fde1e2e59ff42df7",
+    "evaluate/catalog.py": "98be52f8310364d63d6e504b3a171fa9e7d54045be56a7a60363c5445040b354",
+    "evaluate/checks.py": "f9f506f7f3f870ac17af42392f778b43205e34108eaa5a00404d7277b16cb7f3",
+    "evaluate/chemistry.py": "ae763e552e7e11d0ae9b36eab1282a954f12a2c92cad194a4bef417eaef025ff",
+    "evaluate/conditional.py": "4bcf612d40640ec704a35db6efff970caa4ca289549d1ba967f5f35f4cefa75d",
+    "evaluate/conformer_evidence.py": "515d03902542fa5ebf4dfcb4b835a33800a151f626fc67ef995720dd5113c7f6",
+    "evaluate/edits.py": "975ef24f3ae077653a43866bd258c1433fba25f104ae46cde9d69ac6cdc4bff0",
+    "evaluate/executor.py": "be6e73228eb86eb6a03bb100391e3658acf14930401811a276400a02ee42e714",
+    "evaluate/final_tasks.py": "9bd0a7bbb36eb9b0ce3630e76f2abb84c40dfdf01a0852021b6a8edbe1850512",
+    "evaluate/fixtures.py": "0c3aa3c3ce7a90b80785e94c1b268f662bafbac91af0940ea3177ea8c084b83b",
+    "evaluate/inputs/input0.mol": "c632f8087de09946aa0a12382d7a1ab9fc9df402c96d825629ea41399e1f02a9",
+    "evaluate/inputs/input0.pdb": "dc84875614d2b73a7e5a93311489e34419f9acfd499dea5e83c5112e9742b065",
+    "evaluate/inputs/input0.sdf": "f4835419da95267ad2ef566a121b981011c202c882b071b86d35fc82b683563f",
+    "evaluate/inputs/input1.mol": "82455e91a1fa889a08df2a94d5c18c971a206b4949fec0b483e8e9d00928428b",
+    "evaluate/inputs/input1.pdb": "d1e952a9d2fe247881fcbca9e21a41e6c30a8a497a0c76e0d78a8d66211e9b24",
+    "evaluate/inputs/input1.sdf": "238155a0616fe56ca3cd0329d9792028559529f1dea89cffa581bc341076c5a4",
+    "evaluate/inputs/mixed.csv": "792cb928b0220d544fa25cbc1dd2df2ed592ef9459d99993bb1df0c7b46eb3e0",
+    "evaluate/methods.py": "3fbe09e3701f0cbd60f02bda873b6568578028f4770c5a51d17812299c475691",
+    "evaluate/molecules.py": "c0f2cd55902d203e3c021bde2f67ea0fab473f98ca27e55d2eabfb2fa8a46904",
+    "evaluate/references.py": "ceabe832c978b81bf83c0c408eb8380240d4ce9ddafea2eac1d5140872653ee5",
+    "evaluate/runner.py": "b88c88e3327e1f0c1b3dca52de4aff7781599321bad978d92ad4ae81fe3a3f02",
+    "evaluate/scaffold_controls.py": "4be51d6d2296d7a3414c4d1a990b2bc330c4574fee47f25eef11ca49eca26dd2",
+    "evaluate/trajectory.py": "cccaf3cd96148902bfe4581fcec13019b8c363bda47981ade570b2cae20102aa",
+    "export_prompts.py": "e0fd956819fa4632a29a99650fd4c54c558f44f173bfb91a5fe36a7ab96d0b65",
+    "generation_prompts.py": "c8b4a4405c04df70611438180dbdec8bde9b0fdc4fa9f5f08ca93443a65c1d28",
+    "requirements.txt": "c1790b9c45134dbfb1f4e2fe55412716447c3a83ac68717c8eb4641aabe16b55",
+    "results/reference_checks.csv": "9ca110f088ea2b270b9d2956010291308705b02244eec2be46ab18f78da6a76b",
+    "solutions/level1/temp10.py": "bd854536e5e5db258deafff3c741d0d00b92b26e49d19ce1df9f9b4a0113f43a",
+    "solutions/level1/temp11.py": "a8149df7c0d279a7fc7337f73c9e02b54046e847b874b226380d0ea5920a5fd9",
+    "solutions/level1/temp12.py": "6b6046ed291e44dd26e0b841b06a44f68468c749569f7e1a350c4ea32597b251",
+    "solutions/level1/temp13.py": "26b7c659c0cd5ee395707c78c9cc4ba83c6e6f25d956046b74eb4c694540e526",
+    "solutions/level1/temp14.py": "ff256e1e86cffa6614ceee819c6f1b2febff1a882afc201e1d7af820b98976e5",
+    "solutions/level1/temp15.py": "e93e7d5c21a5f556789c33f8240fa8a27dc11eb51792d8e6fc8c12cd656fabf3",
+    "solutions/level1/temp16.py": "dfba5a1e5c9035e7f70d858107177fbe8c25c4c9672a35e16313576f4300feaa",
+    "solutions/level1/temp17.py": "7f16ad52a1f403ad2f109222ddb966f1c898be96e572ca19cbf8c643cf6a14c1",
+    "solutions/level1/temp18.py": "ac8515004511c32117c1485f3c6c3c756efc0cd1c9bba42143f91cc4675e3b07",
+    "solutions/level1/temp19.py": "8e638b5446771379e8b40bc2dfa47e2587b85a00b3e33dbde3d590321ed0a109",
+    "solutions/level1/temp2.py": "f2615ea2f14cbe57ed69ba948e91b9af164f226512767c438253179cd0743a93",
+    "solutions/level1/temp20.py": "cc6b8161e0c7838a10d79fde09e4c6c7e457b1c521a810e3177a01f3fb430edf",
+    "solutions/level1/temp24.py": "cc2cc7ad7ef2ee28dd0c1d8a911a7f45fa25e005e2cf66b072f8a8192ca275c3",
+    "solutions/level1/temp25.py": "d966fb11b1fe84476886cb85a8e14bd5ab462ad640ea6c0390d24d5513a18640",
+    "solutions/level1/temp26.py": "888d8a2a14ca707a455fff919782c74043254b2e1e952acc0c5f91e5d02976b3",
+    "solutions/level1/temp27.py": "13cf364bd17147a1453aa3613d44bf78e3fd0517ca6a4aaa5d7c8aa8be7761ac",
+    "solutions/level1/temp28.py": "df690b6e6e75f51e0a39a851e789b9b09c1a31119710d9bbb4b5c947fb0cc29e",
+    "solutions/level1/temp29.py": "c8cebf115128a8cd4f0776f64a0f805832a23e96a9faf9978d40f2394d04d079",
+    "solutions/level1/temp3.py": "c2548fca035e0ee9ba8c0d60d130653ca4a6154e914bbbed5155713a88c2145b",
+    "solutions/level1/temp31.py": "17d1671486776fb0adb6433269e51d46f16f2b942eae84dbdbcfa77b1883ae6e",
+    "solutions/level1/temp32.py": "69bd78aee3a1249c1ac9bfd2cc1be406690b8ad5749b12ea4e8ff8c917d04782",
+    "solutions/level1/temp33.py": "652f04864a26f62c26156ab39132f77f7aa2247017eb3c11d7af5aa174ea7a9f",
+    "solutions/level1/temp34.py": "251417ff467d845e41527212aefca17c7d0eaec7624ee95b49cdcaaf84d16efd",
+    "solutions/level1/temp35.py": "d96ae22de12b8ae192b8e524723fa45bd67ff1f0ab400e21b2cd97a0763be8d0",
+    "solutions/level1/temp36.py": "001728b287909ca87f6a915eecc5358a3c07412f3888247ab1bc505e0cd166fe",
+    "solutions/level1/temp38.py": "b9d240bcb182164c68dde3e8a7ffdfa8edb366f979cdaee15ca77ec7fd8588ec",
+    "solutions/level1/temp39.py": "500c5136f61fb4276fd1db1acf15a8d324ec4d144566b89e7af05955e6a4d2dd",
+    "solutions/level1/temp4.py": "e32e5b445e21e3e9c65b880a169ab85f8fc68339b231f5db57f3310b2a1bfdff",
+    "solutions/level1/temp40.py": "c9558471e81230fb3a0bb0706881f28923f76b2cc4110a5b311e807487560b46",
+    "solutions/level1/temp41.py": "0b623ed2e5374616a1667998eb5643a8e90d880af78460dce8052f7def95ba66",
+    "solutions/level1/temp42.py": "b83ad9ae6bf330a96dd850b7c018d91a3fad3ddca451e3a37003e4470a0241ee",
+    "solutions/level1/temp44.py": "0109eb35034912f2cad8aed3545bcdd9dc6f466e5abd47aa7acaa3c59439f7b8",
+    "solutions/level1/temp45.py": "9ebbcad8226972ef4e21b9f7bd66c05c2946f43cfa0841b0650c0308dc69480c",
+    "solutions/level1/temp46.py": "049bbc8cab56ce3eff292e667abd66d3b42e55c2fb16e366dfe1b74a47fc0bc5",
+    "solutions/level1/temp47.py": "de14ab1f3c7633bf28f61e7697a7cfadb349264fdd20dccec55a39030547627a",
+    "solutions/level1/temp48.py": "b390a6cd2d28ecbc454f3fa9e27d86b5e264419734a9847395812600f935ada1",
+    "solutions/level1/temp49.py": "3d689f85812006713ffc82a7215a8530a59ecf0d7d3a76f7da4167faae8930fe",
+    "solutions/level1/temp5.py": "045a141de338a968953f093b07199638ca96f8bb228c5379f2e23557d6e910f5",
+    "solutions/level1/temp50.py": "8d948bf32ad97e0de647f988ac6acaf3733161542c1d507351c50606bb88fef1",
+    "solutions/level1/temp51.py": "f41cbe01ca5a2f516e72cce8632717fb63249b4c1c59498e1e56853ad6bacd81",
+    "solutions/level1/temp53.py": "87ab5e913a79a02801c666f3ee3ea3b40a2fbba694a8def1725086b0372f1b86",
+    "solutions/level1/temp55.py": "8c0fb433cf654d44bdca66d2d0d0e127c2e5c6b6b1611200cafac2b4832bda81",
+    "solutions/level1/temp56.py": "b42ec9c59465d18d45a167491083b3d3cc622cd6ac19b8a0db2f510d5ee1d082",
+    "solutions/level1/temp58.py": "923cc11d378321b1962b1d2591ba57746173442676a8696adf1c6df3fb6bc316",
+    "solutions/level1/temp59.py": "51250e17fb6de2dc61f22b34e088f8426cabdfa70838ec19a6fc55f9f2bb406e",
+    "solutions/level1/temp6.py": "4c3a8cecbadc4dfc26f872ab9ae9c882a39ca92158fef66dbfb48a72423d01c0",
+    "solutions/level1/temp60.py": "776e99d60385b2ed56b5ce78144a8a289e3bc92d5f5346edced43d8851e5575b",
+    "solutions/level1/temp61.py": "7cbcac5c127fe3378ac6c832b641551a4424780c4a00a3ffdaee5d4c1a5d8ec6",
+    "solutions/level1/temp64.py": "0d23acc6d92cac2243ba4068743c600ff651f26ab5f841e89f498bc426cfc294",
+    "solutions/level1/temp66.py": "61aa739cb68b3105d104f958cda439621e541c234d532e932e66583bb6014cdb",
+    "solutions/level1/temp67.py": "b60d565e60c9257563d24714c6ef785548e393ade1415059bab1781982be0001",
+    "solutions/level1/temp68.py": "2213e8d029193ac7e2b27bc3dd06d5a6d1eb862bd91cf2f4e331ce63801e51fb",
+    "solutions/level1/temp69.py": "65f9943ea22fd54017367cc0eadc8c19853a36b1dbad004f38f60ac2c1c9614e",
+    "solutions/level1/temp7.py": "271fbdf72d9543230f9f130109d1679869468721f19129e48cf6cd2c54a9ccfc",
+    "solutions/level1/temp70.py": "a47f987974c81138b3dbcaa02fe214f63469fd2a20e074576a1768406fb9acf4",
+    "solutions/level1/temp71.py": "d6137cff9af18424e57067eed26b611e4dd4348402e01d18fa1c9a7fe906aeba",
+    "solutions/level1/temp74.py": "f30c3c6883c42a1f73591bfae860958a5ded0491d7bb0e698755f13faa51f630",
+    "solutions/level1/temp75.py": "ecc3cb58686ba70adc1f76e5217577e7b6d488e4329abe19459e7f70a544eaba",
+    "solutions/level1/temp8.py": "a15a1c676dd0ef7a7401ab7ea72853469c3ffee6cdb44a5c442a0fc652737cb6",
+    "solutions/level1/temp9.py": "16fbdc5c58757c77e2c5f24b7999598b83ca4b6f975e3bb719481585e9f42d1e",
+    "solutions/level2/temp10.py": "7fcf5b0823ef8794943ac871f054fe0a519e8b47a020582d05dca97f57eab452",
+    "solutions/level2/temp11.py": "9958e695cf772bc1710162193796a27c352117e9355e85e3261be3fd51cf145d",
+    "solutions/level2/temp2.py": "a83b23117e13db723527b44bdafaf0d808735930be794012da9789ce20aa1e44",
+    "solutions/level2/temp28.py": "68f00cb5f9c4851accc154e2c50b82621d455e8f7e42080bc403077ac437e040",
+    "solutions/level2/temp29.py": "7f2a58c313dc6ef8adac1f06aeb5b52d4d0fce2c3b4b13b67e54faffa92c148c",
+    "solutions/level2/temp3.py": "bd94e0088fa9998cbdcdab534cbc81ca11c1b0cfde9b75aaa5c362cbb91a75c4",
+    "solutions/level2/temp30.py": "abe288f756da5f61aa0f61d0ace5969fb99a5d05f42e23989f69d26be7f28d6a",
+    "solutions/level2/temp31.py": "83207c43441fcae8d45774626f5dc15b7b5f1c4dfd65e89641de9e4fa8b79847",
+    "solutions/level2/temp32.py": "fc1090635b8c0096bb8e3043e81ff99d70b76aa462f6b0e131b55802bc8af15f",
+    "solutions/level2/temp33.py": "9b95c0ce50bf1683c6bd65334bf7a2bd9c404079a4c8c9758961e96c3e686208",
+    "solutions/level2/temp4.py": "7c03bbaa53415a963b70722a1d6f9dcd6072c3557fdf11e2c8ec17df07405d29",
+    "solutions/level2/temp46.py": "108e195828b925eb384fb502a41ee05b4f64b4d30c34b583f10cf08aaa70ab8f",
+    "solutions/level2/temp5.py": "fe2fae43e880cee78ad743deb3a9d9661825a6c194d8e17e340973011e6c30fe",
+    "solutions/level2/temp50.py": "0df6a00fa12cc812212270cbd14cb2d6ac42ba127d23f47e88a3248e4588e514",
+    "solutions/level2/temp51.py": "5b1019e6de2a2228b1c2a4e60e2205e857b728df8dc3814f6a04a1fbf39850f3",
+    "solutions/level2/temp52.py": "120c7ead4881f7c48bb1d82ce02edfa8aab4c4572278fa87c1d6d1996b7b4d24",
+    "solutions/level2/temp53.py": "14ee5612d4175540953274fba49a2c299fce09be0d974027e6c88ff47542a213",
+    "solutions/level2/temp54.py": "c692f35bb37b235b65296110f86d1c82f8bb64a5c113ee6eb06eabc41ab22e95",
+    "solutions/level2/temp56.py": "37043fb94b11d12a9465b406c9af24857d12c453002df1aa60f0d624c6cde89e",
+    "solutions/level2/temp58.py": "800dbedd4ee3dceecb0a0ec3c56746505e9f15fe11a10c8799f92b8ef3747d35",
+    "solutions/level2/temp59.py": "5dd36cb1a585cb4bfe94da4bbcab4470d29d40c86e5c975bc6a1963e5000a0d4",
+    "solutions/level2/temp6.py": "37c8d6a1887147295e225faa98cc98d34b02461b8f8031f7acb05d8567b4ef20",
+    "solutions/level2/temp61.py": "a7a6d224b3246ac85c07bbbb15b218a6a1881ccb7dcdd4f12c385fd07f400ace",
+    "solutions/level2/temp63.py": "f806e2f7b08d02b0ee922879ac453459b7c2bf2bbfac828d30b6d9b680223fc3",
+    "solutions/level2/temp65.py": "fd841731cdec768904040add9eba3e8ad8b281b51d6ec024a95f2b97e877be1b",
+    "solutions/level2/temp67.py": "42f7a173a86b8570eeab6a9b0d8e6ce09299b18fbcdb6841b1fd173732a07460",
+    "solutions/level2/temp68.py": "bc0b73f8c6eda14e7be143bb4353458d28f5ab927c627f5035a705e2392c5024",
+    "solutions/level2/temp69.py": "192a7427447a9cbcfc529e841458507fda55e8968186f635a2f80e6f13c8b7b2",
+    "solutions/level2/temp71.py": "08a5bab6f1821ac70235ea823b8a16bbc0df6593b3c5a197ba690131ad8fe9ab",
+    "solutions/level2/temp72.py": "e79e70c2dc96e003bd91c957d0883169b3b4a994635f2ca25d5a9bca04a79772",
+    "solutions/level2/temp9.py": "9b5f461399265eaa9de50686ed4b076b4d3db8bf7d9e4ff5c71b768cccf1b80a",
+    "solutions/level3/temp10.py": "fcd88889ca89b80b84e8124a9ec4b33a0edd71f0bbeefe71a3e807c7ce394795",
+    "solutions/level3/temp11.py": "cdcb00b6b6eafa770ca6914afb1647e20582fcf627eca72355daa7de6e6039ff",
+    "solutions/level3/temp12.py": "3fd3f6c41958f691aef2cb0cd2a76a0b03904976deb4635d6f5a517e05278eb5",
+    "solutions/level3/temp13.py": "6cd16bca05867a266cc03eb7d12ef328fd5352e0a4af75afccff5f5a78429573",
+    "solutions/level3/temp14.py": "4956435cf1085134a4a7e8350a8ace10ab1d2af61cacc1a4dbb30ebfcb4afcd5",
+    "solutions/level3/temp15.py": "ec8fa4374ac1a9d704da096402a0d322465f9cf8caea3d98d0b951b8a607a92e",
+    "solutions/level3/temp16.py": "bc005c03297275ba81930c25872e9e08bedfba5443a79ed79eb760c7d8535448",
+    "solutions/level3/temp17.py": "1232cfaa5cd3efd969ab1aa940a4e376f90267a5d91fd042349c48c571c4375a",
+    "solutions/level3/temp18.py": "6b8cd00c77c3d2682068757ff8cb340531b5abcc3239e698d9717860dc6addf5",
+    "solutions/level3/temp19.py": "c2e1e2b7eb35032c3de282e725692b532baab418868a77d4dd982a4b41b82862",
+    "solutions/level3/temp20.py": "6deb6bc81a6f5281ee8febcb41a736607bbc67dc21de6365aa7e84e01fb387cc",
+    "solutions/level3/temp21.py": "8fa3a3fb54fe97b549be979603176febdb80a2695653f8059d50154d88b39ac3",
+    "solutions/level3/temp26.py": "21f9baa3f3734da64e1dac31f2e557aef3add4499f41ac2c6bbf745241330ff0",
+    "solutions/level3/temp27.py": "ba1011ebb62cfa9489de1ecdedcb4743275f4ab07166f271dea54352de0f80dc",
+    "solutions/level3/temp28.py": "253b51719e6e98bb43aa5c22ca2369b1fb0d6fcb0a653ae1c0a43330613868cf",
+    "solutions/level3/temp29.py": "b079a214e581aad0482bf4c56cfd2d6d2f1ea628df25770389c52299c4396bcf",
+    "solutions/level3/temp35.py": "99cc1198f6bd31d3dbb987856caaf6d936224aa78b13431b5cdda2d19ea5c244",
+    "solutions/level3/temp36.py": "2e1fe1007ada46f57a867399ba833b4b7f9bd2122ab57f30f5742c8357d205da",
+    "solutions/level3/temp38.py": "0fd50015df59e8ae68645cd191f9e85aae4a4d0e1028af07e09b8fe828d7eefb",
+    "solutions/level3/temp49.py": "71b027b811abf27117a9beafc96292ee20f953db6a160367b85245fe1a86147b",
+    "solutions/level3/temp50.py": "3c279af98c4c599241f134fefe2de937d4c7a21389f4acfa0b1fec21f04a1353",
+    "solutions/level3/temp60.py": "7c32d79540ece212806239a35f7aaf65162575d4ae49bf2df232509cb3aff6d2",
+    "solutions/level3/temp62.py": "cec18095a35c29ff2487fd18db6c9f611da7da6c1cc02014eb3b92dacca7b235",
+    "solutions/level3/temp64.py": "7a004041ae867a74df9521f1c3961a26bdb91db7ea0018ef05f4b625eed5813f",
+    "solutions/level3/temp7.py": "a1f83fb0f8dfd396197f4365bbb4abc6714064b0d21644d4a975c072cd324a6a",
+    "solutions/level3/temp70.py": "f7ff5fdc848d792cb283642939d59ae26e898784b46e2e7db1cd7205b9a4e3d5",
+    "solutions/level3/temp72.py": "69066a9fd7d72ac16c42ffcc1c6abce4fe254d2c5f8884e297f7b07de03b720b",
+    "solutions/level3/temp8.py": "54d61c5999e3e7d1d403590986e9f2d549e84b77bbd18e2b3c6380f6b8d91fc8",
+    "solutions/level3/temp9.py": "a14522ae29990a8dc847a8a28f17477a52fae26f353f7eac647506a3407287b8",
+    "solutions/level4/temp35.py": "7eee4e0d747c309a1cb00b957d7c7813e8887e3cd0e84ad2ab8f3ea8a3c6df7c",
+    "solutions/level4/temp53.py": "b724ba7674f279765e3e1ad64d083e027cd23ecff936b4af9d8c9be2e3caa0d2",
+    "solutions/level4/temp58.py": "006efd0b19afac35edc2134d826fa5ea80a5fcd4838a989fcab4f6665279a6a4",
+    "solutions/level4/temp67.py": "3c467557d8df56764be6397b3c4171b607edc06779bc516ea71a6863ee5491fe",
+    "solutions/level4/temp72.py": "a3fc6e01c83b4ab8db264c9f555c8b51b09daf04321bccdebd425285e8f72363",
+    "solutions/level5/temp38.py": "b097b7f29395ca7b30fd74b037a68121934b7c4f8bc498a579980c31ceed7e22",
+    "solutions/level5/temp62.py": "de101f5063e68a290b6cb6a866655d0031d7547c55d78b32563e0392c10d483c"
+  },
+  "tasks": {
+    "L1Q1": {
+      "function": "single",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L1Q10": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp10.py"
+    },
+    "L1Q11": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp11.py"
+    },
+    "L1Q12": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp12.py"
+    },
+    "L1Q13": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp13.py"
+    },
+    "L1Q14": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level1/temp14.py"
+    },
+    "L1Q15": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp15.py"
+    },
+    "L1Q16": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp16.py"
+    },
+    "L1Q17": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp17.py"
+    },
+    "L1Q18": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp18.py"
+    },
+    "L1Q19": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp19.py"
+    },
+    "L1Q2": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp2.py"
+    },
+    "L1Q20": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp20.py"
+    },
+    "L1Q21": {
+      "function": "single",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L1Q22": {
+      "function": "single",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L1Q23": {
+      "function": "single",
+      "goal_stage": "P0",
+      "literal_assertions": 3,
+      "source": "evaluate/references.py"
+    },
+    "L1Q24": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp24.py"
+    },
+    "L1Q25": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp25.py"
+    },
+    "L1Q26": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp26.py"
+    },
+    "L1Q27": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level1/temp27.py"
+    },
+    "L1Q28": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level1/temp28.py"
+    },
+    "L1Q29": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp29.py"
+    },
+    "L1Q3": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level1/temp3.py"
+    },
+    "L1Q30": {
+      "function": "single",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "evaluate/references.py"
+    },
+    "L1Q31": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp31.py"
+    },
+    "L1Q32": {
+      "function": "annotations",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L1Q33": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level1/temp33.py"
+    },
+    "L1Q34": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp34.py"
+    },
+    "L1Q35": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp35.py"
+    },
+    "L1Q36": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp36.py"
+    },
+    "L1Q37": {
+      "function": "substructure",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "evaluate/references.py"
+    },
+    "L1Q38": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp38.py"
+    },
+    "L1Q39": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp39.py"
+    },
+    "L1Q4": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp4.py"
+    },
+    "L1Q40": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp40.py"
+    },
+    "L1Q41": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp41.py"
+    },
+    "L1Q42": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp42.py"
+    },
+    "L1Q43": {
+      "function": "functional_groups",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "evaluate/references.py"
+    },
+    "L1Q44": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp44.py"
+    },
+    "L1Q45": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp45.py"
+    },
+    "L1Q46": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp46.py"
+    },
+    "L1Q47": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp47.py"
+    },
+    "L1Q48": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp48.py"
+    },
+    "L1Q49": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp49.py"
+    },
+    "L1Q5": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp5.py"
+    },
+    "L1Q50": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp50.py"
+    },
+    "L1Q51": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level1/temp51.py"
+    },
+    "L1Q52": {
+      "function": "simple",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L1Q53": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp53.py"
+    },
+    "L1Q54": {
+      "function": "annotations",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L1Q55": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level1/temp55.py"
+    },
+    "L1Q56": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp56.py"
+    },
+    "L1Q57": {
+      "function": "atomic_values",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L1Q58": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level1/temp58.py"
+    },
+    "L1Q59": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level1/temp59.py"
+    },
+    "L1Q6": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp6.py"
+    },
+    "L1Q60": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp60.py"
+    },
+    "L1Q61": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level1/temp61.py"
+    },
+    "L1Q62": {
+      "function": "simple",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L1Q63": {
+      "function": "atomic_values",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L1Q64": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level1/temp64.py"
+    },
+    "L1Q65": {
+      "function": "single",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L1Q66": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level1/temp66.py"
+    },
+    "L1Q67": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp67.py"
+    },
+    "L1Q68": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp68.py"
+    },
+    "L1Q69": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp69.py"
+    },
+    "L1Q7": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp7.py"
+    },
+    "L1Q70": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp70.py"
+    },
+    "L1Q71": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp71.py"
+    },
+    "L1Q72": {
+      "function": "single",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L1Q73": {
+      "function": "single",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L1Q74": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp74.py"
+    },
+    "L1Q75": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level1/temp75.py"
+    },
+    "L1Q8": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp8.py"
+    },
+    "L1Q9": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level1/temp9.py"
+    },
+    "L2Q1": {
+      "function": "similarity",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q10": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level2/temp10.py"
+    },
+    "L2Q11": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level2/temp11.py"
+    },
+    "L2Q12": {
+      "function": "simple",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L2Q13": {
+      "function": "simple",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L2Q14": {
+      "function": "simple",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L2Q15": {
+      "function": "random_edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q16": {
+      "function": "random_edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q17": {
+      "function": "random_edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q18": {
+      "function": "random_edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q19": {
+      "function": "geometry",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q2": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level2/temp2.py"
+    },
+    "L2Q20": {
+      "function": "geometry",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q21": {
+      "function": "geometry",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q22": {
+      "function": "geometry",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q23": {
+      "function": "geometry",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q24": {
+      "function": "geometry",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q25": {
+      "function": "geometry",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q26": {
+      "function": "geometry",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q27": {
+      "function": "geometry",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q28": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp28.py"
+    },
+    "L2Q29": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp29.py"
+    },
+    "L2Q3": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level2/temp3.py"
+    },
+    "L2Q30": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp30.py"
+    },
+    "L2Q31": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp31.py"
+    },
+    "L2Q32": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp32.py"
+    },
+    "L2Q33": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp33.py"
+    },
+    "L2Q35": {
+      "function": "random_valid",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q36": {
+      "function": "geometry",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q37": {
+      "function": "local_edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/edits.py"
+    },
+    "L2Q38": {
+      "function": "local_edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/edits.py"
+    },
+    "L2Q39": {
+      "function": "random_edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q4": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp4.py"
+    },
+    "L2Q40": {
+      "function": "local_edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/edits.py"
+    },
+    "L2Q41": {
+      "function": "local_edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/edits.py"
+    },
+    "L2Q42": {
+      "function": "local_edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/edits.py"
+    },
+    "L2Q43": {
+      "function": "local_edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/edits.py"
+    },
+    "L2Q44": {
+      "function": "random_smiles",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q46": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp46.py"
+    },
+    "L2Q47": {
+      "function": "projection",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L2Q48": {
+      "function": "projection",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L2Q49": {
+      "function": "kmeans_groups",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q5": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp5.py"
+    },
+    "L2Q50": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp50.py"
+    },
+    "L2Q51": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp51.py"
+    },
+    "L2Q52": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp52.py"
+    },
+    "L2Q53": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp53.py"
+    },
+    "L2Q54": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp54.py"
+    },
+    "L2Q55": {
+      "function": "common_substructure",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L2Q56": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp56.py"
+    },
+    "L2Q57": {
+      "function": "simple",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L2Q58": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp58.py"
+    },
+    "L2Q59": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp59.py"
+    },
+    "L2Q6": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level2/temp6.py"
+    },
+    "L2Q60": {
+      "function": "standardize",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L2Q61": {
+      "function": "graph",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "evaluate/references.py"
+    },
+    "L2Q62": {
+      "function": "mapped_reaction",
+      "goal_stage": "P1",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L2Q63": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp63.py"
+    },
+    "L2Q65": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level2/temp65.py"
+    },
+    "L2Q66": {
+      "function": "ranked_similarities",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L2Q67": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp67.py"
+    },
+    "L2Q68": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 3,
+      "source": "solutions/level2/temp68.py"
+    },
+    "L2Q69": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp69.py"
+    },
+    "L2Q7": {
+      "function": "simple",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L2Q70": {
+      "function": "butina",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L2Q71": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level2/temp71.py"
+    },
+    "L2Q72": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level2/temp72.py"
+    },
+    "L2Q8": {
+      "function": "simple",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L2Q9": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level2/temp9.py"
+    },
+    "L3Q1": {
+      "function": "template",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L3Q10": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp10.py"
+    },
+    "L3Q11": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp11.py"
+    },
+    "L3Q12": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp12.py"
+    },
+    "L3Q13": {
+      "function": "level_function",
+      "goal_stage": "P1",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp13.py"
+    },
+    "L3Q14": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp14.py"
+    },
+    "L3Q15": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp15.py"
+    },
+    "L3Q16": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp16.py"
+    },
+    "L3Q17": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp17.py"
+    },
+    "L3Q18": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp18.py"
+    },
+    "L3Q19": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp19.py"
+    },
+    "L3Q2": {
+      "function": "template",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L3Q20": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp20.py"
+    },
+    "L3Q21": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp21.py"
+    },
+    "L3Q22": {
+      "function": "template",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L3Q23": {
+      "function": "template",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L3Q24": {
+      "function": "reaction_balance",
+      "goal_stage": "P0",
+      "literal_assertions": 5,
+      "source": "evaluate/references.py"
+    },
+    "L3Q25": {
+      "function": "template",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "evaluate/references.py"
+    },
+    "L3Q26": {
+      "function": "level_function",
+      "goal_stage": "P1",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp26.py"
+    },
+    "L3Q27": {
+      "function": "level_function",
+      "goal_stage": "P1",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp27.py"
+    },
+    "L3Q28": {
+      "function": "level_function",
+      "goal_stage": "P1",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp28.py"
+    },
+    "L3Q29": {
+      "function": "level_function",
+      "goal_stage": "P1",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp29.py"
+    },
+    "L3Q3": {
+      "function": "template",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L3Q33": {
+      "function": "definitions",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L3Q35": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp35.py"
+    },
+    "L3Q36": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp36.py"
+    },
+    "L3Q37": {
+      "function": "definitions",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "evaluate/references.py"
+    },
+    "L3Q38": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp38.py"
+    },
+    "L3Q4": {
+      "function": "simple",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L3Q40": {
+      "function": "local_edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/edits.py"
+    },
+    "L3Q41": {
+      "function": "local_edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/edits.py"
+    },
+    "L3Q42": {
+      "function": "swap",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L3Q43": {
+      "function": "local_edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/edits.py"
+    },
+    "L3Q44": {
+      "function": "template",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L3Q45": {
+      "function": "template",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L3Q46": {
+      "function": "template",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L3Q49": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level3/temp49.py"
+    },
+    "L3Q5": {
+      "function": "simple",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L3Q50": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level3/temp50.py"
+    },
+    "L3Q52": {
+      "function": "simple",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L3Q53": {
+      "function": "difference_fp",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L3Q54": {
+      "function": "boc",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L3Q55": {
+      "function": "boc",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L3Q56": {
+      "function": "swap",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L3Q57": {
+      "function": "matched_pairs",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/analysis_tasks.py"
+    },
+    "L3Q6": {
+      "function": "template",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L3Q60": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp60.py"
+    },
+    "L3Q61": {
+      "function": "cycloaddition",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L3Q62": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp62.py"
+    },
+    "L3Q64": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp64.py"
+    },
+    "L3Q65": {
+      "function": "definitions",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L3Q69": {
+      "function": "definitions",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L3Q7": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp7.py"
+    },
+    "L3Q70": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level3/temp70.py"
+    },
+    "L3Q71": {
+      "function": "supervised",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/analysis_tasks.py"
+    },
+    "L3Q72": {
+      "function": "generation_summary",
+      "goal_stage": "P0",
+      "literal_assertions": 3,
+      "source": "evaluate/references.py"
+    },
+    "L3Q8": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp8.py"
+    },
+    "L3Q9": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level3/temp9.py"
+    },
+    "L4Q1": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q10": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q11": {
+      "function": "trim_scaffold",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "evaluate/references.py"
+    },
+    "L4Q12": {
+      "function": "oxygen",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L4Q13": {
+      "function": "stereo",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L4Q14": {
+      "function": "edit",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q15": {
+      "function": "edit",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q16": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q17": {
+      "function": "ester_products",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "evaluate/references.py"
+    },
+    "L4Q18": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q19": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q2": {
+      "function": "edit",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q20": {
+      "function": "edit",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q22": {
+      "function": "edit",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q23": {
+      "function": "single_ring_products",
+      "goal_stage": "P1",
+      "literal_assertions": 3,
+      "source": "evaluate/references.py"
+    },
+    "L4Q24": {
+      "function": "edit",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q25": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q26": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q27": {
+      "function": "edit",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q28": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q29": {
+      "function": "edit",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q3": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q30": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q31": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q32": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q33": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q34": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q35": {
+      "function": "level_function",
+      "goal_stage": "P1",
+      "literal_assertions": 1,
+      "source": "solutions/level4/temp35.py"
+    },
+    "L4Q36": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q37": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q38": {
+      "function": "edit",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q39": {
+      "function": "edit",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q4": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q40": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q41": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q42": {
+      "function": "edit",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q43": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q44": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q45": {
+      "function": "split_mass",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L4Q46": {
+      "function": "edit",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q47": {
+      "function": "edit",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q48": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q49": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q5": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q50": {
+      "function": "stereo",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L4Q51": {
+      "function": "multistep",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L4Q52": {
+      "function": "polar",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L4Q53": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level4/temp53.py"
+    },
+    "L4Q54": {
+      "function": "polar",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L4Q55": {
+      "function": "swap",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L4Q56": {
+      "function": "improve",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/analysis_tasks.py"
+    },
+    "L4Q57": {
+      "function": "backtrack",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L4Q58": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "solutions/level4/temp58.py"
+    },
+    "L4Q59": {
+      "function": "parsing",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L4Q6": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q60": {
+      "function": "sequential",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L4Q61": {
+      "function": "swap",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L4Q62": {
+      "function": "multistep",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L4Q63": {
+      "function": "export",
+      "goal_stage": "P0",
+      "literal_assertions": 2,
+      "source": "evaluate/references.py"
+    },
+    "L4Q64": {
+      "function": "kmeans_groups",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L4Q65": {
+      "function": "rounds",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L4Q66": {
+      "function": "multistep",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L4Q67": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "solutions/level4/temp67.py"
+    },
+    "L4Q68": {
+      "function": "isomers",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L4Q69": {
+      "function": "top_sa",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L4Q7": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q70": {
+      "function": "definitions",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L4Q71": {
+      "function": "library_queries",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L4Q72": {
+      "function": "ranked_substituents",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L4Q73": {
+      "function": "multistep",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L4Q74": {
+      "function": "cascade",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L4Q75": {
+      "function": "library_queries",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L4Q8": {
+      "function": "edit",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/conditional.py"
+    },
+    "L4Q9": {
+      "function": "optimize",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q1": {
+      "function": "focused",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q10": {
+      "function": "select",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q11": {
+      "function": "screen",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q12": {
+      "function": "screen",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L5Q13": {
+      "function": "screen",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q14": {
+      "function": "screen",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L5Q15": {
+      "function": "screen",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L5Q16": {
+      "function": "screen",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q17": {
+      "function": "screen",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q18": {
+      "function": "screen",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L5Q19": {
+      "function": "screen",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q2": {
+      "function": "enumeration",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    },
+    "L5Q20": {
+      "function": "screen",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q21": {
+      "function": "optimize",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q22": {
+      "function": "optimize",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q23": {
+      "function": "optimize",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q24": {
+      "function": "optimize",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q26": {
+      "function": "optimize",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q27": {
+      "function": "optimize",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q28": {
+      "function": "optimize",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q29": {
+      "function": "fragments",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q3": {
+      "function": "fragments",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q30": {
+      "function": "fragments",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q31": {
+      "function": "enumeration",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q32": {
+      "function": "select",
+      "goal_stage": "P2",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q33": {
+      "function": "screen",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q34": {
+      "function": "select",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q35": {
+      "function": "fragments",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q36": {
+      "function": "select",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q37": {
+      "function": "select",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q38": {
+      "function": "level_function",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "solutions/level5/temp38.py"
+    },
+    "L5Q39": {
+      "function": "screen",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q4": {
+      "function": "match_pool",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q40": {
+      "function": "enumeration",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q41": {
+      "function": "fragments",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q42": {
+      "function": "growth",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/analysis_tasks.py"
+    },
+    "L5Q43": {
+      "function": "rearrange",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q44": {
+      "function": "fragments",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q45": {
+      "function": "fragments",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q46": {
+      "function": "conformer",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q47": {
+      "function": "fragments",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q48": {
+      "function": "match_pool",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q49": {
+      "function": "representatives",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q5": {
+      "function": "common_substructure",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q51": {
+      "function": "maxmin",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q52": {
+      "function": "fragments",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q53": {
+      "function": "swap",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q54": {
+      "function": "supervised",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/analysis_tasks.py"
+    },
+    "L5Q55": {
+      "function": "supervised",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/analysis_tasks.py"
+    },
+    "L5Q56": {
+      "function": "matched_pairs",
+      "goal_stage": "P1",
+      "literal_assertions": 1,
+      "source": "evaluate/analysis_tasks.py"
+    },
+    "L5Q57": {
+      "function": "focused",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q58": {
+      "function": "evolve",
+      "goal_stage": "P1",
+      "literal_assertions": 0,
+      "source": "evaluate/analysis_tasks.py"
+    },
+    "L5Q59": {
+      "function": "screening_pipeline",
+      "goal_stage": "P2",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q6": {
+      "function": "fragments",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q60": {
+      "function": "maxmin",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q61": {
+      "function": "screening_pipeline",
+      "goal_stage": "P2",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q62": {
+      "function": "generation_summary",
+      "goal_stage": "P0",
+      "literal_assertions": 3,
+      "source": "evaluate/references.py"
+    },
+    "L5Q63": {
+      "function": "supervised",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/analysis_tasks.py"
+    },
+    "L5Q64": {
+      "function": "domain",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/analysis_tasks.py"
+    },
+    "L5Q7": {
+      "function": "rearrange",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/final_tasks.py"
+    },
+    "L5Q8": {
+      "function": "enumeration",
+      "goal_stage": "P0",
+      "literal_assertions": 0,
+      "source": "evaluate/references.py"
+    },
+    "L5Q9": {
+      "function": "enumeration",
+      "goal_stage": "P0",
+      "literal_assertions": 1,
+      "source": "evaluate/references.py"
+    }
+  }
+}

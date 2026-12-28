@@ -15,10 +15,11 @@ The [configuration key](configurations.csv) maps source identifiers to names. Th
 
 ## Fields
 
-- `task_id`, `stage`, `openness` and optional `case_id` link each record to the [question metadata](../data/questions_v2/questions.csv) or [paired questions](../audit/v2/transfer_pilot/chemistry.jsonl).
+- `task_id`, `stage`, `openness` and optional `case_id` link each record to the [question metadata](../data/questions.csv) or [paired questions](../audit/transfer_pilot/chemistry.jsonl).
 - `primary` is the frozen binary decision. For code, `decision` indicates human adjudication, automation, or terminal length failure. An annotator resolved uncertain or disputed cases. For chemistry it describes direct-answer correctness.
-- `rules` and `rule_state` describe the final rule replay. Only demonstrated passes earn one point. Inconclusive checks receive zero. The replay never changes a frozen primary decision. `judge` is the LLM judge with the common final-length rule. These fields are empty for chemistry questions.
+- `rules` and `rule_state` describe the final rule replay. Only demonstrated passes earn one point. Inconclusive checks receive zero. The same rule-only checks apply across experimental groups. Human decisions and judge votes do not enter the rule score. `judge` is the LLM judge with the common final-length rule. These fields are empty for chemistry questions.
 - `finish` is the selected attempt's recorded stop reason. Unknown records lack historical metadata. `selected_limit` is the logged output budget where available. Only length stops could trigger a larger budget. The replacement was taken without comparing scores.
+- `output_review` records manual inspection of incomplete or unparsable programs. The values are `code_cut`, `no_answer_after_think` and `syntax_error`. A blank means no such annotation. The `length` column in the model table counts recorded length stops only. For the broader first-turn count, include rows with `finish=length` or either of the first two review labels.
 - `refusal` distinguishes an empty answer from a partial fragment in the Claude Opus 5.5 provider-refusal audit. A blank field elsewhere makes no claim about unrecorded causes. The provider code and OpenRouter filter category agreed on all 73 records.
 - `unmarked_input` groups four diagnostics for a program returning the input property on a failed condition without signaling that the operation was skipped. It is an analysis flag, independent of the reporting denominator.
 - `fixed_call` covers 3,850 initial programs on 154 fixed-goal tasks, excluding seven file tasks. Only `returned` means that all example calls returned a value other than None. This diagnostic does not determine the primary decision.
@@ -29,4 +30,4 @@ The [configuration key](configurations.csv) maps source identifiers to names. Th
 
 ## Reading the comparisons
 
-One annotator adjudicated uncertain or conflicting cases. Rule replay and adjudication share execution evidence. The [reference self-checks](reference_checks.csv) test reference implementations. [Version dates](timeline.csv) follow catalog identifiers or dated provider releases.
+One annotator adjudicated uncertain or conflicting cases. Rule replay and adjudication share execution evidence. The [reference self-checks](reference_checks.csv) test reference implementations. [Model release dates](timeline.csv) follow catalog identifiers or dated provider releases.

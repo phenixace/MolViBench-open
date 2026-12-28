@@ -157,7 +157,8 @@ def _kill_proc_tree(pid: int):
 
 def execute_function_subprocess(filepath: str, func_name: str, args: list, kwargs: dict,
                                 timeout: int = DEFAULT_TIMEOUT,
-                                seed: Optional[int] = None) -> dict:
+                                seed: Optional[int] = None, *, task_id: Optional[str] = None,
+                                dataframe: bool = False) -> dict:
     """
     Execute a function from a file in an isolated subprocess.
     Uses JSON for results. A subprocess alone is not a security sandbox.
@@ -186,6 +187,15 @@ try:
     np.random.seed({seed!r})
 except Exception:
     pass
+
+geometry = {task_id in ("L2Q19", "L2Q24")!r}
+sampling = None
+if geometry:
+    sys.path.insert(0, {os.path.dirname(os.path.abspath(__file__))!r})
+    from conformer_evidence import encode_mol, observe_sampling
+    sys.path.pop(0)
+    if {task_id == "L2Q24"!r}:
+        sampling = observe_sampling()
 
 # Add parent directory to path
 sys.path.insert(0, os.path.dirname(r"{filepath}"))
@@ -248,6 +258,8 @@ def smart_serialize(obj):
         try:
             from rdkit import Chem
             if hasattr(obj, "GetNumAtoms"):
+                if geometry and isinstance(obj, Chem.Mol):
+                    return encode_mol(obj)
                 smi = Chem.MolToSmiles(obj)
                 return {{"__type__": "rdkit.Mol", "smiles": smi,
                          "num_atoms": obj.GetNumAtoms()}}
@@ -299,6 +311,9 @@ if func is None:
 import ast
 args = ast.literal_eval({repr(args)!r})
 kwargs = ast.literal_eval({repr(kwargs)!r})
+if {dataframe!r}:
+    import pandas as pd
+    args = (pd.DataFrame(args[0]), *args[1:])
 if {seed!r} is not None and "seed" not in kwargs:
     try:
         signature = inspect.signature(func)
@@ -315,6 +330,8 @@ if {seed!r} is not None and "seed" not in kwargs:
 try:
     output = func(*args, **kwargs)
     serialized = smart_serialize(output)
+    if sampling is not None:
+        serialized = {{"__type__": "conformer_run", "output": serialized, "sampling": sampling}}
     result = {{"success": True, "output": serialized, "error": None, "syntax_error": False, "runtime_error": False}}
 except Exception as e:
     tb = traceback.format_exc()

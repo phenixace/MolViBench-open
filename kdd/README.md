@@ -32,15 +32,15 @@ Supply the `messages` array to the model. Save one configuration and run per his
 The reference solutions were manually designed and verified. Use a fresh environment with RDKit 2025.03.3. These commands use the `build` directory created above.
 
 ```sh
-python -m pip install -r requirements-eval.txt
-python audit/question_review/compile_v2.py --check
-python audit/v2/seal.py
-python audit/v2/verify.py build/reference_checks.csv 42 43 44
+python -m pip install -r requirements.txt
+export PYTHONHASHSEED=42
+python audit/seal.py
+python audit/verify.py build/reference_checks.csv 42 43 44
 python -m unittest discover -s tests
-python -m evaluate.v2 examples --task L1Q2 --out build/example.json
+python -m evaluate examples --task L1Q2 --out build/example.json
 ```
 
-The last command runs a [molecular formula example](examples/P0/level1/temp2.py). **The runner executes Python code.** Run only trusted programs locally. Isolate untrusted code from the host, network and credentials. See the [evaluation guide](audit/v2/README.md) for automatic checks and adjudication.
+The last command runs a [molecular formula example](examples/P0/level1/temp2.py). **The runner executes Python code.** Run only trusted programs locally. Isolate untrusted code from the host, network and credentials. See the [evaluation guide](audit/README.md) for automatic checks and adjudication.
 
 ## Review submissions
 
@@ -56,7 +56,7 @@ See the [task mapping](data/task_workflows.csv) and [workflow definitions](data/
 python figures/kdd_charts.py build/figures
 ```
 
-The [version table](results/timeline.csv) gives the source for each date.
+The [model timeline](results/timeline.csv) gives the source for each date.
 
 ## License
 

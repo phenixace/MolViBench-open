@@ -156,35 +156,3 @@ def task_cases(filepath, sampled, limit):
     if cases is not None:
         return [(deepcopy(list(args)), {}) for args in cases[:limit]]
     return None
-
-
-def execute_case(execute, level, q, path, name, args, kwargs, timeout, seed):
-    """Check the exported molecule itself for file-writing tasks, in a fresh directory."""
-    if level != 2 or q not in (28, 29, 30):
-        return execute(path, name, deepcopy(args), deepcopy(kwargs), timeout, seed=seed)
-
-    from tempfile import TemporaryDirectory
-    from rdkit import Chem
-
-    extension = {28: 'sdf', 29: 'pdb', 30: 'mol'}[q]
-    with TemporaryDirectory() as folder:
-        target = Path(folder) / f"output.{extension}"
-        result = execute(path, name, [args[0], str(target)], {}, timeout, seed=seed)
-        if not result['success']:
-            return result
-        result['output'] = None
-        if target.is_symlink() or not target.is_file() or target.stat().st_size > 2_000_000:
-            return result
-        try:
-            if q == 28:
-                records = list(Chem.SDMolSupplier(str(target)))
-                mol = records[0] if len(records) == 1 else None
-            elif q == 29:
-                mol = Chem.MolFromPDBFile(str(target))
-            else:
-                mol = Chem.MolFromMolFile(str(target))
-            if mol is not None:
-                result['output'] = Chem.MolToSmiles(mol)
-        except (OSError, ValueError, RuntimeError):
-            pass
-        return result

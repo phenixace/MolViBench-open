@@ -151,7 +151,7 @@ def timeline(summary, directory):
         edgecolor=BLUE,
         linewidth=1,
     )
-    ax.text(0.812, 1.095, "Reasoning mode", fontsize=7.6, transform=ax.transAxes, va="center", color=MUTED)
+    ax.text(0.812, 1.095, "Thinking mode", fontsize=7.6, transform=ax.transAxes, va="center", color=MUTED)
     best = []
     for r in sorted(rows, key=lambda r: (point(r)[0], -point(r)[1])):
         if not best or point(r)[1] > point(best[-1])[1]:
@@ -161,7 +161,7 @@ def timeline(summary, directory):
     # Offsets in printer's points, without changing any dates or scores.
     pos = {
         "DeepSeek V3.2": (-1, 8, "center"),
-        "DeepSeek V3.2 (reasoning)": (6, -8, "left"),
+        "DeepSeek V3.2 (thinking)": (6, -8, "left"),
         "GPT-5.2 Codex": (-7, 9, "right"),
         "Kimi K2.5": (8, -2, "left"),
         "Claude Opus 4.6 (thinking)": (-8, 6, "right"),
@@ -192,7 +192,7 @@ def timeline(summary, directory):
         reasoning = "(" in key
         label = key.split(" (")[0].replace("Claude ", "")
         if reasoning:
-            label += " (R)"
+            label += " (T)"
         if r in best or key == "Claude Opus 4.6":
             label += f"  {y:.1f}"
         c = GREEN if r in best else BLUE

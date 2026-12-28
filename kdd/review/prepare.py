@@ -11,9 +11,9 @@ from secrets import token_hex
 if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from evaluate.v2.catalog import TASKS, prompt
-from evaluate.v2.checks import primitive
-from evaluate.v2.runner import witness
+from evaluate.catalog import TASKS, prompt
+from evaluate.checks import primitive
+from evaluate.runner import witness
 
 
 @lru_cache(maxsize=16)

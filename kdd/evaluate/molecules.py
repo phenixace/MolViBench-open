@@ -12,9 +12,7 @@ import random
 # ============================================================
 # Single-Molecule Test Pool — stratified by complexity
 # ============================================================
-# Three tiers ensure every evaluation round tests code on both
-# trivial and realistic inputs.  The stratified_sample() function
-# draws from each tier so that Exec% reflects true robustness.
+# stratified_sample() draws molecules from each of the three complexity tiers.
 
 TIER_SIMPLE = [
     "CCCCCC",                       # hexane (saturated chain)
@@ -46,7 +44,7 @@ TIER_COMPLEX = [
     "COc1cc(Cl)ccc1C(=O)NNC(=O)c1ccc(C=O)cc1",
 ]
 
-# Flat pool (for backward compat — used by MOLECULE_PAIRS, etc.)
+# Molecule pool for paired examples
 SINGLE_MOLECULES = TIER_SIMPLE + TIER_MEDIUM + TIER_COMPLEX
 
 

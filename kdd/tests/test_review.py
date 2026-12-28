@@ -5,7 +5,7 @@ import re
 import unittest
 
 from review.prepare import prepare, examples
-from evaluate.v2.catalog import prompt
+from evaluate.catalog import prompt
 
 
 class ReviewTests(unittest.TestCase):
@@ -47,7 +47,7 @@ class ReviewTests(unittest.TestCase):
             self.assertNotIn("decision", record)
 
     def test_worker_messages(self):
-        from audit.v2.review_outputs import english_error
+        from audit.review_outputs import english_error
         self.assertEqual(english_error("ValueError · \u975e\u6709\u9650\u503c"),
                          "ValueError · Nonfinite value")
         self.assertEqual(english_error("RuntimeError"), "RuntimeError")
