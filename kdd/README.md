@@ -1,6 +1,6 @@
 # MolViBench: Evaluating LLMs on Molecular Vibe Coding
 
-MolViBench tests whether a model can turn a chemist’s request into a working Python function. It includes 338 initial requests, 268 first follow-ups and 53 second follow-ups. The [main results](results/scores.csv) cover 23 models in 25 configurations.
+MolViBench tests whether a model can turn a chemist’s request into a working Python function. It includes 338 initial requests, 268 first follow-ups and 53 second follow-ups. The [main results](results/scores.csv) include one row per model for 23 models. A [paired comparison](results/thinking.csv) tests thinking mode on the same 338 requests for Claude Opus 4.6 and DeepSeek V3.2.
 
 ## Reproduce the scores
 
@@ -10,7 +10,9 @@ Run from this directory with Python 3.10 or later. The calculation uses the stan
 python reproduce.py --out build
 ```
 
-Compare `build/scores.csv`, `build/diagnostics.json` and `build/workflows.csv` with the [published tables and diagnostics](results/README.md). Choose a new output directory for each run. The primary score is the fraction of requests that passed execution-based evaluation with human adjudication. The other columns report a rule-only replay and an LLM judge.
+Compare `build/scores.csv`, `build/thinking.csv`, `build/diagnostics.json` and `build/workflows.csv` with the [published tables and diagnostics](results/README.md). Choose a new output directory for each run. The primary score is the fraction of requests that passed execution-based evaluation with human adjudication. The other columns report a rule-only replay and an LLM judge.
+
+Model and workflow scores use 7,774 initial responses. The evaluator diagnostics include the two thinking runs for a total of 8,450 responses. The fixed-call diagnostic covers the 154 eligible tasks in all 25 runs.
 
 ## Generate requests
 
@@ -56,7 +58,7 @@ See the [task mapping](data/task_workflows.csv) and [workflow definitions](data/
 python figures/kdd_charts.py build/figures
 ```
 
-The [model timeline](results/timeline.csv) gives the source for each date.
+The [model timeline](results/timeline.csv) gives the source for each date. The timeline and the initial pass rates use one run per model. The script also writes `intervals.json` with the level-adjusted O1 minus O2 gap and the paired change after the first follow-up. Both use 10,000 task resamples and report 95% intervals in percentage points.
 
 ## License
 

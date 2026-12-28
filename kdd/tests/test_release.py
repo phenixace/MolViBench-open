@@ -63,9 +63,13 @@ class ReleaseTests(unittest.TestCase):
 
         read = calc.read
         data = read("results/outcomes.csv")
-        main = [r for r in data if r["scope"] == "P0"]
-        configs = {r["configuration"]: r["display"] for r in read("results/configurations.csv")}
+        configs = {r["configuration"]: r["display"] for r in read("results/configurations.csv")
+                   if r["main"] == "1"}
+        main = [r for r in data if r["scope"] == "P0" and r["configuration"] in configs]
         scores, stats = reproduce()
+        self.assertEqual({r["model"] for r in scores}, set(configs.values()))
+        self.assertEqual(stats["models"], len(configs))
+        self.assertEqual(stats["n"], len(main))
         for field in ("primary", "judge", "rules"):
             self.assertEqual(stats[field], round(100 * sum(r[field] == "1" for r in main) / len(main), 1))
         self.assertEqual(sum(x["passed"] for x in scores), sum(x["primary"] == "1" for x in main))
@@ -81,6 +85,32 @@ class ReleaseTests(unittest.TestCase):
         counts = {r["model"]: r["passed"] for r in scores}
         self.assertEqual({r["model"]: r["passed"] for r in updated},
                          {model: total - (model == m) for model, total in counts.items()})
+
+    def test_thinking_pairs_and_response_diagnostics(self):
+        from reproduce import read
+        p0 = [r for r in read("results/outcomes.csv") if r["scope"] == "P0"]
+        cfg = read("results/configurations.csv")
+        names = {r["configuration"]: r["display"] for r in cfg if r["main"] == "1"}
+        modes = {r["configuration"]: r["thinking_for"] for r in cfg if r["thinking_for"]}
+        self.assertEqual((len(names), len(modes)), (23, 2))
+        exports = {}
+        _, stats = reproduce(output=exports)
+        pairs = {r["model"]: r for r in exports["thinking.csv"]}
+        self.assertEqual(set(pairs), {names[m] for m in modes.values()})
+        for mode, standard in modes.items():
+            x, y = [{r["task_id"] for r in p0 if r["configuration"] == m and r["primary"] == "1"}
+                    for m in (standard, mode)]
+            result = pairs[names[standard]]
+            self.assertEqual((result["standard_passed"], result["thinking_passed"]), (len(x), len(y)))
+            self.assertEqual((result["gains"], result["losses"]), (len(y - x), len(x - y)))
+        all_p0 = stats["all_p0"]
+        self.assertEqual(all_p0["n"], len(p0))
+        self.assertEqual(all_p0["n"] - stats["n"], sum(p["n"] for p in pairs.values()))
+        self.assertEqual(all_p0["judge_agreements"], sum(r["primary"] == r["judge"] for r in p0))
+        self.assertEqual(all_p0["fixed_call_n"], sum(bool(r["fixed_call"]) for r in p0))
+        self.assertEqual(all_p0["negative_controls"]["flagged"], sum(r["unmarked_input"] == "1" for r in p0))
+        for row in exports["workflows.csv"]:
+            self.assertEqual(row["n"], len(names) * row["tasks"])
 
     def test_partial_results_are_rejected(self):
         from unittest.mock import patch

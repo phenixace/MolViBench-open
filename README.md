@@ -10,7 +10,7 @@ From the repository root, export all initial requests with `python kdd/export_pr
 
 ## Results
 
-The [model table](kdd/results/scores.csv) reports human-adjudicated execution-based evaluation for 23 models in 25 configurations. To recompute scores from [task-level decisions](kdd/results/outcomes.csv), use Python 3.10 or later.
+The [model table](kdd/results/scores.csv) ranks 23 models using human-adjudicated execution. The [thinking-mode comparison](kdd/results/thinking.csv) reports the two additional paired runs separately. To recompute scores from [task-level decisions](kdd/results/outcomes.csv), use Python 3.10 or later.
 
 ```sh
 cd kdd

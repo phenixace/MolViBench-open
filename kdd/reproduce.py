@@ -24,6 +24,28 @@ def rate(rows, field="primary"):
     return round(100 * sum(int(r[field]) for r in rows) / len(rows), 1)
 
 
+def first_turn_summary(rows):
+    agreements = sum(r["primary"] == r["judge"] for r in rows)
+    fixed = [r for r in rows if r["fixed_call"]]
+    return dict(n=len(rows), passed=sum(int(r["primary"]) for r in rows),
+                primary=rate(rows), judge=rate(rows, "judge"), rules=rate(rows, "rules"),
+                judge_agreements=agreements, judge_agreement=round(100 * agreements / len(rows), 1),
+                fixed_call_tasks=len({r["task_id"] for r in fixed}), fixed_call_n=len(fixed),
+                fixed_call_disagreements=sum((r["fixed_call"] == "returned") != (r["primary"] == "1")
+                                             for r in fixed))
+
+
+def conditional_comparison(left, right):
+    """Compare the two programs for each conditional task in the ranking analysis."""
+    tasks = [k for k in left if k.startswith("L4Q")]
+    left_only = [k for k in tasks if left[k]["primary"] == "1" and right[k]["primary"] == "0"]
+    unmarked = [k for k in left_only if right[k]["unmarked_input"] == "1"]
+    return dict(tasks=len(tasks), opus5_only=len(left_only),
+                astra_only=sum(right[k]["primary"] == "1" and left[k]["primary"] == "0" for k in tasks),
+                astra_unmarked_on_opus5_only=len(unmarked),
+                judge_accepts_unmarked=sum(int(right[k]["judge"]) for k in unmarked))
+
+
 def transition(before, after):
     check(set(before) >= set(after), "A previous turn is missing")
     group = sorted(after)
@@ -68,11 +90,15 @@ def reproduce(*, output=None):
     settings = {r["configuration"]: r["display"] for r in cfg if r["main"] == "1"}
     configured = {r["configuration"] for r in cfg}
     check(len(cfg) == len(configured), "Duplicate configuration")
+    thinking = {r["configuration"]: r["thinking_for"] for r in cfg if r["thinking_for"]}
+    check(not settings.keys() & thinking.keys() and set(thinking.values()) <= settings.keys()
+          and len(set(thinking.values())) == len(thinking), "Invalid thinking-mode pairing")
+    p0_runs = settings.keys() | thinking.keys()
     qa_path = ROOT / "audit/transfer_pilot/chemistry.jsonl"
     cases = {q["case_id"]: q["task_id"] for q in map(json.loads, qa_path.read_text().splitlines())}
     rows = read("results/outcomes.csv")
     scopes = Counter(r["scope"] for r in rows)
-    check(scopes == dict(P0=len(settings)*len(tasks), P1=3*len(keys["P1"]), P2=3*len(keys["P2"]),
+    check(scopes == dict(P0=len(p0_runs)*len(tasks), P1=3*len(keys["P1"]), P2=3*len(keys["P2"]),
                          dialogue_P0=len(keys["P1"]), temperature=2*len(tasks), chemistry=3*len(cases)),
           "Unexpected experiment size")
     by = defaultdict(dict)
@@ -82,7 +108,7 @@ def reproduce(*, output=None):
             check(scope == "P0" and r["primary"] == "0"
                   and r["output_review"] in {"code_cut", "no_answer_after_think", "syntax_error"},
                   "Invalid output review")
-        check(config in configured and (scope != "P0" or config in settings), "Unlisted configuration")
+        check(config in configured and (scope != "P0" or config in p0_runs), "Unlisted configuration")
         check(r["stage"] == (scope if scope in {"P1", "P2", "chemistry"} else "P0"), "Turn mismatch")
         if scope == "chemistry":
             check(cases.get(r["case_id"]) == r["task_id"] and config in settings, "Unmatched QA case")
@@ -105,16 +131,28 @@ def reproduce(*, output=None):
     check(set(by["dialogue_P0", "claude-opus-4.6"]) == keys["P1"], "Dialogue baseline mismatch")
     for name in ("opus46-repeat-t0", "opus46-t1"):
         check(set(by["temperature", name]) == set(tasks), "Incomplete temperature control")
-    main = [r for r in rows if r["scope"] == "P0"]
+    all_p0 = [r for r in rows if r["scope"] == "P0"]
+    main = [r for r in all_p0 if r["configuration"] in settings]
+    for m in p0_runs:
+        check(set(by["P0", m]) == set(tasks), "Missing task for " + m)
+    pairs = []
+    for mode, baseline in thinking.items():
+        standard, extra = by["P0", baseline], by["P0", mode]
+        delta = transition(standard, extra)
+        pairs.append(dict(model=settings[baseline], n=delta["n"],
+                          standard_passed=delta["before"], thinking_passed=delta["after"],
+                          standard_rate=rate(standard.values()), thinking_rate=rate(extra.values()),
+                          gains=delta["gains"], losses=delta["losses"]))
     results = []
     for m, label in settings.items():
         block = by["P0", m]
-        check(set(block) == set(tasks), "Missing task for " + m)
         v = list(block.values())
         stats = {f: rate([r for r in v if f in (r["task_id"][:2], r["openness"])]) for f in LEVELS+OPEN}
         results.append(dict(model=label, passed=sum(int(r["primary"]) for r in v), n=len(v),
                             primary=rate(v), **stats, rules=rate(v, "rules"), judge=rate(v, "judge"),
                             length=sum(r["finish"] == "length" for r in v),
+                            incomplete=sum(r["finish"] == "length" or r["output_review"] in
+                                           {"code_cut", "no_answer_after_think"} for r in v),
                             filtered=sum(r["finish"] == "content_filter" for r in v)))
     results.sort(key=lambda r: -r["passed"])
     top = next(m for m in settings if settings[m] == results[0]["model"])
@@ -145,23 +183,25 @@ def reproduce(*, output=None):
                    opus5=sum(int(op[k]["primary"]) for k in shared),
                    opus55=sum(int(newer[k]["primary"]) for k in shared),
                    opus5_on_refused=sum(int(op[k]["primary"]) for k in refused))
-    silent = [r for r in main if r["unmarked_input"] == "1"]
-    fixed = [r for r in main if r["fixed_call"]]
+    silent = [r for r in all_p0 if r["unmarked_input"] == "1"]
+    fixed = [r for r in all_p0 if r["fixed_call"]]
     fixed_tasks = {r["task_id"] for r in fixed}
-    for m in settings:
+    for m in p0_runs:
         check({k for k, r in by["P0", m].items() if r["fixed_call"]} == fixed_tasks,
               "Inconsistent fixed-call cohort")
     check(all(tasks[k]["openness"] == "O1" for k in fixed_tasks), "Unexpected fixed-call task")
-    stats = dict(primary=rate(main), judge=rate(main,"judge"), rules=rate(main,"rules"),
+    diagnostics = dict(**first_turn_summary(all_p0), thinking_responses=len(all_p0) - len(main),
+                       negative_controls=dict(flagged=len(silent), judge_pass=sum(int(r["judge"]) for r in silent)))
+    stats = dict(models=len(settings), **first_turn_summary(main), all_p0=diagnostics,
                  top_model=results[0], top_failures=missed, by_openness=Counter(t["openness"] for t in tasks.values()),
-                 negative_controls=dict(flagged=len(silent), judge_pass=sum(int(r["judge"]) for r in silent)),
-                 fixed_call_disagreements=sum((r["fixed_call"]=="returned") != (r["primary"]=="1") for r in fixed),
-                 opus55=compare, paired_chemistry=qa, dialogue=dialogue,
+                 opus55=compare, conditional_ranking=conditional_comparison(op, by["P0","gpt-6-astra"]),
+                 paired_chemistry=qa, dialogue=dialogue,
                  temperature={m:transition(by["P0","claude-opus-4-6"],by["temperature",m])
                               for m in ("opus46-repeat-t0","opus46-t1")})
     workflows = workflow_scores(main, tasks)
     if output is not None:
         output["workflows.csv"] = workflows
+        output["thinking.csv"] = pairs
     return results, stats
 
 

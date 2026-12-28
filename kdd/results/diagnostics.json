@@ -1,7 +1,32 @@
 {
-  "primary": 61.8,
-  "judge": 60.7,
-  "rules": 49.5,
+  "models": 23,
+  "n": 7774,
+  "passed": 4765,
+  "primary": 61.3,
+  "judge": 60.8,
+  "rules": 49.0,
+  "judge_agreements": 6588,
+  "judge_agreement": 84.7,
+  "fixed_call_tasks": 154,
+  "fixed_call_n": 3542,
+  "fixed_call_disagreements": 304,
+  "all_p0": {
+    "n": 8450,
+    "passed": 5224,
+    "primary": 61.8,
+    "judge": 60.7,
+    "rules": 49.5,
+    "judge_agreements": 7128,
+    "judge_agreement": 84.4,
+    "fixed_call_tasks": 154,
+    "fixed_call_n": 3850,
+    "fixed_call_disagreements": 344,
+    "thinking_responses": 676,
+    "negative_controls": {
+      "flagged": 341,
+      "judge_pass": 208
+    }
+  },
   "top_model": {
     "model": "Claude Opus 5",
     "passed": 300,
@@ -18,6 +43,7 @@
     "rules": 66.0,
     "judge": 82.5,
     "length": 0,
+    "incomplete": 0,
     "filtered": 0
   },
   "top_failures": {
@@ -30,11 +56,6 @@
     "O2": 138,
     "O3": 39
   },
-  "negative_controls": {
-    "flagged": 341,
-    "judge_pass": 208
-  },
-  "fixed_call_disagreements": 344,
   "opus55": {
     "by_level": {
       "L1": 0,
@@ -51,6 +72,13 @@
     "opus5": 238,
     "opus55": 215,
     "opus5_on_refused": 62
+  },
+  "conditional_ranking": {
+    "tasks": 74,
+    "opus5_only": 23,
+    "astra_only": 2,
+    "astra_unmarked_on_opus5_only": 20,
+    "judge_accepts_unmarked": 19
   },
   "paired_chemistry": {
     "Chem-R-8B": {

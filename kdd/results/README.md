@@ -4,14 +4,22 @@
 
 | Scope | Rows | Use |
 | --- | ---: | --- |
-| P0 | 8,450 | Main experiment, 25 configurations by 338 tasks |
+| P0 | 8,450 | 23 models on 338 tasks, plus two thinking runs on the same tasks |
 | dialogue_P0 | 268 | Fresh Claude Opus 4.6 baseline for the paired experiment |
-| P1 | 804 | Three configurations by 268 first follow-ups |
-| P2 | 159 | Three configurations by 53 second follow-ups |
+| P1 | 804 | Three models by 268 first follow-ups |
+| P2 | 159 | Three models by 53 second follow-ups |
 | temperature | 676 | Two additional Claude Opus 4.6 samples |
 | chemistry | 99 | Three local models by 33 direct questions on 24 fixed-goal tasks |
 
-The [configuration key](configurations.csv) maps source identifiers to names. The `main` flag marks the 25 entries in the main table. For paired comparisons use `claude-opus-4.6` for the dialogue arm and `claude-opus-4-6` for the main baseline. GPT-6 Astra and Qwen4 Max share their first responses across both analyses. Match P1 to P0 and P2 to P1 on task and configuration before counting gains and losses.
+## Selecting responses
+
+The [configuration key](configurations.csv) maps source identifiers to names. The [model ranking](scores.csv) and [workflow scores](workflows.csv) use P0 rows with `main=1`, one run per model (23 × 338 = 7,774 responses). For Claude Opus 4.6 and DeepSeek V3.2 the ranking uses standard mode.
+
+The two extra P0 runs have a `thinking_for` value pointing to their standard-mode ID. The [thinking comparison](thinking.csv) pairs each response with its standard-mode counterpart on the same task. A gain means only thinking mode passed. A loss means only standard mode passed. Rates are percentages.
+
+The top-level first-turn statistics in [diagnostics.json](diagnostics.json) use the 23 ranked models. The `conditional_ranking` block pairs Claude Opus 5 and GPT-6 Astra on the same conditional tasks. The `all_p0` block covers all 8,450 first responses, including the 676 additional thinking responses. It gives the pass rates, agreement between the judge and adjudication, negative-branch checks and fixed-call diagnostic. The latter uses only the 154 eligible tasks in each run.
+
+For the dialogue comparison use `claude-opus-4.6` for the dialogue arm and `claude-opus-4-6` for the main baseline. GPT-6 Astra and Qwen4 Max share their first responses across both analyses. Match P1 to P0 and P2 to P1 on task and configuration before counting gains and losses.
 
 ## Fields
 
@@ -19,7 +27,7 @@ The [configuration key](configurations.csv) maps source identifiers to names. Th
 - `primary` is the frozen binary decision. For code, `decision` indicates human adjudication, automation, or terminal length failure. An annotator resolved uncertain or disputed cases. For chemistry it describes direct-answer correctness.
 - `rules` and `rule_state` describe the final rule replay. Only demonstrated passes earn one point. Inconclusive checks receive zero. The same rule-only checks apply across experimental groups. Human decisions and judge votes do not enter the rule score. `judge` is the LLM judge with the common final-length rule. These fields are empty for chemistry questions.
 - `finish` is the selected attempt's recorded stop reason. Unknown records lack historical metadata. `selected_limit` is the logged output budget where available. Only length stops could trigger a larger budget. The replacement was taken without comparing scores.
-- `output_review` records manual inspection of incomplete or unparsable programs. The values are `code_cut`, `no_answer_after_think` and `syntax_error`. A blank means no such annotation. The `length` column in the model table counts recorded length stops only. For the broader first-turn count, include rows with `finish=length` or either of the first two review labels.
+- `output_review` records manual inspection of incomplete or unparsable programs. The values are `code_cut`, `no_answer_after_think` and `syntax_error`. A blank means no such annotation. In `scores.csv`, `length` counts recorded length stops only. The paper's `Inc.` column corresponds to `incomplete`, which counts rows with `finish=length` or either of the first two review labels.
 - `refusal` distinguishes an empty answer from a partial fragment in the Claude Opus 5.5 provider-refusal audit. A blank field elsewhere makes no claim about unrecorded causes. The provider code and OpenRouter filter category agreed on all 73 records.
 - `unmarked_input` groups four diagnostics for a program returning the input property on a failed condition without signaling that the operation was skipped. It is an analysis flag, independent of the reporting denominator.
 - `fixed_call` covers 3,850 initial programs on 154 fixed-goal tasks, excluding seven file tasks. Only `returned` means that all example calls returned a value other than None. This diagnostic does not determine the primary decision.

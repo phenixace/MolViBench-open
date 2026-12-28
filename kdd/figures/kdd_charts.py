@@ -130,9 +130,9 @@ def timeline(summary, directory):
         transform=ax.transAxes,
         va="center",
     )
-    ax.plot([0.505, 0.545], [1.095, 1.095], color=GREEN, lw=1.35, transform=ax.transAxes, clip_on=False)
+    ax.plot([0.715, 0.755], [1.095, 1.095], color=GREEN, lw=1.35, transform=ax.transAxes, clip_on=False)
     ax.text(
-        0.555,
+        0.765,
         1.095,
         "Best observed to date",
         fontsize=7.6,
@@ -140,18 +140,6 @@ def timeline(summary, directory):
         va="center",
         color=GREEN,
     )
-    ax.scatter(
-        [0.793],
-        [1.095],
-        s=21,
-        marker="D",
-        transform=ax.transAxes,
-        clip_on=False,
-        facecolor="white",
-        edgecolor=BLUE,
-        linewidth=1,
-    )
-    ax.text(0.812, 1.095, "Thinking mode", fontsize=7.6, transform=ax.transAxes, va="center", color=MUTED)
     best = []
     for r in sorted(rows, key=lambda r: (point(r)[0], -point(r)[1])):
         if not best or point(r)[1] > point(best[-1])[1]:
@@ -161,11 +149,9 @@ def timeline(summary, directory):
     # Offsets in printer's points, without changing any dates or scores.
     pos = {
         "DeepSeek V3.2": (-1, 8, "center"),
-        "DeepSeek V3.2 (thinking)": (6, -8, "left"),
         "GPT-5.2 Codex": (-7, 9, "right"),
         "Kimi K2.5": (8, -2, "left"),
-        "Claude Opus 4.6 (thinking)": (-8, 6, "right"),
-        "Claude Opus 4.6": (-8, -6, "right"),
+        "Claude Opus 4.6": (-7, 2, "right"),
         "MiniMax M2.5": (6, 1, "left"),
         "GPT-5.3 Codex": (6, 0, "left"),
         "GPT-5.4": (5, -6, "left"),
@@ -189,29 +175,12 @@ def timeline(summary, directory):
         key = r["configuration"]
         x, y = point(r)
         dx, dy, align = pos[key]
-        reasoning = "(" in key
-        label = key.split(" (")[0].replace("Claude ", "")
-        if reasoning:
-            label += " (T)"
-        if r in best or key == "Claude Opus 4.6":
+        label = key.replace("Claude ", "")
+        if r in best:
             label += f"  {y:.1f}"
         c = GREEN if r in best else BLUE
-        # The two Opus 4.6 scores are 0.59 pp apart on the same date.
-        # Nest the dot in an open diamond, keeping both data coordinates exact.
-        if reasoning:
-            ax.scatter(
-                [x],
-                [y],
-                marker="D",
-                s=56 if r in best else 18,
-                facecolor="white",
-                edgecolor=c,
-                linewidth=0.95,
-                zorder=5,
-            )
-        else:
-            size = 12 if key == "Claude Opus 4.6" else (30 if r in best else 20)
-            ax.scatter([x], [y], marker="o", s=size, color=c, edgecolor="white", linewidth=0.60, zorder=6)
+        ax.scatter([x], [y], marker="o", s=30 if r in best else 20, color=c,
+                   edgecolor="white", linewidth=0.60, zorder=6)
         labels.append(
             ax.annotate(
                 label,
@@ -336,39 +305,66 @@ def from_decisions():
         with (base / "results" / name).open(encoding="utf-8-sig", newline="") as f:
             return list(csv.DictReader(f))
 
-    meta = {x["display"]: x["configuration"] for x in read("configurations.csv")}
+    settings = read("configurations.csv")
+    meta = {x["display"]: x["configuration"] for x in settings}
+    ranked = {x["configuration"] for x in settings if x["main"] == "1"}
     records = read("outcomes.csv")
     keyed = {(x["scope"], x["configuration"], x["task_id"]): x for x in records
              if x["scope"] in {"P0", "dialogue_P0", "P1"}}
-    main = [x for x in records if x["scope"] == "P0"]
+    main = [x for x in records if x["scope"] == "P0" and x["configuration"] in ranked]
     topics = sorted({x["task_id"] for x in main})
     models = sorted({x["configuration"] for x in records if x["scope"] == "P1"})
     first = {x["configuration"] for x in records if x["scope"] == "dialogue_P0"}
     panel = sorted({x["task_id"] for x in records if x["scope"] == "P1"})
     if len(keyed) != sum(x["scope"] in {"P0", "dialogue_P0", "P1"} for x in records):
         raise ValueError("Duplicate plot input")
+    if len(main) != len(topics) * len(ranked):
+        raise ValueError("Incomplete model comparison")
     levels, paired, timeline = [], [], []
     for v in read("timeline.csv"):
         m = meta[v["configuration"]]
+        if m not in ranked:
+            continue
         counts = [int(keyed["P0", m, k]["primary"]) for k in topics]
         timeline.append(dict(configuration=v["configuration"], version_date=v["version_date"],
                              passed=sum(counts), n=len(counts)))
-    for level in sorted({k[:2] for k in topics}):
-        for o in ("O1", "O2", "O3"):
-            group = [x for x in main if x["task_id"].startswith(level+"Q") and x["openness"] == o]
-            levels.append(dict(level=level, openness=o, tasks=len({x["task_id"] for x in group}),
-                               n=len(group), passes=sum(int(x["primary"]) for x in group)))
-        keys = [k for k in panel if k.startswith(level+"Q")]
+    def paired_change(keys, label):
+        # Both turns and all models travel together in each task resample.
         x, y = (np.array([[int(keyed["dialogue_P0" if t=="P0" and m in first else t, m, k]["primary"])
                            for m in models] for k in keys]) for t in ("P0", "P1"))
         delta = (y-x).mean(axis=1)
         draws = np.random.default_rng(42).choice(delta, size=(10000,len(delta))).mean(axis=1)
         lo, hi = np.quantile(draws, [0.025, 0.975])
-        paired.append(dict(group=level, tasks=len(keys), n=x.size, p0=int(x.sum()), p1=int(y.sum()),
-                           change=100*delta.mean(), lower=100*lo, upper=100*hi))
+        return dict(group=label, tasks=len(keys), n=x.size, p0=int(x.sum()), p1=int(y.sum()),
+                    change=100*delta.mean(), lower=100*lo, upper=100*hi)
+
+    # Weight the O1-O2 difference by each level's share of all benchmark tasks.
+    rng = np.random.default_rng(20261223)
+    adjusted = 0.0
+    draws = np.zeros(10000)
+    for level in sorted({k[:2] for k in topics}):
+        weight = sum(k.startswith(level+"Q") for k in topics) / len(topics)
+        for o in ("O1", "O2", "O3"):
+            group = [x for x in main if x["task_id"].startswith(level+"Q") and x["openness"] == o]
+            ids = sorted({x["task_id"] for x in group}, key=lambda k: int(k.split("Q")[1]))
+            levels.append(dict(level=level, openness=o, tasks=len(ids),
+                               n=len(group), passes=sum(int(x["primary"]) for x in group)))
+            if o in ("O1", "O2"):
+                values = [np.mean([int(keyed["P0",m,k]["primary"]) for m in ranked]) for k in ids]
+                coefficient = weight if o == "O1" else -weight
+                adjusted += coefficient * np.mean(values)
+                draws += coefficient * rng.choice(values, (len(draws), len(ids))).mean(axis=1)
+        keys = [k for k in panel if k.startswith(level+"Q")]
+        paired.append(paired_change(keys, level))
+    lo, hi = np.quantile(draws, [0.025, 0.975])
+    intervals = dict(adjusted_gap_pp=dict(change=100*adjusted, lower=100*lo, upper=100*hi),
+                     follow_up_pp=paired_change(panel, "all"))
     example = json.loads((base/"figures/ranking_example.json").read_text())
-    return dict(levels=levels, paired=paired, timeline=timeline, example=example)
+    return dict(levels=levels, paired=paired, timeline=timeline, example=example, intervals=intervals)
 
 
 if __name__ == "__main__":
-    render(from_decisions(), Path(sys.argv[1]))
+    summary = from_decisions()
+    directory = Path(sys.argv[1])
+    render(summary, directory)
+    (directory / "intervals.json").write_text(json.dumps(summary["intervals"], indent=2) + "\n")
