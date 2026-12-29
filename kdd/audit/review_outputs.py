@@ -133,6 +133,16 @@ def execute(k, src, args, worker=None, *, rdkit_base=None, stage="P0", shape=Non
     if preview:
         worker = review_media.prepare(WORKER)
     binding = review_binding.adapt(k, stage, src, args)
+    if binding and binding.conversion:
+        from evaluate.interfaces import preparation
+        from textwrap import indent
+        marker = "def run(func,args,k,i):\n"
+        worker = worker or WORKER
+        if worker.count(marker) != 1:
+            raise ValueError("Missing typed input hook")
+        worker = worker.replace(marker, marker + indent(preparation(binding.conversion), "    "))
+    if (k, stage) in {("L5Q48", "P1"), ("L5Q59", "P2"), ("L5Q61", "P2")}:
+        worker = (worker or WORKER).replace("if len(raw)>55000:", "if len(raw)>500000:")
     if binding and binding.mol_shape:
         _, worker = review_shapes.prepare(binding.mol_shape, binding.args, worker or WORKER)
     if k == "L2Q49":

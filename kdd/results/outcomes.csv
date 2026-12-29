@@ -356,14 +356,14 @@ P0,ChemDFM-R-14B,L1Q23,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,ChemDFM-R-14B,L1Q24,P0,,O1,0,human,0,fail,0,stop,8192,,0,returned,,
 P0,ChemDFM-R-14B,L1Q25,P0,,O1,0,human,0,fail,0,stop,8192,,0,returned,,"[{""case_id"":""L1Q25-1"",""binding"":""identity"",""value"":null},{""case_id"":""L1Q25-2"",""binding"":""identity"",""value"":null}]"
 P0,ChemDFM-R-14B,L1Q26,P0,,O1,0,human,0,fail,0,stop,8192,,0,syntax,,
-P0,ChemDFM-R-14B,L1Q27,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,returned,,
+P0,ChemDFM-R-14B,L1Q27,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,
 P0,ChemDFM-R-14B,L1Q28,P0,,O1,0,human,0,fail,0,stop,8192,,0,returned,,
 P0,ChemDFM-R-14B,L1Q29,P0,,O1,0,human,0,fail,0,stop,8192,,0,syntax,,
 P0,ChemDFM-R-14B,L1Q3,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,ChemDFM-R-14B,L1Q30,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,"[{""case_id"":""L1Q30-1"",""binding"":""identity"",""value"":null},{""case_id"":""L1Q30-2"",""binding"":""identity"",""value"":null}]"
 P0,ChemDFM-R-14B,L1Q31,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,ChemDFM-R-14B,L1Q32,P0,,O2,0,human,0,fail,0,stop,8192,,0,,,
-P0,ChemDFM-R-14B,L1Q33,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,returned,,
+P0,ChemDFM-R-14B,L1Q33,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,
 P0,ChemDFM-R-14B,L1Q34,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,"[{""case_id"":""L1Q34-1"",""binding"":""identity"",""value"":false},{""case_id"":""L1Q34-2"",""binding"":""identity"",""value"":false}]"
 P0,ChemDFM-R-14B,L1Q35,P0,,O1,1,human,0,insufficient,0,stop,8192,,0,returned,,
 P0,ChemDFM-R-14B,L1Q36,P0,,O1,0,human,0,fail,0,stop,8192,,0,returned,,"[{""case_id"":""L1Q36-1"",""binding"":""identity"",""value"":null},{""case_id"":""L1Q36-2"",""binding"":""identity"",""value"":null}]"
@@ -497,7 +497,7 @@ P0,ChemDFM-R-14B,L3Q20,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,import,,
 P0,ChemDFM-R-14B,L3Q21,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,import,,
 P0,ChemDFM-R-14B,L3Q22,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
 P0,ChemDFM-R-14B,L3Q23,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,import,,
-P0,ChemDFM-R-14B,L3Q24,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":null},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":null}]"
+P0,ChemDFM-R-14B,L3Q24,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":null},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":null}]"
 P0,ChemDFM-R-14B,L3Q25,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,import,,
 P0,ChemDFM-R-14B,L3Q26,P0,,O3,0,length,0,fail,0,length,32768,,0,,,
 P0,ChemDFM-R-14B,L3Q27,P0,,O3,0,automatic,0,fail,0,stop,32768,,0,,,
@@ -526,7 +526,7 @@ P0,ChemDFM-R-14B,L3Q54,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,ChemDFM-R-14B,L3Q55,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
 P0,ChemDFM-R-14B,L3Q56,P0,,O2,0,automatic,0,fail,0,stop,16384,,0,,,
 P0,ChemDFM-R-14B,L3Q57,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
-P0,ChemDFM-R-14B,L3Q6,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,type_error,,
+P0,ChemDFM-R-14B,L3Q6,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
 P0,ChemDFM-R-14B,L3Q60,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
 P0,ChemDFM-R-14B,L3Q61,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
 P0,ChemDFM-R-14B,L3Q62,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
@@ -607,7 +607,7 @@ P0,ChemDFM-R-14B,L4Q69,P0,,O3,0,automatic,0,fail,0,stop,16384,,0,,,
 P0,ChemDFM-R-14B,L4Q7,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
 P0,ChemDFM-R-14B,L4Q70,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,
 P0,ChemDFM-R-14B,L4Q71,P0,,O1,0,automatic,0,fail,0,stop,32768,,0,syntax,,
-P0,ChemDFM-R-14B,L4Q72,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,type_error,,
+P0,ChemDFM-R-14B,L4Q72,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
 P0,ChemDFM-R-14B,L4Q73,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
 P0,ChemDFM-R-14B,L4Q74,P0,,O1,0,automatic,0,fail,0,stop,16384,,0,syntax,,
 P0,ChemDFM-R-14B,L4Q75,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,import,,
@@ -620,7 +620,7 @@ P0,ChemDFM-R-14B,L5Q12,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,import,,
 P0,ChemDFM-R-14B,L5Q13,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,ChemDFM-R-14B,L5Q14,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,"[{""case_id"":""L5Q14-1"",""binding"":""identity"",""value"":null}]"
 P0,ChemDFM-R-14B,L5Q15,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
-P0,ChemDFM-R-14B,L5Q16,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,returned,,
+P0,ChemDFM-R-14B,L5Q16,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,
 P0,ChemDFM-R-14B,L5Q17,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,import,,
 P0,ChemDFM-R-14B,L5Q18,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,"[{""case_id"":""L5Q18-1"",""binding"":""identity"",""value"":null}]"
 P0,ChemDFM-R-14B,L5Q19,P0,,O3,0,human,0,fail,0,stop,8192,,0,,,
@@ -637,7 +637,7 @@ P0,ChemDFM-R-14B,L5Q29,P0,,O2,0,automatic,0,fail,0,stop,16384,,0,,,
 P0,ChemDFM-R-14B,L5Q3,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
 P0,ChemDFM-R-14B,L5Q30,P0,,O2,0,length,0,fail,0,length,32768,,0,,,
 P0,ChemDFM-R-14B,L5Q31,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
-P0,ChemDFM-R-14B,L5Q32,P0,,O3,0,human,0,insufficient,1,stop,8192,,0,,,
+P0,ChemDFM-R-14B,L5Q32,P0,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,ChemDFM-R-14B,L5Q33,P0,,O3,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,ChemDFM-R-14B,L5Q34,P0,,O3,0,automatic,0,fail,0,stop,8192,,0,,,
 P0,ChemDFM-R-14B,L5Q35,P0,,O1,0,length,0,fail,0,length,32768,,0,invalid_length,,
@@ -678,7 +678,7 @@ P0,ChemDFM-R-14B,L5Q9,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,import,,
 P0,Llama-3.1-8B-Instruct,L1Q1,P0,,O1,0,human,0,fail,0,stop,8192,,0,returned,,
 P0,Llama-3.1-8B-Instruct,L1Q10,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
 P0,Llama-3.1-8B-Instruct,L1Q11,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,
-P0,Llama-3.1-8B-Instruct,L1Q12,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,returned,,
+P0,Llama-3.1-8B-Instruct,L1Q12,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,
 P0,Llama-3.1-8B-Instruct,L1Q13,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,Llama-3.1-8B-Instruct,L1Q14,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,Llama-3.1-8B-Instruct,L1Q15,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
@@ -755,7 +755,7 @@ P0,Llama-3.1-8B-Instruct,L2Q10,P0,,O1,0,automatic,0,fail,0,stop,16384,,0,returne
 P0,Llama-3.1-8B-Instruct,L2Q11,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":null}]"
 P0,Llama-3.1-8B-Instruct,L2Q12,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,Llama-3.1-8B-Instruct,L2Q13,P0,,O1,0,human,0,insufficient,0,stop,16384,,0,returned,,
-P0,Llama-3.1-8B-Instruct,L2Q14,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":null}]"
+P0,Llama-3.1-8B-Instruct,L2Q14,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""mols:0"",""value"":null}]"
 P0,Llama-3.1-8B-Instruct,L2Q15,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,Llama-3.1-8B-Instruct,L2Q16,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
 P0,Llama-3.1-8B-Instruct,L2Q17,P0,,O2,0,human,0,fail,0,stop,8192,,0,,,
@@ -835,7 +835,7 @@ P0,Llama-3.1-8B-Instruct,L3Q20,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned
 P0,Llama-3.1-8B-Instruct,L3Q21,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,
 P0,Llama-3.1-8B-Instruct,L3Q22,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
 P0,Llama-3.1-8B-Instruct,L3Q23,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,
-P0,Llama-3.1-8B-Instruct,L3Q24,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:->"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:->"",""value"":true}]"
+P0,Llama-3.1-8B-Instruct,L3Q24,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:->"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:->"",""value"":true}]"
 P0,Llama-3.1-8B-Instruct,L3Q25,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,Llama-3.1-8B-Instruct,L3Q26,P0,,O3,0,human,0,fail,0,stop,8192,,0,,,
 P0,Llama-3.1-8B-Instruct,L3Q27,P0,,O3,0,automatic,0,fail,0,stop,8192,,0,,,
@@ -864,7 +864,7 @@ P0,Llama-3.1-8B-Instruct,L3Q54,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,Llama-3.1-8B-Instruct,L3Q55,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
 P0,Llama-3.1-8B-Instruct,L3Q56,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
 P0,Llama-3.1-8B-Instruct,L3Q57,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
-P0,Llama-3.1-8B-Instruct,L3Q6,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,type_error,,
+P0,Llama-3.1-8B-Instruct,L3Q6,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
 P0,Llama-3.1-8B-Instruct,L3Q60,P0,,O2,0,automatic,0,fail,0,stop,16384,,0,,,
 P0,Llama-3.1-8B-Instruct,L3Q61,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,Llama-3.1-8B-Instruct,L3Q62,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
@@ -957,10 +957,10 @@ P0,Llama-3.1-8B-Instruct,L5Q11,P0,,O1,0,human,0,fail,0,stop,8192,,0,returned,,
 P0,Llama-3.1-8B-Instruct,L5Q12,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
 P0,Llama-3.1-8B-Instruct,L5Q13,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
 P0,Llama-3.1-8B-Instruct,L5Q14,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,"[{""case_id"":""L5Q14-1"",""binding"":""identity"",""value"":null}]"
-P0,Llama-3.1-8B-Instruct,L5Q15,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,returned,,
+P0,Llama-3.1-8B-Instruct,L5Q15,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,
 P0,Llama-3.1-8B-Instruct,L5Q16,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
 P0,Llama-3.1-8B-Instruct,L5Q17,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,type_error,,
-P0,Llama-3.1-8B-Instruct,L5Q18,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,permission,,"[{""case_id"":""L5Q18-1"",""binding"":""patterns"",""value"":null}]"
+P0,Llama-3.1-8B-Instruct,L5Q18,P0,,O1,0,human,1,pass,1,stop,8192,,0,permission,,"[{""case_id"":""L5Q18-1"",""binding"":""mol_list+patterns"",""value"":[""CCN"",""CCN""]}]"
 P0,Llama-3.1-8B-Instruct,L5Q19,P0,,O3,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,Llama-3.1-8B-Instruct,L5Q2,P0,,O1,0,human,0,fail,0,stop,8192,,0,exception,,
 P0,Llama-3.1-8B-Instruct,L5Q20,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,
@@ -1089,11 +1089,11 @@ P0,MiniMax-M2.5,L1Q75,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,MiniMax-M2.5,L1Q8,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,MiniMax-M2.5,L1Q9,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,MiniMax-M2.5,L2Q1,P0,,O1,1,human,1,pass,1,unknown,,,0,returned,,
-P0,MiniMax-M2.5,L2Q10,P0,,O1,1,human,0,insufficient,0,stop,,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
-P0,MiniMax-M2.5,L2Q11,P0,,O1,1,human,0,insufficient,0,stop,,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
+P0,MiniMax-M2.5,L2Q10,P0,,O1,1,human,1,pass,0,stop,,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
+P0,MiniMax-M2.5,L2Q11,P0,,O1,1,human,1,pass,0,stop,,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,MiniMax-M2.5,L2Q12,P0,,O2,1,human,0,insufficient,0,stop,,,0,,,
 P0,MiniMax-M2.5,L2Q13,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
-P0,MiniMax-M2.5,L2Q14,P0,,O1,0,human,0,insufficient,1,stop,,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":null}]"
+P0,MiniMax-M2.5,L2Q14,P0,,O1,1,human,1,pass,1,stop,,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""mols:0"",""value"":""COc1ccccc1""}]"
 P0,MiniMax-M2.5,L2Q15,P0,,O2,0,automatic,0,fail,0,unknown,,,0,,,
 P0,MiniMax-M2.5,L2Q16,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,MiniMax-M2.5,L2Q17,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
@@ -1156,7 +1156,7 @@ P0,MiniMax-M2.5,L2Q70,P0,,O2,0,automatic,0,fail,0,unknown,,,0,,,
 P0,MiniMax-M2.5,L2Q71,P0,,O1,0,automatic,0,fail,0,unknown,,,0,import,,
 P0,MiniMax-M2.5,L2Q72,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,MiniMax-M2.5,L2Q8,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,
-P0,MiniMax-M2.5,L2Q9,P0,,O1,1,human,0,insufficient,0,stop,,,0,type_error,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
+P0,MiniMax-M2.5,L2Q9,P0,,O1,1,human,1,pass,0,stop,,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
 P0,MiniMax-M2.5,L3Q1,P0,,O2,0,human,0,insufficient,0,stop,,,0,,,
 P0,MiniMax-M2.5,L3Q10,P0,,O1,0,automatic,0,fail,0,unknown,,,0,returned,,"[{""case_id"":""L3Q10-1"",""binding"":""identity"",""value"":null}]"
 P0,MiniMax-M2.5,L3Q11,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
@@ -1173,7 +1173,7 @@ P0,MiniMax-M2.5,L3Q20,P0,,O1,0,human,0,insufficient,0,unknown,,,0,returned,,
 P0,MiniMax-M2.5,L3Q21,P0,,O1,0,human,0,insufficient,0,unknown,,,0,type_error,,
 P0,MiniMax-M2.5,L3Q22,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,
 P0,MiniMax-M2.5,L3Q23,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,
-P0,MiniMax-M2.5,L3Q24,P0,,O1,0,human,0,insufficient,0,unknown,,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":null},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":null}]"
+P0,MiniMax-M2.5,L3Q24,P0,,O1,0,human,0,insufficient,0,unknown,,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":null},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":null}]"
 P0,MiniMax-M2.5,L3Q25,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,MiniMax-M2.5,L3Q26,P0,,O3,0,human,0,insufficient,0,unknown,,,0,,,
 P0,MiniMax-M2.5,L3Q27,P0,,O3,0,human,0,insufficient,0,unknown,,,0,,,
@@ -1202,7 +1202,7 @@ P0,MiniMax-M2.5,L3Q54,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,MiniMax-M2.5,L3Q55,P0,,O2,1,human,0,insufficient,0,unknown,,,0,,,
 P0,MiniMax-M2.5,L3Q56,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,MiniMax-M2.5,L3Q57,P0,,O2,1,human,0,insufficient,0,unknown,,,0,,,
-P0,MiniMax-M2.5,L3Q6,P0,,O1,0,human,0,insufficient,0,stop,,,0,type_error,,
+P0,MiniMax-M2.5,L3Q6,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,
 P0,MiniMax-M2.5,L3Q60,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,MiniMax-M2.5,L3Q61,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,MiniMax-M2.5,L3Q62,P0,,O2,1,automatic,1,pass,0,unknown,,,0,,,
@@ -1283,7 +1283,7 @@ P0,MiniMax-M2.5,L4Q69,P0,,O3,0,human,0,insufficient,0,unknown,,,0,,,
 P0,MiniMax-M2.5,L4Q7,P0,,O2,0,automatic,0,fail,0,unknown,,,0,,,
 P0,MiniMax-M2.5,L4Q70,P0,,O1,0,automatic,0,fail,0,stop,,,0,import,,
 P0,MiniMax-M2.5,L4Q71,P0,,O1,0,automatic,0,fail,0,unknown,,,0,returned,,
-P0,MiniMax-M2.5,L4Q72,P0,,O1,0,automatic,0,fail,0,unknown,,,0,type_error,,
+P0,MiniMax-M2.5,L4Q72,P0,,O1,0,automatic,0,fail,0,unknown,,,0,returned,,
 P0,MiniMax-M2.5,L4Q73,P0,,O2,0,automatic,0,fail,0,unknown,,,0,,,
 P0,MiniMax-M2.5,L4Q74,P0,,O1,0,human,0,insufficient,0,unknown,,,0,syntax,no_answer_after_think,
 P0,MiniMax-M2.5,L4Q75,P0,,O1,0,automatic,0,fail,0,unknown,,,0,import,,
@@ -1427,8 +1427,8 @@ P0,claude-opus-4-6,L1Q75,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,claude-opus-4-6,L1Q8,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,claude-opus-4-6,L1Q9,P0,,O1,1,automatic,1,pass,0,unknown,,,0,returned,,
 P0,claude-opus-4-6,L2Q1,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
-P0,claude-opus-4-6,L2Q10,P0,,O1,1,human,0,insufficient,0,stop,,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
-P0,claude-opus-4-6,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
+P0,claude-opus-4-6,L2Q10,P0,,O1,1,human,1,pass,0,stop,,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
+P0,claude-opus-4-6,L2Q11,P0,,O1,1,human,1,pass,1,stop,,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,claude-opus-4-6,L2Q12,P0,,O2,1,human,1,pass,1,stop,,,0,,,
 P0,claude-opus-4-6,L2Q13,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
 P0,claude-opus-4-6,L2Q14,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":""COc1ccccc1""}]"
@@ -1494,7 +1494,7 @@ P0,claude-opus-4-6,L2Q70,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 P0,claude-opus-4-6,L2Q71,P0,,O1,1,human,0,insufficient,1,unknown,,,0,returned,,
 P0,claude-opus-4-6,L2Q72,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,claude-opus-4-6,L2Q8,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
-P0,claude-opus-4-6,L2Q9,P0,,O1,1,human,0,insufficient,0,stop,,,0,type_error,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
+P0,claude-opus-4-6,L2Q9,P0,,O1,1,human,1,pass,0,stop,,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
 P0,claude-opus-4-6,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,,,0,,,
 P0,claude-opus-4-6,L3Q10,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,"[{""case_id"":""L3Q10-1"",""binding"":""identity"",""value"":""CCC(O)CC""}]"
 P0,claude-opus-4-6,L3Q11,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
@@ -1507,11 +1507,11 @@ P0,claude-opus-4-6,L3Q17,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 P0,claude-opus-4-6,L3Q18,P0,,O2,1,automatic,1,pass,0,unknown,,,0,,,
 P0,claude-opus-4-6,L3Q19,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 P0,claude-opus-4-6,L3Q2,P0,,O2,1,automatic,1,pass,1,stop,,,0,,,
-P0,claude-opus-4-6,L3Q20,P0,,O1,1,automatic,1,pass,1,unknown,,,0,type_error,,
+P0,claude-opus-4-6,L3Q20,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,claude-opus-4-6,L3Q21,P0,,O1,1,human,0,insufficient,1,unknown,,,0,type_error,,
 P0,claude-opus-4-6,L3Q22,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
 P0,claude-opus-4-6,L3Q23,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
-P0,claude-opus-4-6,L3Q24,P0,,O1,1,human,0,insufficient,0,unknown,,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
+P0,claude-opus-4-6,L3Q24,P0,,O1,1,human,0,insufficient,0,unknown,,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
 P0,claude-opus-4-6,L3Q25,P0,,O1,1,human,1,pass,1,stop,,,0,returned,,
 P0,claude-opus-4-6,L3Q26,P0,,O3,1,human,0,insufficient,1,unknown,,,0,,,
 P0,claude-opus-4-6,L3Q27,P0,,O3,1,human,0,insufficient,1,unknown,,,0,,,
@@ -1621,7 +1621,7 @@ P0,claude-opus-4-6,L4Q69,P0,,O3,0,human,0,insufficient,0,unknown,,,0,,,
 P0,claude-opus-4-6,L4Q7,P0,,O2,1,human,1,pass,1,unknown,,,0,,,
 P0,claude-opus-4-6,L4Q70,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
 P0,claude-opus-4-6,L4Q71,P0,,O1,1,human,0,insufficient,1,unknown,,,0,returned,,
-P0,claude-opus-4-6,L4Q72,P0,,O1,1,automatic,1,pass,0,unknown,,,0,type_error,,
+P0,claude-opus-4-6,L4Q72,P0,,O1,1,automatic,1,pass,0,unknown,,,0,returned,,
 P0,claude-opus-4-6,L4Q73,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,claude-opus-4-6,L4Q74,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,claude-opus-4-6,L4Q75,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
@@ -1765,8 +1765,8 @@ P0,claude-opus-4-6-thinking,L1Q75,P0,,O1,1,automatic,1,pass,1,unknown,,,0,return
 P0,claude-opus-4-6-thinking,L1Q8,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,claude-opus-4-6-thinking,L1Q9,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,claude-opus-4-6-thinking,L2Q1,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
-P0,claude-opus-4-6-thinking,L2Q10,P0,,O1,1,human,0,insufficient,1,stop,,,0,type_error,,
-P0,claude-opus-4-6-thinking,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,,,0,type_error,,
+P0,claude-opus-4-6-thinking,L2Q10,P0,,O1,1,human,1,pass,1,stop,,,0,returned,,
+P0,claude-opus-4-6-thinking,L2Q11,P0,,O1,1,human,1,pass,1,stop,,,0,returned,,
 P0,claude-opus-4-6-thinking,L2Q12,P0,,O2,1,human,1,pass,1,stop,,,0,,,
 P0,claude-opus-4-6-thinking,L2Q13,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
 P0,claude-opus-4-6-thinking,L2Q14,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
@@ -1813,7 +1813,7 @@ P0,claude-opus-4-6-thinking,L2Q52,P0,,O1,1,automatic,1,pass,1,unknown,,,0,return
 P0,claude-opus-4-6-thinking,L2Q53,P0,,O1,1,human,1,pass,1,unknown,,,0,returned,,
 P0,claude-opus-4-6-thinking,L2Q54,P0,,O1,1,human,1,pass,1,unknown,,,0,returned,,
 P0,claude-opus-4-6-thinking,L2Q55,P0,,O2,1,human,0,insufficient,1,unknown,,,0,,,
-P0,claude-opus-4-6-thinking,L2Q56,P0,,O2,0,human,0,insufficient,1,unknown,,,0,,,
+P0,claude-opus-4-6-thinking,L2Q56,P0,,O2,1,human,0,insufficient,1,unknown,,,0,,,
 P0,claude-opus-4-6-thinking,L2Q57,P0,,O2,0,automatic,0,fail,0,unknown,,,0,,,
 P0,claude-opus-4-6-thinking,L2Q58,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,claude-opus-4-6-thinking,L2Q59,P0,,O1,1,human,0,insufficient,1,unknown,,,0,returned,,
@@ -1832,7 +1832,7 @@ P0,claude-opus-4-6-thinking,L2Q70,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 P0,claude-opus-4-6-thinking,L2Q71,P0,,O1,1,human,0,insufficient,1,unknown,,,0,returned,,
 P0,claude-opus-4-6-thinking,L2Q72,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,claude-opus-4-6-thinking,L2Q8,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
-P0,claude-opus-4-6-thinking,L2Q9,P0,,O1,1,human,0,insufficient,1,stop,,,0,type_error,,
+P0,claude-opus-4-6-thinking,L2Q9,P0,,O1,1,human,1,pass,1,stop,,,0,returned,,
 P0,claude-opus-4-6-thinking,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,,,0,,,
 P0,claude-opus-4-6-thinking,L3Q10,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,claude-opus-4-6-thinking,L3Q11,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
@@ -1849,7 +1849,7 @@ P0,claude-opus-4-6-thinking,L3Q20,P0,,O1,1,automatic,1,pass,0,unknown,,,0,return
 P0,claude-opus-4-6-thinking,L3Q21,P0,,O1,1,human,0,insufficient,1,unknown,,,0,type_error,,
 P0,claude-opus-4-6-thinking,L3Q22,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
 P0,claude-opus-4-6-thinking,L3Q23,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
-P0,claude-opus-4-6-thinking,L3Q24,P0,,O1,1,human,0,insufficient,1,unknown,,,0,type_error,,
+P0,claude-opus-4-6-thinking,L3Q24,P0,,O1,1,human,0,insufficient,1,unknown,,,0,returned,,
 P0,claude-opus-4-6-thinking,L3Q25,P0,,O1,1,human,1,pass,0,stop,,,0,returned,,
 P0,claude-opus-4-6-thinking,L3Q26,P0,,O3,1,human,0,insufficient,1,unknown,,,0,,,
 P0,claude-opus-4-6-thinking,L3Q27,P0,,O3,1,human,0,insufficient,1,unknown,,,0,,,
@@ -1878,7 +1878,7 @@ P0,claude-opus-4-6-thinking,L3Q54,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 P0,claude-opus-4-6-thinking,L3Q55,P0,,O2,1,human,0,insufficient,0,unknown,,,0,,,
 P0,claude-opus-4-6-thinking,L3Q56,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,claude-opus-4-6-thinking,L3Q57,P0,,O2,1,human,0,insufficient,0,unknown,,,0,,,
-P0,claude-opus-4-6-thinking,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,,,0,type_error,,
+P0,claude-opus-4-6-thinking,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,claude-opus-4-6-thinking,L3Q60,P0,,O2,1,automatic,1,pass,0,unknown,,,0,,,
 P0,claude-opus-4-6-thinking,L3Q61,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,claude-opus-4-6-thinking,L3Q62,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
@@ -1959,7 +1959,7 @@ P0,claude-opus-4-6-thinking,L4Q69,P0,,O3,1,human,1,pass,0,unknown,,,0,,,
 P0,claude-opus-4-6-thinking,L4Q7,P0,,O2,1,human,1,pass,1,unknown,,,0,,,
 P0,claude-opus-4-6-thinking,L4Q70,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,claude-opus-4-6-thinking,L4Q71,P0,,O1,1,human,0,insufficient,1,unknown,,,0,returned,,
-P0,claude-opus-4-6-thinking,L4Q72,P0,,O1,1,automatic,1,pass,0,unknown,,,0,type_error,,
+P0,claude-opus-4-6-thinking,L4Q72,P0,,O1,1,automatic,1,pass,0,unknown,,,0,returned,,
 P0,claude-opus-4-6-thinking,L4Q73,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,claude-opus-4-6-thinking,L4Q74,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,claude-opus-4-6-thinking,L4Q75,P0,,O1,1,automatic,1,pass,0,unknown,,,0,returned,,
@@ -1997,7 +1997,7 @@ P0,claude-opus-4-6-thinking,L5Q36,P0,,O3,1,automatic,1,pass,1,unknown,,,0,,,
 P0,claude-opus-4-6-thinking,L5Q37,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 P0,claude-opus-4-6-thinking,L5Q38,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,claude-opus-4-6-thinking,L5Q39,P0,,O3,1,automatic,1,pass,1,unknown,,,0,,,
-P0,claude-opus-4-6-thinking,L5Q4,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
+P0,claude-opus-4-6-thinking,L5Q4,P0,,O2,1,human,0,insufficient,0,unknown,,,0,,,
 P0,claude-opus-4-6-thinking,L5Q40,P0,,O2,1,automatic,1,pass,1,stop,,,0,,,
 P0,claude-opus-4-6-thinking,L5Q41,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,claude-opus-4-6-thinking,L5Q42,P0,,O3,1,human,0,insufficient,1,unknown,,,0,,,
@@ -2103,8 +2103,8 @@ P0,claude-opus-5,L1Q75,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,claude-opus-5,L1Q8,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,claude-opus-5,L1Q9,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
 P0,claude-opus-5,L2Q1,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,claude-opus-5,L2Q10,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
-P0,claude-opus-5,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
+P0,claude-opus-5,L2Q10,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
+P0,claude-opus-5,L2Q11,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,claude-opus-5,L2Q12,P0,,O2,1,human,1,pass,1,stop,8192,,0,,,
 P0,claude-opus-5,L2Q13,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,claude-opus-5,L2Q14,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":""COc1ccccc1""}]"
@@ -2170,7 +2170,7 @@ P0,claude-opus-5,L2Q70,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,claude-opus-5,L2Q71,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,returned,,
 P0,claude-opus-5,L2Q72,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,claude-opus-5,L2Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,claude-opus-5,L2Q9,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
+P0,claude-opus-5,L2Q9,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
 P0,claude-opus-5,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,claude-opus-5,L3Q10,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q10-1"",""binding"":""identity"",""value"":""CCC(O)CC""}]"
 P0,claude-opus-5,L3Q11,P0,,O2,1,automatic,1,pass,0,stop,8192,,0,,,
@@ -2187,7 +2187,7 @@ P0,claude-opus-5,L3Q20,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,claude-opus-5,L3Q21,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,claude-opus-5,L3Q22,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
 P0,claude-opus-5,L3Q23,P0,,O1,1,human,0,insufficient,0,stop,8192,,0,returned,,
-P0,claude-opus-5,L3Q24,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
+P0,claude-opus-5,L3Q24,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
 P0,claude-opus-5,L3Q25,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,claude-opus-5,L3Q26,P0,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,claude-opus-5,L3Q27,P0,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
@@ -2216,7 +2216,7 @@ P0,claude-opus-5,L3Q54,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,claude-opus-5,L3Q55,P0,,O2,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,claude-opus-5,L3Q56,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,claude-opus-5,L3Q57,P0,,O2,1,human,0,insufficient,1,stop,8192,,0,,,
-P0,claude-opus-5,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,type_error,,
+P0,claude-opus-5,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,claude-opus-5,L3Q60,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,claude-opus-5,L3Q61,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,claude-opus-5,L3Q62,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
@@ -2344,7 +2344,7 @@ P0,claude-opus-5,L5Q44,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,claude-opus-5,L5Q45,P0,,O3,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,claude-opus-5,L5Q46,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
 P0,claude-opus-5,L5Q47,P0,,O2,1,automatic,1,pass,0,stop,8192,,0,,,
-P0,claude-opus-5,L5Q48,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
+P0,claude-opus-5,L5Q48,P0,,O2,1,human,0,insufficient,0,stop,8192,,0,,,
 P0,claude-opus-5,L5Q49,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,claude-opus-5,L5Q5,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,claude-opus-5,L5Q51,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
@@ -2442,7 +2442,7 @@ P0,claude-opus-5.5,L1Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""
 P0,claude-opus-5.5,L1Q9,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,claude-opus-5.5,L2Q1,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,claude-opus-5.5,L2Q10,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
-P0,claude-opus-5.5,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
+P0,claude-opus-5.5,L2Q11,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,claude-opus-5.5,L2Q12,P0,,O2,1,human,1,pass,1,stop,8192,,0,,,
 P0,claude-opus-5.5,L2Q13,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
 P0,claude-opus-5.5,L2Q14,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":""COc1ccccc1""}]"
@@ -2508,7 +2508,7 @@ P0,claude-opus-5.5,L2Q70,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,claude-opus-5.5,L2Q71,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,returned,,
 P0,claude-opus-5.5,L2Q72,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,claude-opus-5.5,L2Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,claude-opus-5.5,L2Q9,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
+P0,claude-opus-5.5,L2Q9,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
 P0,claude-opus-5.5,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,claude-opus-5.5,L3Q10,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q10-1"",""binding"":""identity"",""value"":""CCC(O)CC""}]"
 P0,claude-opus-5.5,L3Q11,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
@@ -2730,9 +2730,9 @@ P0,deepseek-chat,L1Q30,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,"[{""c
 P0,deepseek-chat,L1Q31,P0,,O1,1,human,0,insufficient,1,unknown,,,0,returned,,
 P0,deepseek-chat,L1Q32,P0,,O2,1,human,0,insufficient,1,unknown,,,0,,,
 P0,deepseek-chat,L1Q33,P0,,O1,1,human,0,insufficient,1,unknown,,,0,returned,,
-P0,deepseek-chat,L1Q34,P0,,O1,1,human,1,pass,1,unknown,,,0,type_error,,"[{""case_id"":""L1Q34-1"",""binding"":""tuple"",""value"":true},{""case_id"":""L1Q34-2"",""binding"":""tuple"",""value"":false}]"
+P0,deepseek-chat,L1Q34,P0,,O1,1,human,1,pass,1,unknown,,,0,returned,,"[{""case_id"":""L1Q34-1"",""binding"":""tuple"",""value"":true},{""case_id"":""L1Q34-2"",""binding"":""tuple"",""value"":false}]"
 P0,deepseek-chat,L1Q35,P0,,O1,1,human,0,insufficient,1,unknown,,,0,returned,,
-P0,deepseek-chat,L1Q36,P0,,O1,0,human,0,insufficient,0,unknown,,,0,type_error,,"[{""case_id"":""L1Q36-1"",""binding"":""tuple"",""value"":null},{""case_id"":""L1Q36-2"",""binding"":""tuple"",""value"":null}]"
+P0,deepseek-chat,L1Q36,P0,,O1,0,human,0,insufficient,0,unknown,,,0,returned,,"[{""case_id"":""L1Q36-1"",""binding"":""tuple"",""value"":null},{""case_id"":""L1Q36-2"",""binding"":""tuple"",""value"":null}]"
 P0,deepseek-chat,L1Q37,P0,,O2,1,human,1,pass,1,stop,,,0,,,
 P0,deepseek-chat,L1Q38,P0,,O1,0,human,0,insufficient,0,stop,,,0,type_error,,
 P0,deepseek-chat,L1Q39,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
@@ -2778,9 +2778,9 @@ P0,deepseek-chat,L1Q74,P0,,O1,0,human,0,insufficient,0,unknown,,,0,returned,,
 P0,deepseek-chat,L1Q75,P0,,O1,1,automatic,1,pass,1,unknown,,,0,permission,,
 P0,deepseek-chat,L1Q8,P0,,O1,1,automatic,1,pass,0,unknown,,,0,permission,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,deepseek-chat,L1Q9,P0,,O1,1,automatic,1,pass,1,unknown,,,0,permission,,
-P0,deepseek-chat,L2Q1,P0,,O1,1,human,1,pass,1,unknown,,,0,type_error,,
-P0,deepseek-chat,L2Q10,P0,,O1,0,human,0,insufficient,0,stop,,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":null}]"
-P0,deepseek-chat,L2Q11,P0,,O1,0,human,0,insufficient,0,stop,,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":null}]"
+P0,deepseek-chat,L2Q1,P0,,O1,1,human,1,pass,1,unknown,,,0,returned,,
+P0,deepseek-chat,L2Q10,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":null}]"
+P0,deepseek-chat,L2Q11,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":null}]"
 P0,deepseek-chat,L2Q12,P0,,O2,1,human,1,pass,0,stop,,,0,,,
 P0,deepseek-chat,L2Q13,P0,,O1,1,human,1,pass,0,stop,,,0,exception,,
 P0,deepseek-chat,L2Q14,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":""COc1ccccc1""}]"
@@ -2789,18 +2789,18 @@ P0,deepseek-chat,L2Q16,P0,,O2,1,human,1,pass,1,unknown,,,0,,,
 P0,deepseek-chat,L2Q17,P0,,O2,1,human,1,pass,1,unknown,,,0,,,
 P0,deepseek-chat,L2Q18,P0,,O2,1,human,1,pass,1,unknown,,,0,,,
 P0,deepseek-chat,L2Q19,P0,,O2,1,human,1,pass,1,unknown,,,0,,,
-P0,deepseek-chat,L2Q2,P0,,O1,1,human,1,pass,1,unknown,,,0,type_error,,
+P0,deepseek-chat,L2Q2,P0,,O1,1,human,1,pass,1,unknown,,,0,returned,,
 P0,deepseek-chat,L2Q20,P0,,O2,1,human,0,insufficient,1,unknown,,,0,,,
 P0,deepseek-chat,L2Q21,P0,,O2,1,human,0,insufficient,1,unknown,,,0,,,
 P0,deepseek-chat,L2Q22,P0,,O2,1,human,0,insufficient,1,unknown,,,0,,,
 P0,deepseek-chat,L2Q23,P0,,O2,0,human,0,insufficient,1,unknown,,,0,,,
 P0,deepseek-chat,L2Q24,P0,,O2,0,human,0,insufficient,1,unknown,,,0,,,
-P0,deepseek-chat,L2Q25,P0,,O1,0,human,0,insufficient,1,stop,,,0,returned,,
+P0,deepseek-chat,L2Q25,P0,,O1,1,human,1,pass,1,stop,,,0,returned,,
 P0,deepseek-chat,L2Q26,P0,,O2,1,human,0,insufficient,1,stop,,,0,,,
 P0,deepseek-chat,L2Q27,P0,,O2,1,human,0,insufficient,1,stop,,,0,,,
 P0,deepseek-chat,L2Q28,P0,,O1,1,automatic,1,pass,1,unknown,,,0,,,
 P0,deepseek-chat,L2Q29,P0,,O1,1,human,1,pass,1,unknown,,,0,,,
-P0,deepseek-chat,L2Q3,P0,,O1,1,human,1,pass,1,unknown,,,0,type_error,,
+P0,deepseek-chat,L2Q3,P0,,O1,1,human,1,pass,1,unknown,,,0,returned,,
 P0,deepseek-chat,L2Q30,P0,,O1,1,automatic,1,pass,0,unknown,,,0,,,
 P0,deepseek-chat,L2Q31,P0,,O1,1,human,0,insufficient,1,unknown,,,0,,,
 P0,deepseek-chat,L2Q32,P0,,O1,1,automatic,1,pass,1,unknown,,,0,,,
@@ -2831,7 +2831,7 @@ P0,deepseek-chat,L2Q56,P0,,O2,0,automatic,0,fail,0,unknown,,,0,,,
 P0,deepseek-chat,L2Q57,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,deepseek-chat,L2Q58,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,deepseek-chat,L2Q59,P0,,O1,1,human,0,insufficient,1,unknown,,,0,returned,,
-P0,deepseek-chat,L2Q6,P0,,O1,0,human,0,insufficient,1,unknown,,,0,type_error,,
+P0,deepseek-chat,L2Q6,P0,,O1,1,human,0,insufficient,1,unknown,,,0,returned,,
 P0,deepseek-chat,L2Q60,P0,,O2,0,automatic,0,fail,0,stop,,,0,,,
 P0,deepseek-chat,L2Q61,P0,,O2,1,human,0,insufficient,0,stop,,,0,,,
 P0,deepseek-chat,L2Q62,P0,,O3,1,human,0,insufficient,1,stop,,,0,,,
@@ -2840,13 +2840,13 @@ P0,deepseek-chat,L2Q65,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
 P0,deepseek-chat,L2Q66,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,deepseek-chat,L2Q67,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,deepseek-chat,L2Q68,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,
-P0,deepseek-chat,L2Q69,P0,,O1,1,automatic,1,pass,0,stop,,,0,type_error,,
+P0,deepseek-chat,L2Q69,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
 P0,deepseek-chat,L2Q7,P0,,O1,0,human,0,insufficient,0,stop,,,0,exception,,
 P0,deepseek-chat,L2Q70,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 P0,deepseek-chat,L2Q71,P0,,O1,0,automatic,0,fail,0,unknown,,,0,import,,
 P0,deepseek-chat,L2Q72,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
 P0,deepseek-chat,L2Q8,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,
-P0,deepseek-chat,L2Q9,P0,,O1,1,human,0,insufficient,0,stop,,,0,type_error,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
+P0,deepseek-chat,L2Q9,P0,,O1,1,human,1,pass,0,stop,,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
 P0,deepseek-chat,L3Q1,P0,,O2,0,human,0,insufficient,0,stop,,,0,,,
 P0,deepseek-chat,L3Q10,P0,,O1,0,automatic,0,fail,0,unknown,,,0,returned,,"[{""case_id"":""L3Q10-1"",""binding"":""identity"",""value"":null}]"
 P0,deepseek-chat,L3Q11,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
@@ -2861,9 +2861,9 @@ P0,deepseek-chat,L3Q19,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 P0,deepseek-chat,L3Q2,P0,,O2,0,automatic,0,fail,0,stop,,,0,,,
 P0,deepseek-chat,L3Q20,P0,,O1,0,human,0,insufficient,0,unknown,,,0,type_error,,
 P0,deepseek-chat,L3Q21,P0,,O1,0,human,0,insufficient,0,unknown,,,0,type_error,,
-P0,deepseek-chat,L3Q22,P0,,O1,1,automatic,1,pass,0,stop,,,0,type_error,,
+P0,deepseek-chat,L3Q22,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
 P0,deepseek-chat,L3Q23,P0,,O1,1,human,1,pass,0,stop,,,0,returned,,
-P0,deepseek-chat,L3Q24,P0,,O1,0,human,0,insufficient,0,unknown,,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
+P0,deepseek-chat,L3Q24,P0,,O1,0,human,0,insufficient,0,unknown,,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
 P0,deepseek-chat,L3Q25,P0,,O1,1,human,1,pass,1,stop,,,0,returned,,
 P0,deepseek-chat,L3Q26,P0,,O3,0,human,0,insufficient,0,unknown,,,0,,,
 P0,deepseek-chat,L3Q27,P0,,O3,0,human,0,insufficient,0,unknown,,,0,,,
@@ -2871,10 +2871,10 @@ P0,deepseek-chat,L3Q28,P0,,O3,1,human,0,insufficient,1,unknown,,,0,,,
 P0,deepseek-chat,L3Q29,P0,,O3,1,human,0,insufficient,0,unknown,,,0,,,
 P0,deepseek-chat,L3Q3,P0,,O2,0,automatic,0,fail,0,stop,,,0,,,
 P0,deepseek-chat,L3Q33,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
-P0,deepseek-chat,L3Q35,P0,,O1,1,automatic,1,pass,0,unknown,,,0,type_error,,"[{""case_id"":""L3Q35-1"",""binding"":""tuple"",""value"":true}]"
-P0,deepseek-chat,L3Q36,P0,,O1,1,automatic,1,pass,0,unknown,,,0,type_error,,"[{""case_id"":""L3Q36-1"",""binding"":""tuple"",""value"":null}]"
-P0,deepseek-chat,L3Q37,P0,,O1,1,automatic,1,pass,0,stop,,,0,type_error,,
-P0,deepseek-chat,L3Q38,P0,,O1,0,human,0,insufficient,0,unknown,,,0,type_error,,"[{""case_id"":""L3Q38-1"",""binding"":""tuple"",""value"":false}]"
+P0,deepseek-chat,L3Q35,P0,,O1,1,automatic,1,pass,0,unknown,,,0,returned,,"[{""case_id"":""L3Q35-1"",""binding"":""tuple"",""value"":true}]"
+P0,deepseek-chat,L3Q36,P0,,O1,0,human,1,pass,0,unknown,,,0,returned,,"[{""case_id"":""L3Q36-1"",""binding"":""tuple"",""value"":null}]"
+P0,deepseek-chat,L3Q37,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
+P0,deepseek-chat,L3Q38,P0,,O1,0,human,0,insufficient,0,unknown,,,0,returned,,"[{""case_id"":""L3Q38-1"",""binding"":""tuple"",""value"":false}]"
 P0,deepseek-chat,L3Q4,P0,,O2,0,human,0,insufficient,0,stop,,,0,,,
 P0,deepseek-chat,L3Q40,P0,,O2,1,human,0,insufficient,1,unknown,,,0,,,
 P0,deepseek-chat,L3Q41,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
@@ -2892,7 +2892,7 @@ P0,deepseek-chat,L3Q54,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,deepseek-chat,L3Q55,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,deepseek-chat,L3Q56,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,deepseek-chat,L3Q57,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
-P0,deepseek-chat,L3Q6,P0,,O1,0,automatic,0,fail,0,stop,,,0,type_error,,
+P0,deepseek-chat,L3Q6,P0,,O1,0,automatic,0,fail,0,stop,,,0,returned,,
 P0,deepseek-chat,L3Q60,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 P0,deepseek-chat,L3Q61,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,deepseek-chat,L3Q62,P0,,O2,1,human,0,insufficient,1,unknown,,,0,,,
@@ -2900,7 +2900,7 @@ P0,deepseek-chat,L3Q64,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,deepseek-chat,L3Q65,P0,,O1,0,automatic,0,fail,0,stop,,,0,returned,,
 P0,deepseek-chat,L3Q69,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,deepseek-chat,L3Q7,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,"[{""case_id"":""L3Q7-1"",""binding"":""identity"",""value"":""CCCC=O""}]"
-P0,deepseek-chat,L3Q70,P0,,O1,0,automatic,0,fail,0,unknown,,,0,type_error,,
+P0,deepseek-chat,L3Q70,P0,,O1,0,automatic,0,fail,0,unknown,,,0,returned,,
 P0,deepseek-chat,L3Q71,P0,,O2,1,human,1,pass,1,stop,,,0,,,
 P0,deepseek-chat,L3Q72,P0,,O1,1,human,0,insufficient,1,stop,,,0,permission,,
 P0,deepseek-chat,L3Q8,P0,,O1,0,automatic,0,fail,0,unknown,,,0,returned,,
@@ -3068,7 +3068,7 @@ P0,deepseek-reasoner,L1Q30,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,deepseek-reasoner,L1Q31,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,deepseek-reasoner,L1Q32,P0,,O2,1,human,0,insufficient,1,unknown,,,0,,,
 P0,deepseek-reasoner,L1Q33,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
-P0,deepseek-reasoner,L1Q34,P0,,O1,1,human,1,pass,1,unknown,,,0,type_error,,
+P0,deepseek-reasoner,L1Q34,P0,,O1,1,human,1,pass,1,unknown,,,0,returned,,
 P0,deepseek-reasoner,L1Q35,P0,,O1,1,human,0,insufficient,1,unknown,,,0,returned,,
 P0,deepseek-reasoner,L1Q36,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,deepseek-reasoner,L1Q37,P0,,O2,1,human,0,insufficient,0,stop,,,0,,,
@@ -3118,7 +3118,7 @@ P0,deepseek-reasoner,L1Q8,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,deepseek-reasoner,L1Q9,P0,,O1,1,automatic,1,pass,0,unknown,,,0,returned,,
 P0,deepseek-reasoner,L2Q1,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,deepseek-reasoner,L2Q10,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
-P0,deepseek-reasoner,L2Q11,P0,,O1,0,human,0,insufficient,0,stop,,,0,type_error,,
+P0,deepseek-reasoner,L2Q11,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,
 P0,deepseek-reasoner,L2Q12,P0,,O2,1,human,1,pass,1,stop,,,0,,,
 P0,deepseek-reasoner,L2Q13,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,
 P0,deepseek-reasoner,L2Q14,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,
@@ -3169,7 +3169,7 @@ P0,deepseek-reasoner,L2Q56,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,deepseek-reasoner,L2Q57,P0,,O2,1,human,0,insufficient,0,unknown,,,0,,,
 P0,deepseek-reasoner,L2Q58,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,deepseek-reasoner,L2Q59,P0,,O1,1,human,0,insufficient,1,unknown,,,0,returned,,
-P0,deepseek-reasoner,L2Q6,P0,,O1,0,human,0,insufficient,1,unknown,,,0,returned,,
+P0,deepseek-reasoner,L2Q6,P0,,O1,1,human,0,insufficient,1,unknown,,,0,returned,,
 P0,deepseek-reasoner,L2Q60,P0,,O2,0,automatic,0,fail,0,stop,,,0,,,
 P0,deepseek-reasoner,L2Q61,P0,,O2,1,human,0,insufficient,0,stop,,,0,,,
 P0,deepseek-reasoner,L2Q62,P0,,O3,0,human,0,insufficient,0,stop,,,0,,,
@@ -3201,7 +3201,7 @@ P0,deepseek-reasoner,L3Q20,P0,,O1,0,human,0,insufficient,0,unknown,,,0,returned,
 P0,deepseek-reasoner,L3Q21,P0,,O1,0,human,0,insufficient,0,unknown,,,0,syntax,code_cut,
 P0,deepseek-reasoner,L3Q22,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,
 P0,deepseek-reasoner,L3Q23,P0,,O1,1,human,1,pass,0,stop,,,0,returned,,
-P0,deepseek-reasoner,L3Q24,P0,,O1,0,human,0,insufficient,0,unknown,,,0,type_error,,
+P0,deepseek-reasoner,L3Q24,P0,,O1,0,human,0,insufficient,0,unknown,,,0,returned,,
 P0,deepseek-reasoner,L3Q25,P0,,O1,1,human,1,pass,1,stop,,,0,returned,,
 P0,deepseek-reasoner,L3Q26,P0,,O3,0,human,0,insufficient,0,unknown,,,0,,,
 P0,deepseek-reasoner,L3Q27,P0,,O3,0,human,0,insufficient,0,unknown,,,0,,,
@@ -3218,7 +3218,7 @@ P0,deepseek-reasoner,L3Q40,P0,,O2,0,human,0,insufficient,1,unknown,,,0,,,
 P0,deepseek-reasoner,L3Q41,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,deepseek-reasoner,L3Q42,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,deepseek-reasoner,L3Q43,P0,,O2,0,automatic,0,fail,0,unknown,,,0,,,
-P0,deepseek-reasoner,L3Q44,P0,,O1,1,human,0,insufficient,1,stop,,,0,type_error,,
+P0,deepseek-reasoner,L3Q44,P0,,O1,1,human,0,insufficient,1,stop,,,0,returned,,
 P0,deepseek-reasoner,L3Q45,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,deepseek-reasoner,L3Q46,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,deepseek-reasoner,L3Q49,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
@@ -3230,7 +3230,7 @@ P0,deepseek-reasoner,L3Q54,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,code_cut
 P0,deepseek-reasoner,L3Q55,P0,,O2,0,human,0,insufficient,0,stop,,,0,,,
 P0,deepseek-reasoner,L3Q56,P0,,O2,0,automatic,0,fail,0,stop,,,0,,,
 P0,deepseek-reasoner,L3Q57,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,code_cut,
-P0,deepseek-reasoner,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,,,0,type_error,,
+P0,deepseek-reasoner,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,deepseek-reasoner,L3Q60,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 P0,deepseek-reasoner,L3Q61,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,deepseek-reasoner,L3Q62,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
@@ -3311,7 +3311,7 @@ P0,deepseek-reasoner,L4Q69,P0,,O3,0,automatic,0,fail,0,length,,,0,,,
 P0,deepseek-reasoner,L4Q7,P0,,O2,1,human,1,pass,1,stop,,,0,,,
 P0,deepseek-reasoner,L4Q70,P0,,O1,0,automatic,0,fail,0,stop,,,0,returned,,
 P0,deepseek-reasoner,L4Q71,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
-P0,deepseek-reasoner,L4Q72,P0,,O1,0,automatic,0,fail,0,stop,,,0,type_error,,
+P0,deepseek-reasoner,L4Q72,P0,,O1,0,automatic,0,fail,0,stop,,,0,returned,,
 P0,deepseek-reasoner,L4Q73,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,deepseek-reasoner,L4Q74,P0,,O1,0,human,0,insufficient,1,unknown,,,0,returned,,
 P0,deepseek-reasoner,L4Q75,P0,,O1,0,automatic,0,fail,0,unknown,,,0,returned,,
@@ -3410,7 +3410,7 @@ P0,deepseek-v4.1-flash-1214,L1Q34,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,retur
 P0,deepseek-v4.1-flash-1214,L1Q35,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,deepseek-v4.1-flash-1214,L1Q36,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L1Q36-1"",""binding"":""identity"",""value"":false},{""case_id"":""L1Q36-2"",""binding"":""identity"",""value"":true}]"
 P0,deepseek-v4.1-flash-1214,L1Q37,P0,,O2,1,human,1,pass,1,stop,8192,,0,,,
-P0,deepseek-v4.1-flash-1214,L1Q38,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,type_error,,
+P0,deepseek-v4.1-flash-1214,L1Q38,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,returned,,
 P0,deepseek-v4.1-flash-1214,L1Q39,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,deepseek-v4.1-flash-1214,L1Q4,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L1Q4-1"",""binding"":""identity"",""value"":1}]"
 P0,deepseek-v4.1-flash-1214,L1Q40,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
@@ -3539,7 +3539,7 @@ P0,deepseek-v4.1-flash-1214,L3Q20,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,retur
 P0,deepseek-v4.1-flash-1214,L3Q21,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,
 P0,deepseek-v4.1-flash-1214,L3Q22,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,deepseek-v4.1-flash-1214,L3Q23,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
-P0,deepseek-v4.1-flash-1214,L3Q24,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
+P0,deepseek-v4.1-flash-1214,L3Q24,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
 P0,deepseek-v4.1-flash-1214,L3Q25,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,deepseek-v4.1-flash-1214,L3Q26,P0,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,deepseek-v4.1-flash-1214,L3Q27,P0,,O3,0,automatic,0,fail,0,length,8192,,0,,,
@@ -3696,7 +3696,7 @@ P0,deepseek-v4.1-flash-1214,L5Q44,P0,,O2,0,automatic,0,fail,0,length,8192,,0,,,
 P0,deepseek-v4.1-flash-1214,L5Q45,P0,,O3,0,automatic,0,fail,0,length,8192,,0,,,
 P0,deepseek-v4.1-flash-1214,L5Q46,P0,,O2,0,automatic,0,fail,0,length,8192,,0,,,
 P0,deepseek-v4.1-flash-1214,L5Q47,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
-P0,deepseek-v4.1-flash-1214,L5Q48,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
+P0,deepseek-v4.1-flash-1214,L5Q48,P0,,O2,1,human,0,insufficient,0,stop,8192,,0,,,
 P0,deepseek-v4.1-flash-1214,L5Q49,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,deepseek-v4.1-flash-1214,L5Q5,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,deepseek-v4.1-flash-1214,L5Q51,P0,,O2,1,human,0,insufficient,1,stop,8192,,0,,,
@@ -3793,8 +3793,8 @@ P0,glm-5.3,L1Q75,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,glm-5.3,L1Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,glm-5.3,L1Q9,P0,,O1,1,automatic,1,pass,1,stop,32768,,0,returned,,
 P0,glm-5.3,L2Q1,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,glm-5.3,L2Q10,P0,,O1,1,human,0,insufficient,1,stop,16384,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
-P0,glm-5.3,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,32768,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
+P0,glm-5.3,L2Q10,P0,,O1,1,human,1,pass,1,stop,16384,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
+P0,glm-5.3,L2Q11,P0,,O1,1,human,1,pass,1,stop,32768,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,glm-5.3,L2Q12,P0,,O2,1,human,1,pass,1,stop,16384,,0,,,
 P0,glm-5.3,L2Q13,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
 P0,glm-5.3,L2Q14,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":""COc1ccccc1""}]"
@@ -4131,8 +4131,8 @@ P0,glm-5.4,L1Q75,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,glm-5.4,L1Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,glm-5.4,L1Q9,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,glm-5.4,L2Q1,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,glm-5.4,L2Q10,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
-P0,glm-5.4,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
+P0,glm-5.4,L2Q10,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
+P0,glm-5.4,L2Q11,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,glm-5.4,L2Q12,P0,,O2,1,human,1,pass,1,stop,8192,,0,,,
 P0,glm-5.4,L2Q13,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,glm-5.4,L2Q14,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":""COc1ccccc1""}]"
@@ -4198,7 +4198,7 @@ P0,glm-5.4,L2Q70,P0,,O2,0,automatic,0,fail,1,stop,8192,,0,,,
 P0,glm-5.4,L2Q71,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,returned,,
 P0,glm-5.4,L2Q72,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
 P0,glm-5.4,L2Q8,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
-P0,glm-5.4,L2Q9,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
+P0,glm-5.4,L2Q9,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
 P0,glm-5.4,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,glm-5.4,L3Q10,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q10-1"",""binding"":""identity"",""value"":""CCC(O)CC""}]"
 P0,glm-5.4,L3Q11,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
@@ -4215,7 +4215,7 @@ P0,glm-5.4,L3Q20,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
 P0,glm-5.4,L3Q21,P0,,O1,1,human,0,insufficient,1,stop,16384,,0,type_error,,
 P0,glm-5.4,L3Q22,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
 P0,glm-5.4,L3Q23,P0,,O1,1,human,0,insufficient,0,stop,8192,,0,returned,,
-P0,glm-5.4,L3Q24,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":null},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":null}]"
+P0,glm-5.4,L3Q24,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":null},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":null}]"
 P0,glm-5.4,L3Q25,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,returned,,
 P0,glm-5.4,L3Q26,P0,,O3,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,glm-5.4,L3Q27,P0,,O3,1,human,0,insufficient,1,stop,16384,,0,,,
@@ -4244,7 +4244,7 @@ P0,glm-5.4,L3Q54,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,glm-5.4,L3Q55,P0,,O2,1,human,0,insufficient,1,stop,16384,,0,,,
 P0,glm-5.4,L3Q56,P0,,O2,0,automatic,0,fail,0,length,16384,,0,,,
 P0,glm-5.4,L3Q57,P0,,O2,0,automatic,0,fail,0,length,16384,,0,,,
-P0,glm-5.4,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,type_error,,
+P0,glm-5.4,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,glm-5.4,L3Q60,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,glm-5.4,L3Q61,P0,,O2,0,automatic,0,fail,0,length,16384,,0,,,
 P0,glm-5.4,L3Q62,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
@@ -4325,7 +4325,7 @@ P0,glm-5.4,L4Q69,P0,,O3,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,glm-5.4,L4Q7,P0,,O2,1,human,1,pass,1,stop,8192,,0,,,
 P0,glm-5.4,L4Q70,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,glm-5.4,L4Q71,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,
-P0,glm-5.4,L4Q72,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,type_error,,
+P0,glm-5.4,L4Q72,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,returned,,
 P0,glm-5.4,L4Q73,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,glm-5.4,L4Q74,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,glm-5.4,L4Q75,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
@@ -4469,8 +4469,8 @@ P0,gpt-5.2-codex,L1Q75,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,gpt-5.2-codex,L1Q8,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,gpt-5.2-codex,L1Q9,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,gpt-5.2-codex,L2Q1,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
-P0,gpt-5.2-codex,L2Q10,P0,,O1,1,human,0,insufficient,1,stop,,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
-P0,gpt-5.2-codex,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
+P0,gpt-5.2-codex,L2Q10,P0,,O1,1,human,1,pass,1,stop,,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
+P0,gpt-5.2-codex,L2Q11,P0,,O1,1,human,1,pass,1,stop,,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,gpt-5.2-codex,L2Q12,P0,,O2,1,human,1,pass,1,stop,,,0,,,
 P0,gpt-5.2-codex,L2Q13,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
 P0,gpt-5.2-codex,L2Q14,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":""Oc1ccccc1""}]"
@@ -4536,7 +4536,7 @@ P0,gpt-5.2-codex,L2Q70,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 P0,gpt-5.2-codex,L2Q71,P0,,O1,1,human,0,insufficient,1,unknown,,,0,returned,,
 P0,gpt-5.2-codex,L2Q72,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,gpt-5.2-codex,L2Q8,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
-P0,gpt-5.2-codex,L2Q9,P0,,O1,1,human,0,insufficient,0,stop,,,0,type_error,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
+P0,gpt-5.2-codex,L2Q9,P0,,O1,1,human,1,pass,0,stop,,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
 P0,gpt-5.2-codex,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,,,0,,,
 P0,gpt-5.2-codex,L3Q10,P0,,O1,1,automatic,1,pass,0,unknown,,,0,returned,,"[{""case_id"":""L3Q10-1"",""binding"":""identity"",""value"":""CCC(O)CC""}]"
 P0,gpt-5.2-codex,L3Q11,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
@@ -4553,7 +4553,7 @@ P0,gpt-5.2-codex,L3Q20,P0,,O1,0,human,0,insufficient,0,unknown,,,0,returned,,
 P0,gpt-5.2-codex,L3Q21,P0,,O1,0,human,0,insufficient,0,unknown,,,0,type_error,,
 P0,gpt-5.2-codex,L3Q22,P0,,O1,0,human,0,insufficient,1,stop,,,0,returned,,
 P0,gpt-5.2-codex,L3Q23,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
-P0,gpt-5.2-codex,L3Q24,P0,,O1,0,human,0,insufficient,0,unknown,,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
+P0,gpt-5.2-codex,L3Q24,P0,,O1,0,human,0,insufficient,0,unknown,,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
 P0,gpt-5.2-codex,L3Q25,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,gpt-5.2-codex,L3Q26,P0,,O3,1,human,0,insufficient,1,unknown,,,0,,,
 P0,gpt-5.2-codex,L3Q27,P0,,O3,1,human,0,insufficient,1,unknown,,,0,,,
@@ -4582,7 +4582,7 @@ P0,gpt-5.2-codex,L3Q54,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 P0,gpt-5.2-codex,L3Q55,P0,,O2,1,human,0,insufficient,1,unknown,,,0,,,
 P0,gpt-5.2-codex,L3Q56,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,gpt-5.2-codex,L3Q57,P0,,O2,1,human,0,insufficient,0,unknown,,,0,,,
-P0,gpt-5.2-codex,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,,,0,type_error,,
+P0,gpt-5.2-codex,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,gpt-5.2-codex,L3Q60,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 P0,gpt-5.2-codex,L3Q61,P0,,O2,1,human,0,insufficient,0,unknown,,,0,,,
 P0,gpt-5.2-codex,L3Q62,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
@@ -4663,7 +4663,7 @@ P0,gpt-5.2-codex,L4Q69,P0,,O3,0,human,0,fail,0,unknown,,,0,,,
 P0,gpt-5.2-codex,L4Q7,P0,,O2,0,human,0,fail,0,unknown,,,1,,,
 P0,gpt-5.2-codex,L4Q70,P0,,O1,0,automatic,0,fail,0,stop,,,0,returned,,
 P0,gpt-5.2-codex,L4Q71,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
-P0,gpt-5.2-codex,L4Q72,P0,,O1,0,automatic,0,fail,1,unknown,,,0,type_error,,
+P0,gpt-5.2-codex,L4Q72,P0,,O1,0,automatic,0,fail,1,unknown,,,0,returned,,
 P0,gpt-5.2-codex,L4Q73,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,gpt-5.2-codex,L4Q74,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,gpt-5.2-codex,L4Q75,P0,,O1,0,human,0,insufficient,0,unknown,,,0,returned,,
@@ -4678,7 +4678,7 @@ P0,gpt-5.2-codex,L5Q14,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,"[{""ca
 P0,gpt-5.2-codex,L5Q15,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,gpt-5.2-codex,L5Q16,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,gpt-5.2-codex,L5Q17,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
-P0,gpt-5.2-codex,L5Q18,P0,,O1,0,human,0,insufficient,1,stop,,,0,returned,,"[{""case_id"":""L5Q18-1"",""binding"":""patterns"",""value"":null}]"
+P0,gpt-5.2-codex,L5Q18,P0,,O1,1,human,1,pass,1,stop,,,0,returned,,"[{""case_id"":""L5Q18-1"",""binding"":""mol_list+patterns"",""value"":[""CCN"",""CCN""]}]"
 P0,gpt-5.2-codex,L5Q19,P0,,O3,1,automatic,1,pass,1,unknown,,,0,,,
 P0,gpt-5.2-codex,L5Q2,P0,,O1,1,automatic,1,pass,0,stop,,,0,permission,,
 P0,gpt-5.2-codex,L5Q20,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
@@ -4762,7 +4762,7 @@ P0,gpt-5.3-codex,L1Q34,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,"[{""ca
 P0,gpt-5.3-codex,L1Q35,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,gpt-5.3-codex,L1Q36,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,"[{""case_id"":""L1Q36-1"",""binding"":""identity"",""value"":false},{""case_id"":""L1Q36-2"",""binding"":""identity"",""value"":true}]"
 P0,gpt-5.3-codex,L1Q37,P0,,O2,1,human,1,pass,1,stop,,,0,,,
-P0,gpt-5.3-codex,L1Q38,P0,,O1,0,human,0,insufficient,1,stop,,,0,type_error,,
+P0,gpt-5.3-codex,L1Q38,P0,,O1,0,human,0,insufficient,1,stop,,,0,returned,,
 P0,gpt-5.3-codex,L1Q39,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,gpt-5.3-codex,L1Q4,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,"[{""case_id"":""L1Q4-1"",""binding"":""identity"",""value"":1}]"
 P0,gpt-5.3-codex,L1Q40,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
@@ -4807,8 +4807,8 @@ P0,gpt-5.3-codex,L1Q75,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,gpt-5.3-codex,L1Q8,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,gpt-5.3-codex,L1Q9,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,gpt-5.3-codex,L2Q1,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
-P0,gpt-5.3-codex,L2Q10,P0,,O1,1,human,0,insufficient,1,stop,,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
-P0,gpt-5.3-codex,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
+P0,gpt-5.3-codex,L2Q10,P0,,O1,1,human,1,pass,1,stop,,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
+P0,gpt-5.3-codex,L2Q11,P0,,O1,1,human,1,pass,1,stop,,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,gpt-5.3-codex,L2Q12,P0,,O2,1,human,1,pass,1,stop,,,0,,,
 P0,gpt-5.3-codex,L2Q13,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
 P0,gpt-5.3-codex,L2Q14,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":null}]"
@@ -4855,7 +4855,7 @@ P0,gpt-5.3-codex,L2Q52,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,gpt-5.3-codex,L2Q53,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,gpt-5.3-codex,L2Q54,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,gpt-5.3-codex,L2Q55,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
-P0,gpt-5.3-codex,L2Q56,P0,,O2,0,human,0,insufficient,1,unknown,,,0,,,
+P0,gpt-5.3-codex,L2Q56,P0,,O2,1,human,0,insufficient,1,unknown,,,0,,,
 P0,gpt-5.3-codex,L2Q57,P0,,O2,1,human,0,insufficient,0,unknown,,,0,,,
 P0,gpt-5.3-codex,L2Q58,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,gpt-5.3-codex,L2Q59,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
@@ -4874,7 +4874,7 @@ P0,gpt-5.3-codex,L2Q70,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 P0,gpt-5.3-codex,L2Q71,P0,,O1,1,human,0,insufficient,1,unknown,,,0,returned,,
 P0,gpt-5.3-codex,L2Q72,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,gpt-5.3-codex,L2Q8,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
-P0,gpt-5.3-codex,L2Q9,P0,,O1,1,human,0,insufficient,1,stop,,,0,type_error,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
+P0,gpt-5.3-codex,L2Q9,P0,,O1,1,human,1,pass,1,stop,,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
 P0,gpt-5.3-codex,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,,,0,,,
 P0,gpt-5.3-codex,L3Q10,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,"[{""case_id"":""L3Q10-1"",""binding"":""identity"",""value"":""CCC(O)CC""}]"
 P0,gpt-5.3-codex,L3Q11,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
@@ -4887,11 +4887,11 @@ P0,gpt-5.3-codex,L3Q17,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 P0,gpt-5.3-codex,L3Q18,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,gpt-5.3-codex,L3Q19,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,gpt-5.3-codex,L3Q2,P0,,O2,1,automatic,1,pass,0,stop,,,0,,,
-P0,gpt-5.3-codex,L3Q20,P0,,O1,1,automatic,1,pass,1,unknown,,,0,type_error,,
+P0,gpt-5.3-codex,L3Q20,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,gpt-5.3-codex,L3Q21,P0,,O1,1,automatic,1,pass,0,unknown,,,0,returned,,
 P0,gpt-5.3-codex,L3Q22,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
-P0,gpt-5.3-codex,L3Q23,P0,,O1,1,automatic,1,pass,0,stop,,,0,type_error,,
-P0,gpt-5.3-codex,L3Q24,P0,,O1,1,human,0,insufficient,0,unknown,,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
+P0,gpt-5.3-codex,L3Q23,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
+P0,gpt-5.3-codex,L3Q24,P0,,O1,1,human,0,insufficient,0,unknown,,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
 P0,gpt-5.3-codex,L3Q25,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,gpt-5.3-codex,L3Q26,P0,,O3,1,human,0,insufficient,1,unknown,,,0,,,
 P0,gpt-5.3-codex,L3Q27,P0,,O3,1,human,0,insufficient,1,unknown,,,0,,,
@@ -4899,10 +4899,10 @@ P0,gpt-5.3-codex,L3Q28,P0,,O3,0,human,0,insufficient,1,unknown,,,0,,,
 P0,gpt-5.3-codex,L3Q29,P0,,O3,1,human,0,insufficient,1,unknown,,,0,,,
 P0,gpt-5.3-codex,L3Q3,P0,,O2,1,automatic,1,pass,0,stop,,,0,,,
 P0,gpt-5.3-codex,L3Q33,P0,,O1,1,human,0,insufficient,1,stop,,,0,returned,,
-P0,gpt-5.3-codex,L3Q35,P0,,O1,1,automatic,1,pass,1,unknown,,,0,type_error,,"[{""case_id"":""L3Q35-1"",""binding"":""tuple"",""value"":true}]"
+P0,gpt-5.3-codex,L3Q35,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,"[{""case_id"":""L3Q35-1"",""binding"":""tuple"",""value"":true}]"
 P0,gpt-5.3-codex,L3Q36,P0,,O1,1,automatic,1,pass,0,unknown,,,0,returned,,"[{""case_id"":""L3Q36-1"",""binding"":""identity"",""value"":false}]"
-P0,gpt-5.3-codex,L3Q37,P0,,O1,1,automatic,1,pass,1,stop,,,0,type_error,,
-P0,gpt-5.3-codex,L3Q38,P0,,O1,0,human,0,insufficient,1,unknown,,,0,type_error,,"[{""case_id"":""L3Q38-1"",""binding"":""tuple"",""value"":true}]"
+P0,gpt-5.3-codex,L3Q37,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
+P0,gpt-5.3-codex,L3Q38,P0,,O1,0,human,0,insufficient,1,unknown,,,0,returned,,"[{""case_id"":""L3Q38-1"",""binding"":""tuple"",""value"":true}]"
 P0,gpt-5.3-codex,L3Q4,P0,,O2,1,automatic,1,pass,1,stop,,,0,,,
 P0,gpt-5.3-codex,L3Q40,P0,,O2,1,human,1,pass,1,unknown,,,0,,,
 P0,gpt-5.3-codex,L3Q41,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
@@ -5001,7 +5001,7 @@ P0,gpt-5.3-codex,L4Q69,P0,,O3,1,human,1,pass,0,unknown,,,0,,,
 P0,gpt-5.3-codex,L4Q7,P0,,O2,0,human,0,fail,1,unknown,,,1,,,
 P0,gpt-5.3-codex,L4Q70,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,gpt-5.3-codex,L4Q71,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
-P0,gpt-5.3-codex,L4Q72,P0,,O1,1,automatic,1,pass,1,unknown,,,0,type_error,,
+P0,gpt-5.3-codex,L4Q72,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,gpt-5.3-codex,L4Q73,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,gpt-5.3-codex,L4Q74,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,gpt-5.3-codex,L4Q75,P0,,O1,0,human,0,insufficient,0,unknown,,,0,returned,,
@@ -5042,7 +5042,7 @@ P0,gpt-5.3-codex,L5Q39,P0,,O3,1,automatic,1,pass,1,unknown,,,0,,,
 P0,gpt-5.3-codex,L5Q4,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,
 P0,gpt-5.3-codex,L5Q40,P0,,O2,1,human,0,insufficient,0,stop,,,0,,,
 P0,gpt-5.3-codex,L5Q41,P0,,O2,0,human,0,insufficient,1,unknown,,,0,,,
-P0,gpt-5.3-codex,L5Q42,P0,,O3,0,human,0,insufficient,1,unknown,,,0,,,
+P0,gpt-5.3-codex,L5Q42,P0,,O3,1,human,0,insufficient,1,unknown,,,0,,,
 P0,gpt-5.3-codex,L5Q43,P0,,O2,0,automatic,0,fail,0,stop,,,0,,,
 P0,gpt-5.3-codex,L5Q44,P0,,O2,1,human,1,pass,0,unknown,,,0,,,
 P0,gpt-5.3-codex,L5Q45,P0,,O3,0,human,0,insufficient,1,unknown,,,0,,,
@@ -5145,8 +5145,8 @@ P0,gpt-5.4,L1Q75,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.4,L1Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,gpt-5.4,L1Q9,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.4,L2Q1,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,gpt-5.4,L2Q10,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
-P0,gpt-5.4,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
+P0,gpt-5.4,L2Q10,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
+P0,gpt-5.4,L2Q11,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,gpt-5.4,L2Q12,P0,,O2,1,human,1,pass,1,stop,8192,,0,,,
 P0,gpt-5.4,L2Q13,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.4,L2Q14,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":""COc1ccccc1""}]"
@@ -5212,7 +5212,7 @@ P0,gpt-5.4,L2Q70,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,gpt-5.4,L2Q71,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,returned,,
 P0,gpt-5.4,L2Q72,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.4,L2Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,gpt-5.4,L2Q9,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
+P0,gpt-5.4,L2Q9,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
 P0,gpt-5.4,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,gpt-5.4,L3Q10,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q10-1"",""binding"":""identity"",""value"":""CCC(O)CC""}]"
 P0,gpt-5.4,L3Q11,P0,,O2,1,automatic,1,pass,0,stop,8192,,0,,,
@@ -5228,8 +5228,8 @@ P0,gpt-5.4,L3Q2,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
 P0,gpt-5.4,L3Q20,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,type_error,,
 P0,gpt-5.4,L3Q21,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,
 P0,gpt-5.4,L3Q22,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
-P0,gpt-5.4,L3Q23,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,type_error,,
-P0,gpt-5.4,L3Q24,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
+P0,gpt-5.4,L3Q23,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
+P0,gpt-5.4,L3Q24,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
 P0,gpt-5.4,L3Q25,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.4,L3Q26,P0,,O3,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,gpt-5.4,L3Q27,P0,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
@@ -5238,7 +5238,7 @@ P0,gpt-5.4,L3Q29,P0,,O3,1,human,0,insufficient,0,stop,8192,,0,,,
 P0,gpt-5.4,L3Q3,P0,,O2,1,human,0,insufficient,0,stop,8192,,0,,,
 P0,gpt-5.4,L3Q33,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,
 P0,gpt-5.4,L3Q35,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,"[{""case_id"":""L3Q35-1"",""binding"":""identity"",""value"":true}]"
-P0,gpt-5.4,L3Q36,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,type_error,,"[{""case_id"":""L3Q36-1"",""binding"":""tuple"",""value"":false}]"
+P0,gpt-5.4,L3Q36,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,"[{""case_id"":""L3Q36-1"",""binding"":""tuple"",""value"":false}]"
 P0,gpt-5.4,L3Q37,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.4,L3Q38,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q38-1"",""binding"":""identity"",""value"":true}]"
 P0,gpt-5.4,L3Q4,P0,,O2,1,automatic,1,pass,0,stop,8192,,0,,,
@@ -5258,7 +5258,7 @@ P0,gpt-5.4,L3Q54,P0,,O2,1,human,0,insufficient,0,stop,8192,,0,,,
 P0,gpt-5.4,L3Q55,P0,,O2,1,human,0,insufficient,0,stop,8192,,0,,,
 P0,gpt-5.4,L3Q56,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,gpt-5.4,L3Q57,P0,,O2,1,human,0,insufficient,0,stop,8192,,0,,,
-P0,gpt-5.4,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,type_error,,
+P0,gpt-5.4,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.4,L3Q60,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,gpt-5.4,L3Q61,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,gpt-5.4,L3Q62,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
@@ -5339,7 +5339,7 @@ P0,gpt-5.4,L4Q69,P0,,O3,0,human,0,fail,0,stop,8192,,0,,,
 P0,gpt-5.4,L4Q7,P0,,O2,0,human,0,fail,0,stop,8192,,1,,,
 P0,gpt-5.4,L4Q70,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.4,L4Q71,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,gpt-5.4,L4Q72,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,type_error,,
+P0,gpt-5.4,L4Q72,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,
 P0,gpt-5.4,L4Q73,P0,,O2,0,human,0,insufficient,1,stop,8192,,0,,,
 P0,gpt-5.4,L4Q74,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.4,L4Q75,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,
@@ -5483,8 +5483,8 @@ P0,gpt-5.6-sol,L1Q75,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.6-sol,L1Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,gpt-5.6-sol,L1Q9,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.6-sol,L2Q1,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,gpt-5.6-sol,L2Q10,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
-P0,gpt-5.6-sol,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
+P0,gpt-5.6-sol,L2Q10,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
+P0,gpt-5.6-sol,L2Q11,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,gpt-5.6-sol,L2Q12,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,gpt-5.6-sol,L2Q13,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.6-sol,L2Q14,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":""COc1ccccc1""}]"
@@ -5535,7 +5535,7 @@ P0,gpt-5.6-sol,L2Q56,P0,,O2,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,gpt-5.6-sol,L2Q57,P0,,O2,1,human,0,insufficient,0,stop,8192,,0,,,
 P0,gpt-5.6-sol,L2Q58,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.6-sol,L2Q59,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,returned,,
-P0,gpt-5.6-sol,L2Q6,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,returned,,
+P0,gpt-5.6-sol,L2Q6,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.6-sol,L2Q60,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,gpt-5.6-sol,L2Q61,P0,,O2,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,gpt-5.6-sol,L2Q62,P0,,O3,1,human,0,insufficient,0,stop,8192,,0,,,
@@ -5550,7 +5550,7 @@ P0,gpt-5.6-sol,L2Q70,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,gpt-5.6-sol,L2Q71,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,returned,,
 P0,gpt-5.6-sol,L2Q72,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
 P0,gpt-5.6-sol,L2Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,gpt-5.6-sol,L2Q9,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
+P0,gpt-5.6-sol,L2Q9,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
 P0,gpt-5.6-sol,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,gpt-5.6-sol,L3Q10,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q10-1"",""binding"":""identity"",""value"":""CCC(O)CC""}]"
 P0,gpt-5.6-sol,L3Q11,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
@@ -5567,7 +5567,7 @@ P0,gpt-5.6-sol,L3Q20,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
 P0,gpt-5.6-sol,L3Q21,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.6-sol,L3Q22,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.6-sol,L3Q23,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
-P0,gpt-5.6-sol,L3Q24,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
+P0,gpt-5.6-sol,L3Q24,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
 P0,gpt-5.6-sol,L3Q25,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-5.6-sol,L3Q26,P0,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,gpt-5.6-sol,L3Q27,P0,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
@@ -5821,8 +5821,8 @@ P0,gpt-6-astra,L1Q75,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-6-astra,L1Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,gpt-6-astra,L1Q9,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-6-astra,L2Q1,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,gpt-6-astra,L2Q10,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
-P0,gpt-6-astra,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
+P0,gpt-6-astra,L2Q10,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
+P0,gpt-6-astra,L2Q11,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,gpt-6-astra,L2Q12,P0,,O2,1,human,1,pass,1,stop,8192,,0,,,
 P0,gpt-6-astra,L2Q13,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-6-astra,L2Q14,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":""COc1ccccc1""}]"
@@ -5873,7 +5873,7 @@ P0,gpt-6-astra,L2Q56,P0,,O2,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,gpt-6-astra,L2Q57,P0,,O2,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,gpt-6-astra,L2Q58,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-6-astra,L2Q59,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,gpt-6-astra,L2Q6,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,returned,,
+P0,gpt-6-astra,L2Q6,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-6-astra,L2Q60,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,gpt-6-astra,L2Q61,P0,,O2,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,gpt-6-astra,L2Q62,P0,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
@@ -5888,7 +5888,7 @@ P0,gpt-6-astra,L2Q70,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,gpt-6-astra,L2Q71,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,returned,,
 P0,gpt-6-astra,L2Q72,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-6-astra,L2Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,gpt-6-astra,L2Q9,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
+P0,gpt-6-astra,L2Q9,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
 P0,gpt-6-astra,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,gpt-6-astra,L3Q10,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q10-1"",""binding"":""identity"",""value"":""CCC(O)CC""}]"
 P0,gpt-6-astra,L3Q11,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
@@ -5905,7 +5905,7 @@ P0,gpt-6-astra,L3Q20,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-6-astra,L3Q21,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,
 P0,gpt-6-astra,L3Q22,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-6-astra,L3Q23,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,gpt-6-astra,L3Q24,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
+P0,gpt-6-astra,L3Q24,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
 P0,gpt-6-astra,L3Q25,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-6-astra,L3Q26,P0,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,gpt-6-astra,L3Q27,P0,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
@@ -5934,7 +5934,7 @@ P0,gpt-6-astra,L3Q54,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,gpt-6-astra,L3Q55,P0,,O2,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,gpt-6-astra,L3Q56,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,gpt-6-astra,L3Q57,P0,,O2,1,human,0,insufficient,1,stop,8192,,0,,,
-P0,gpt-6-astra,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,type_error,,
+P0,gpt-6-astra,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-6-astra,L3Q60,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,gpt-6-astra,L3Q61,P0,,O2,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,gpt-6-astra,L3Q62,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
@@ -6015,7 +6015,7 @@ P0,gpt-6-astra,L4Q69,P0,,O3,1,human,1,pass,1,stop,8192,,0,,,
 P0,gpt-6-astra,L4Q7,P0,,O2,0,human,0,fail,1,stop,8192,,1,,,
 P0,gpt-6-astra,L4Q70,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-6-astra,L4Q71,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,gpt-6-astra,L4Q72,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,type_error,,
+P0,gpt-6-astra,L4Q72,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,returned,,
 P0,gpt-6-astra,L4Q73,P0,,O2,0,human,0,insufficient,1,stop,8192,,0,,,
 P0,gpt-6-astra,L4Q74,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,gpt-6-astra,L4Q75,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
@@ -6160,10 +6160,10 @@ P0,kimi-k2.5,L1Q8,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,"[{""case_id
 P0,kimi-k2.5,L1Q9,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,kimi-k2.5,L2Q1,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
 P0,kimi-k2.5,L2Q10,P0,,O1,0,automatic,0,fail,0,stop,,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":null}]"
-P0,kimi-k2.5,L2Q11,P0,,O1,0,human,0,insufficient,0,stop,,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":null}]"
+P0,kimi-k2.5,L2Q11,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":null}]"
 P0,kimi-k2.5,L2Q12,P0,,O2,1,human,1,pass,1,stop,,,0,,,
 P0,kimi-k2.5,L2Q13,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
-P0,kimi-k2.5,L2Q14,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":null}]"
+P0,kimi-k2.5,L2Q14,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""mols:0"",""value"":""COc1ccccc1""}]"
 P0,kimi-k2.5,L2Q15,P0,,O2,0,human,0,insufficient,0,stop,,,0,,,
 P0,kimi-k2.5,L2Q16,P0,,O2,1,human,1,pass,1,unknown,,,0,,,
 P0,kimi-k2.5,L2Q17,P0,,O2,1,human,1,pass,1,unknown,,,0,,,
@@ -6243,7 +6243,7 @@ P0,kimi-k2.5,L3Q20,P0,,O1,0,human,0,insufficient,0,unknown,,,0,type_error,,
 P0,kimi-k2.5,L3Q21,P0,,O1,0,automatic,0,fail,0,stop,,,0,type_error,,
 P0,kimi-k2.5,L3Q22,P0,,O1,1,automatic,1,pass,0,stop,,,0,returned,,
 P0,kimi-k2.5,L3Q23,P0,,O1,1,human,0,insufficient,0,stop,,,0,returned,,
-P0,kimi-k2.5,L3Q24,P0,,O1,0,human,0,insufficient,0,unknown,,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":null},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":null}]"
+P0,kimi-k2.5,L3Q24,P0,,O1,0,human,0,insufficient,0,unknown,,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":null},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":null}]"
 P0,kimi-k2.5,L3Q25,P0,,O1,1,automatic,1,pass,1,stop,,,0,returned,,
 P0,kimi-k2.5,L3Q26,P0,,O3,0,human,0,insufficient,0,stop,,,0,,,
 P0,kimi-k2.5,L3Q27,P0,,O3,0,human,0,insufficient,0,unknown,,,0,,code_cut,
@@ -6353,7 +6353,7 @@ P0,kimi-k2.5,L4Q69,P0,,O3,0,automatic,0,fail,0,stop,,,0,,,
 P0,kimi-k2.5,L4Q7,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,code_cut,
 P0,kimi-k2.5,L4Q70,P0,,O1,0,human,0,fail,1,stop,,,0,returned,,
 P0,kimi-k2.5,L4Q71,P0,,O1,1,automatic,1,pass,1,unknown,,,0,returned,,
-P0,kimi-k2.5,L4Q72,P0,,O1,0,human,0,insufficient,0,stop,,,0,type_error,,
+P0,kimi-k2.5,L4Q72,P0,,O1,0,human,0,insufficient,0,stop,,,0,returned,,
 P0,kimi-k2.5,L4Q73,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,code_cut,
 P0,kimi-k2.5,L4Q74,P0,,O1,0,human,0,insufficient,1,unknown,,,0,returned,,
 P0,kimi-k2.5,L4Q75,P0,,O1,0,human,0,insufficient,0,unknown,,,0,syntax,code_cut,
@@ -6452,7 +6452,7 @@ P0,kimi-k2.6,L1Q34,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_
 P0,kimi-k2.6,L1Q35,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,returned,,
 P0,kimi-k2.6,L1Q36,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L1Q36-1"",""binding"":""identity"",""value"":false},{""case_id"":""L1Q36-2"",""binding"":""identity"",""value"":true}]"
 P0,kimi-k2.6,L1Q37,P0,,O2,1,human,1,pass,1,stop,8192,,0,,,
-P0,kimi-k2.6,L1Q38,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,type_error,,
+P0,kimi-k2.6,L1Q38,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,returned,,
 P0,kimi-k2.6,L1Q39,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,kimi-k2.6,L1Q4,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L1Q4-1"",""binding"":""identity"",""value"":1}]"
 P0,kimi-k2.6,L1Q40,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
@@ -6497,8 +6497,8 @@ P0,kimi-k2.6,L1Q75,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,kimi-k2.6,L1Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,kimi-k2.6,L1Q9,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,kimi-k2.6,L2Q1,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,kimi-k2.6,L2Q10,P0,,O1,1,human,0,insufficient,1,stop,16384,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
-P0,kimi-k2.6,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,32768,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
+P0,kimi-k2.6,L2Q10,P0,,O1,1,human,1,pass,1,stop,16384,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
+P0,kimi-k2.6,L2Q11,P0,,O1,1,human,1,pass,1,stop,32768,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,kimi-k2.6,L2Q12,P0,,O2,1,human,1,pass,1,stop,16384,,0,,,
 P0,kimi-k2.6,L2Q13,P0,,O1,0,automatic,0,fail,0,stop,16384,,0,returned,,
 P0,kimi-k2.6,L2Q14,P0,,O1,1,automatic,1,pass,0,stop,16384,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":""COc1ccccc1""}]"
@@ -6564,7 +6564,7 @@ P0,kimi-k2.6,L2Q70,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,kimi-k2.6,L2Q71,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
 P0,kimi-k2.6,L2Q72,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,kimi-k2.6,L2Q8,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,returned,,
-P0,kimi-k2.6,L2Q9,P0,,O1,1,human,0,insufficient,1,stop,32768,,0,type_error,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
+P0,kimi-k2.6,L2Q9,P0,,O1,1,human,1,pass,1,stop,32768,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
 P0,kimi-k2.6,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,16384,,0,,,
 P0,kimi-k2.6,L3Q10,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q10-1"",""binding"":""identity"",""value"":""CCC(O)CC""}]"
 P0,kimi-k2.6,L3Q11,P0,,O2,1,automatic,1,pass,1,stop,16384,,0,,,
@@ -6581,7 +6581,7 @@ P0,kimi-k2.6,L3Q20,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,returned,,
 P0,kimi-k2.6,L3Q21,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,returned,,
 P0,kimi-k2.6,L3Q22,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
 P0,kimi-k2.6,L3Q23,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
-P0,kimi-k2.6,L3Q24,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":null},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":null}]"
+P0,kimi-k2.6,L3Q24,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":null},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":null}]"
 P0,kimi-k2.6,L3Q25,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,kimi-k2.6,L3Q26,P0,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,kimi-k2.6,L3Q27,P0,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
@@ -6610,7 +6610,7 @@ P0,kimi-k2.6,L3Q54,P0,,O2,1,automatic,1,pass,1,stop,16384,,0,,,
 P0,kimi-k2.6,L3Q55,P0,,O2,1,human,0,insufficient,1,stop,16384,,0,,,
 P0,kimi-k2.6,L3Q56,P0,,O2,1,automatic,1,pass,1,stop,32768,,0,,,
 P0,kimi-k2.6,L3Q57,P0,,O2,1,human,0,insufficient,1,stop,16384,,0,,,
-P0,kimi-k2.6,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,type_error,,
+P0,kimi-k2.6,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,returned,,
 P0,kimi-k2.6,L3Q60,P0,,O2,1,automatic,1,pass,1,stop,16384,,0,,,
 P0,kimi-k2.6,L3Q61,P0,,O2,0,automatic,0,fail,0,stop,32768,,0,,,
 P0,kimi-k2.6,L3Q62,P0,,O2,0,automatic,0,fail,0,stop,32768,,0,,,
@@ -6835,8 +6835,8 @@ P0,kimi-k3.1-pro,L1Q75,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,kimi-k3.1-pro,L1Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,kimi-k3.1-pro,L1Q9,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,kimi-k3.1-pro,L2Q1,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,kimi-k3.1-pro,L2Q10,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
-P0,kimi-k3.1-pro,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
+P0,kimi-k3.1-pro,L2Q10,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
+P0,kimi-k3.1-pro,L2Q11,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,kimi-k3.1-pro,L2Q12,P0,,O2,1,human,1,pass,1,stop,16384,,0,,,
 P0,kimi-k3.1-pro,L2Q13,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,kimi-k3.1-pro,L2Q14,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":""COc1ccccc1""}]"
@@ -6902,7 +6902,7 @@ P0,kimi-k3.1-pro,L2Q70,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,kimi-k3.1-pro,L2Q71,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,returned,,
 P0,kimi-k3.1-pro,L2Q72,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,kimi-k3.1-pro,L2Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,kimi-k3.1-pro,L2Q9,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
+P0,kimi-k3.1-pro,L2Q9,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
 P0,kimi-k3.1-pro,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,kimi-k3.1-pro,L3Q10,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q10-1"",""binding"":""identity"",""value"":""CCC(O)CC""}]"
 P0,kimi-k3.1-pro,L3Q11,P0,,O2,0,automatic,0,fail,1,stop,16384,,0,,,
@@ -6919,7 +6919,7 @@ P0,kimi-k3.1-pro,L3Q20,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,kimi-k3.1-pro,L3Q21,P0,,O1,0,automatic,0,fail,1,stop,16384,,0,returned,,
 P0,kimi-k3.1-pro,L3Q22,P0,,O1,1,human,0,insufficient,0,stop,8192,,0,returned,,
 P0,kimi-k3.1-pro,L3Q23,P0,,O1,1,automatic,1,pass,0,stop,16384,,0,returned,,
-P0,kimi-k3.1-pro,L3Q24,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":null},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":null}]"
+P0,kimi-k3.1-pro,L3Q24,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":null},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":null}]"
 P0,kimi-k3.1-pro,L3Q25,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,kimi-k3.1-pro,L3Q26,P0,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,kimi-k3.1-pro,L3Q27,P0,,O3,1,human,0,insufficient,1,stop,16384,,0,,,
@@ -7076,7 +7076,7 @@ P0,kimi-k3.1-pro,L5Q44,P0,,O2,1,human,1,pass,1,stop,8192,,0,,,
 P0,kimi-k3.1-pro,L5Q45,P0,,O3,1,automatic,1,pass,1,stop,16384,,0,,,
 P0,kimi-k3.1-pro,L5Q46,P0,,O2,0,automatic,0,fail,0,length,16384,,0,,,
 P0,kimi-k3.1-pro,L5Q47,P0,,O2,1,automatic,1,pass,1,stop,16384,,0,,,
-P0,kimi-k3.1-pro,L5Q48,P0,,O2,0,human,0,insufficient,1,stop,16384,,0,,,
+P0,kimi-k3.1-pro,L5Q48,P0,,O2,1,human,0,insufficient,1,stop,16384,,0,,,
 P0,kimi-k3.1-pro,L5Q49,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,kimi-k3.1-pro,L5Q5,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,kimi-k3.1-pro,L5Q51,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
@@ -7173,7 +7173,7 @@ P0,minimax-m3,L1Q75,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,minimax-m3,L1Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,minimax-m3,L1Q9,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,minimax-m3,L2Q1,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,minimax-m3,L2Q10,P0,,O1,0,automatic,0,fail,0,stop,32768,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":null}]"
+P0,minimax-m3,L2Q10,P0,,O1,0,automatic,0,fail,0,stop,32768,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":null}]"
 P0,minimax-m3,L2Q11,P0,,O1,1,automatic,1,pass,1,stop,32768,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,minimax-m3,L2Q12,P0,,O2,1,human,1,pass,1,stop,32768,,0,,,
 P0,minimax-m3,L2Q13,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,returned,,
@@ -7225,7 +7225,7 @@ P0,minimax-m3,L2Q56,P0,,O2,0,automatic,0,fail,0,stop,16384,,0,,,
 P0,minimax-m3,L2Q57,P0,,O2,0,automatic,0,fail,0,stop,32768,,0,,,
 P0,minimax-m3,L2Q58,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,minimax-m3,L2Q59,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,
-P0,minimax-m3,L2Q6,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,returned,,
+P0,minimax-m3,L2Q6,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,
 P0,minimax-m3,L2Q60,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,minimax-m3,L2Q61,P0,,O2,1,human,0,insufficient,1,stop,16384,,0,,,
 P0,minimax-m3,L2Q62,P0,,O3,0,human,0,insufficient,0,stop,16384,,0,,,
@@ -7257,7 +7257,7 @@ P0,minimax-m3,L3Q20,P0,,O1,1,automatic,1,pass,1,stop,32768,,0,returned,,
 P0,minimax-m3,L3Q21,P0,,O1,0,human,0,insufficient,0,stop,16384,,0,returned,,
 P0,minimax-m3,L3Q22,P0,,O1,0,human,0,insufficient,0,stop,32768,,0,returned,,
 P0,minimax-m3,L3Q23,P0,,O1,0,human,0,insufficient,0,stop,32768,,0,returned,,
-P0,minimax-m3,L3Q24,P0,,O1,1,human,0,insufficient,0,stop,32768,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
+P0,minimax-m3,L3Q24,P0,,O1,1,human,0,insufficient,0,stop,32768,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
 P0,minimax-m3,L3Q25,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,
 P0,minimax-m3,L3Q26,P0,,O3,1,human,0,insufficient,0,stop,32768,,0,,,
 P0,minimax-m3,L3Q27,P0,,O3,1,human,0,insufficient,1,stop,32768,,0,,,
@@ -7511,8 +7511,8 @@ P0,minimax-m4,L1Q75,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,minimax-m4,L1Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,minimax-m4,L1Q9,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,minimax-m4,L2Q1,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,minimax-m4,L2Q10,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
-P0,minimax-m4,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
+P0,minimax-m4,L2Q10,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
+P0,minimax-m4,L2Q11,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,minimax-m4,L2Q12,P0,,O2,1,human,1,pass,1,stop,8192,,0,,,
 P0,minimax-m4,L2Q13,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,returned,,
 P0,minimax-m4,L2Q14,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":""COc1ccccc1""}]"
@@ -7578,7 +7578,7 @@ P0,minimax-m4,L2Q70,P0,,O2,1,automatic,1,pass,1,stop,16384,,0,,,
 P0,minimax-m4,L2Q71,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,returned,,
 P0,minimax-m4,L2Q72,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
 P0,minimax-m4,L2Q8,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,returned,,
-P0,minimax-m4,L2Q9,P0,,O1,1,human,0,insufficient,1,stop,16384,,0,type_error,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
+P0,minimax-m4,L2Q9,P0,,O1,1,human,1,pass,1,stop,16384,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
 P0,minimax-m4,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,16384,,0,,,
 P0,minimax-m4,L3Q10,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,returned,,"[{""case_id"":""L3Q10-1"",""binding"":""identity"",""value"":""CCC(O)CC""}]"
 P0,minimax-m4,L3Q11,P0,,O2,1,automatic,1,pass,1,stop,16384,,0,,,
@@ -7595,7 +7595,7 @@ P0,minimax-m4,L3Q20,P0,,O1,0,automatic,0,fail,0,length,16384,,0,syntax,,
 P0,minimax-m4,L3Q21,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,returned,,
 P0,minimax-m4,L3Q22,P0,,O1,0,automatic,0,fail,0,length,16384,,0,syntax,,
 P0,minimax-m4,L3Q23,P0,,O1,0,automatic,0,fail,0,length,16384,,0,entry,,
-P0,minimax-m4,L3Q24,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
+P0,minimax-m4,L3Q24,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
 P0,minimax-m4,L3Q25,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,minimax-m4,L3Q26,P0,,O3,0,automatic,0,fail,0,length,16384,,0,,,
 P0,minimax-m4,L3Q27,P0,,O3,0,automatic,0,fail,0,length,16384,,0,,,
@@ -7849,8 +7849,8 @@ P0,qwen3.7-plus,L1Q75,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,qwen3.7-plus,L1Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,qwen3.7-plus,L1Q9,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,qwen3.7-plus,L2Q1,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,qwen3.7-plus,L2Q10,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
-P0,qwen3.7-plus,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
+P0,qwen3.7-plus,L2Q10,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
+P0,qwen3.7-plus,L2Q11,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,qwen3.7-plus,L2Q12,P0,,O2,1,human,1,pass,0,stop,8192,,0,,,
 P0,qwen3.7-plus,L2Q13,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
 P0,qwen3.7-plus,L2Q14,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":""COc1ccccc1""}]"
@@ -7916,7 +7916,7 @@ P0,qwen3.7-plus,L2Q70,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,qwen3.7-plus,L2Q71,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
 P0,qwen3.7-plus,L2Q72,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,qwen3.7-plus,L2Q8,P0,,O1,1,human,1,pass,0,stop,8192,,0,returned,,
-P0,qwen3.7-plus,L2Q9,P0,,O1,1,human,0,insufficient,0,stop,8192,,0,type_error,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
+P0,qwen3.7-plus,L2Q9,P0,,O1,1,human,1,pass,0,stop,8192,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
 P0,qwen3.7-plus,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,qwen3.7-plus,L3Q10,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,"[{""case_id"":""L3Q10-1"",""binding"":""identity"",""value"":""CCC(O)CC""}]"
 P0,qwen3.7-plus,L3Q11,P0,,O2,1,automatic,1,pass,0,stop,8192,,0,,,
@@ -7933,7 +7933,7 @@ P0,qwen3.7-plus,L3Q20,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,qwen3.7-plus,L3Q21,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,
 P0,qwen3.7-plus,L3Q22,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
 P0,qwen3.7-plus,L3Q23,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
-P0,qwen3.7-plus,L3Q24,P0,,O1,1,human,0,insufficient,0,stop,8192,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
+P0,qwen3.7-plus,L3Q24,P0,,O1,1,human,0,insufficient,0,stop,8192,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
 P0,qwen3.7-plus,L3Q25,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,
 P0,qwen3.7-plus,L3Q26,P0,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,qwen3.7-plus,L3Q27,P0,,O3,0,human,0,insufficient,0,stop,8192,,0,,,
@@ -7943,7 +7943,7 @@ P0,qwen3.7-plus,L3Q3,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,qwen3.7-plus,L3Q33,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,
 P0,qwen3.7-plus,L3Q35,P0,,O1,1,automatic,1,pass,1,stop,16384,,0,returned,,"[{""case_id"":""L3Q35-1"",""binding"":""identity"",""value"":true}]"
 P0,qwen3.7-plus,L3Q36,P0,,O1,1,automatic,1,pass,0,stop,16384,,0,returned,,"[{""case_id"":""L3Q36-1"",""binding"":""identity"",""value"":false}]"
-P0,qwen3.7-plus,L3Q37,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,type_error,,
+P0,qwen3.7-plus,L3Q37,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,qwen3.7-plus,L3Q38,P0,,O1,0,human,0,insufficient,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q38-1"",""binding"":""identity"",""value"":true}]"
 P0,qwen3.7-plus,L3Q4,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,qwen3.7-plus,L3Q40,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
@@ -7962,7 +7962,7 @@ P0,qwen3.7-plus,L3Q54,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,qwen3.7-plus,L3Q55,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,qwen3.7-plus,L3Q56,P0,,O2,0,automatic,0,fail,0,stop,16384,,0,,,
 P0,qwen3.7-plus,L3Q57,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
-P0,qwen3.7-plus,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,type_error,,
+P0,qwen3.7-plus,L3Q6,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,qwen3.7-plus,L3Q60,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,qwen3.7-plus,L3Q61,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
 P0,qwen3.7-plus,L3Q62,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
@@ -8043,7 +8043,7 @@ P0,qwen3.7-plus,L4Q69,P0,,O3,1,human,0,insufficient,0,stop,16384,,0,,,
 P0,qwen3.7-plus,L4Q7,P0,,O2,1,human,1,pass,1,stop,8192,,0,,,
 P0,qwen3.7-plus,L4Q70,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
 P0,qwen3.7-plus,L4Q71,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,qwen3.7-plus,L4Q72,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,type_error,,
+P0,qwen3.7-plus,L4Q72,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
 P0,qwen3.7-plus,L4Q73,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
 P0,qwen3.7-plus,L4Q74,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,import,,
 P0,qwen3.7-plus,L4Q75,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,
@@ -8187,8 +8187,8 @@ P0,qwen4-max,L1Q75,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,qwen4-max,L1Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L1Q8-1"",""binding"":""identity"",""value"":true},{""case_id"":""L1Q8-2"",""binding"":""identity"",""value"":false}]"
 P0,qwen4-max,L1Q9,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
 P0,qwen4-max,L2Q1,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,qwen4-max,L2Q10,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
-P0,qwen4-max,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
+P0,qwen4-max,L2Q10,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q10-1"",""binding"":""default"",""value"":""Cc1ccccc1C""}]"
+P0,qwen4-max,L2Q11,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q11-1"",""binding"":""default"",""value"":""Cc1cccc(C)c1""}]"
 P0,qwen4-max,L2Q12,P0,,O2,1,human,1,pass,1,stop,8192,,0,,,
 P0,qwen4-max,L2Q13,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,qwen4-max,L2Q14,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q14-1"",""binding"":""identity"",""value"":""COc1ccccc1""}]"
@@ -8254,7 +8254,7 @@ P0,qwen4-max,L2Q70,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,qwen4-max,L2Q71,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,returned,,
 P0,qwen4-max,L2Q72,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,qwen4-max,L2Q8,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
-P0,qwen4-max,L2Q9,P0,,O1,1,human,0,insufficient,1,stop,8192,,0,type_error,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
+P0,qwen4-max,L2Q9,P0,,O1,1,human,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L2Q9-1"",""binding"":""default"",""value"":""Cc1ccc(C)cc1""}]"
 P0,qwen4-max,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,qwen4-max,L3Q10,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q10-1"",""binding"":""identity"",""value"":""CCC(O)CC""}]"
 P0,qwen4-max,L3Q11,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
@@ -8271,7 +8271,7 @@ P0,qwen4-max,L3Q20,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,
 P0,qwen4-max,L3Q21,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
 P0,qwen4-max,L3Q22,P0,,O1,0,automatic,0,fail,0,stop,8192,,0,returned,,
 P0,qwen4-max,L3Q23,P0,,O1,0,human,0,insufficient,0,stop,8192,,0,returned,,
-P0,qwen4-max,L3Q24,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,type_error,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
+P0,qwen4-max,L3Q24,P0,,O1,1,automatic,1,pass,1,stop,8192,,0,returned,,"[{""case_id"":""L3Q24-1"",""binding"":""reaction:>>"",""value"":true},{""case_id"":""L3Q24-2"",""binding"":""reaction:>>"",""value"":false}]"
 P0,qwen4-max,L3Q25,P0,,O1,1,automatic,1,pass,0,stop,8192,,0,returned,,
 P0,qwen4-max,L3Q26,P0,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,qwen4-max,L3Q27,P0,,O3,1,human,0,insufficient,1,stop,16384,,0,,,
@@ -8428,7 +8428,7 @@ P0,qwen4-max,L5Q44,P0,,O2,1,human,1,pass,1,stop,8192,,0,,,
 P0,qwen4-max,L5Q45,P0,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
 P0,qwen4-max,L5Q46,P0,,O2,0,automatic,0,fail,0,stop,8192,,0,,,
 P0,qwen4-max,L5Q47,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
-P0,qwen4-max,L5Q48,P0,,O2,0,human,0,insufficient,0,stop,8192,,0,,,
+P0,qwen4-max,L5Q48,P0,,O2,1,human,0,insufficient,0,stop,8192,,0,,,
 P0,qwen4-max,L5Q49,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P0,qwen4-max,L5Q5,P0,,O2,1,automatic,1,pass,0,stop,8192,,0,,,
 P0,qwen4-max,L5Q51,P0,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
@@ -8965,7 +8965,7 @@ P1,gpt-6-astra,L5Q44,P1,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P1,gpt-6-astra,L5Q45,P1,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
 P1,gpt-6-astra,L5Q46,P1,,O2,1,human,0,insufficient,1,stop,8192,,0,,,
 P1,gpt-6-astra,L5Q47,P1,,O2,1,human,1,pass,1,stop,8192,,0,,,
-P1,gpt-6-astra,L5Q48,P1,,O2,0,human,0,insufficient,1,stop,8192,,0,,,
+P1,gpt-6-astra,L5Q48,P1,,O2,1,human,0,insufficient,1,stop,8192,,0,,,
 P1,gpt-6-astra,L5Q49,P1,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P1,gpt-6-astra,L5Q5,P1,,O2,1,human,0,insufficient,1,stop,8192,,0,,,
 P1,gpt-6-astra,L5Q51,P1,,O2,1,human,1,pass,0,stop,8192,,0,,,
@@ -9354,9 +9354,9 @@ P2,gpt-6-astra,L5Q51,P2,,O2,1,human,1,pass,1,stop,8192,,0,,,
 P2,gpt-6-astra,L5Q55,P2,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P2,gpt-6-astra,L5Q56,P2,,O3,1,automatic,1,pass,1,stop,8192,,0,,,
 P2,gpt-6-astra,L5Q57,P2,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
-P2,gpt-6-astra,L5Q59,P2,,O3,0,human,0,insufficient,1,stop,8192,,0,,,
+P2,gpt-6-astra,L5Q59,P2,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
 P2,gpt-6-astra,L5Q60,P2,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
-P2,gpt-6-astra,L5Q61,P2,,O3,0,human,0,insufficient,1,stop,8192,,0,,,
+P2,gpt-6-astra,L5Q61,P2,,O3,1,human,0,insufficient,1,stop,8192,,0,,,
 P2,gpt-6-astra,L5Q62,P2,,O1,1,automatic,1,pass,1,stop,8192,,0,,,
 P2,gpt-6-astra,L5Q64,P2,,O2,1,automatic,1,pass,1,stop,8192,,0,,,
 P2,qwen4-max,L1Q1,P2,,O1,1,human,0,insufficient,1,stop,,,0,,,
@@ -9369,7 +9369,7 @@ P2,qwen4-max,L2Q24,P2,,O2,0,human,0,insufficient,0,stop,,,0,,,
 P2,qwen4-max,L2Q47,P2,,O2,1,human,0,insufficient,1,stop,,,0,,,
 P2,qwen4-max,L2Q48,P2,,O2,1,human,0,insufficient,1,stop,,,0,,,
 P2,qwen4-max,L2Q49,P2,,O2,1,human,0,insufficient,1,stop,,,0,,,
-P2,qwen4-max,L2Q50,P2,,O1,0,human,0,insufficient,1,stop,,,0,,,
+P2,qwen4-max,L2Q50,P2,,O1,1,human,0,insufficient,1,stop,,,0,,,
 P2,qwen4-max,L2Q66,P2,,O1,1,human,0,insufficient,1,stop,,,0,,,
 P2,qwen4-max,L2Q70,P2,,O2,1,human,0,insufficient,0,stop,,,0,,,
 P2,qwen4-max,L2Q8,P2,,O1,1,automatic,1,pass,1,stop,,,0,,,
@@ -9855,8 +9855,8 @@ temperature,opus46-repeat-t0,L1Q75,P0,,O1,1,automatic,1,pass,1,unknown,,,0,,,
 temperature,opus46-repeat-t0,L1Q8,P0,,O1,1,automatic,1,pass,1,unknown,,,0,,,
 temperature,opus46-repeat-t0,L1Q9,P0,,O1,1,automatic,1,pass,0,unknown,,,0,,,
 temperature,opus46-repeat-t0,L2Q1,P0,,O1,1,automatic,1,pass,1,unknown,,,0,,,
-temperature,opus46-repeat-t0,L2Q10,P0,,O1,1,human,0,insufficient,0,stop,,,0,,,
-temperature,opus46-repeat-t0,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,,,0,,,
+temperature,opus46-repeat-t0,L2Q10,P0,,O1,1,human,1,pass,0,stop,,,0,,,
+temperature,opus46-repeat-t0,L2Q11,P0,,O1,1,human,1,pass,1,stop,,,0,,,
 temperature,opus46-repeat-t0,L2Q12,P0,,O2,1,human,1,pass,1,stop,,,0,,,
 temperature,opus46-repeat-t0,L2Q13,P0,,O1,1,automatic,1,pass,0,stop,,,0,,,
 temperature,opus46-repeat-t0,L2Q14,P0,,O1,1,automatic,1,pass,1,stop,,,0,,,
@@ -9922,7 +9922,7 @@ temperature,opus46-repeat-t0,L2Q70,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 temperature,opus46-repeat-t0,L2Q71,P0,,O1,1,human,0,insufficient,1,unknown,,,0,,,
 temperature,opus46-repeat-t0,L2Q72,P0,,O1,1,automatic,1,pass,1,stop,,,0,,,
 temperature,opus46-repeat-t0,L2Q8,P0,,O1,1,automatic,1,pass,1,stop,,,0,,,
-temperature,opus46-repeat-t0,L2Q9,P0,,O1,1,human,0,insufficient,0,stop,,,0,,,
+temperature,opus46-repeat-t0,L2Q9,P0,,O1,1,human,1,pass,0,stop,,,0,,,
 temperature,opus46-repeat-t0,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,,,0,,,
 temperature,opus46-repeat-t0,L3Q10,P0,,O1,1,human,0,insufficient,0,unknown,,,0,,,
 temperature,opus46-repeat-t0,L3Q11,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
@@ -10193,8 +10193,8 @@ temperature,opus46-t1,L1Q75,P0,,O1,1,automatic,1,pass,1,unknown,,,0,,,
 temperature,opus46-t1,L1Q8,P0,,O1,1,automatic,1,pass,1,unknown,,,0,,,
 temperature,opus46-t1,L1Q9,P0,,O1,1,automatic,1,pass,1,unknown,,,0,,,
 temperature,opus46-t1,L2Q1,P0,,O1,1,automatic,1,pass,1,unknown,,,0,,,
-temperature,opus46-t1,L2Q10,P0,,O1,1,human,0,insufficient,1,stop,,,0,,,
-temperature,opus46-t1,L2Q11,P0,,O1,1,human,0,insufficient,1,stop,,,0,,,
+temperature,opus46-t1,L2Q10,P0,,O1,1,human,1,pass,1,stop,,,0,,,
+temperature,opus46-t1,L2Q11,P0,,O1,1,human,1,pass,1,stop,,,0,,,
 temperature,opus46-t1,L2Q12,P0,,O2,1,human,1,pass,1,stop,,,0,,,
 temperature,opus46-t1,L2Q13,P0,,O1,1,automatic,1,pass,0,stop,,,0,,,
 temperature,opus46-t1,L2Q14,P0,,O1,1,automatic,1,pass,1,stop,,,0,,,
@@ -10260,7 +10260,7 @@ temperature,opus46-t1,L2Q70,P0,,O2,1,automatic,1,pass,1,unknown,,,0,,,
 temperature,opus46-t1,L2Q71,P0,,O1,1,human,0,insufficient,1,unknown,,,0,,,
 temperature,opus46-t1,L2Q72,P0,,O1,1,automatic,1,pass,1,stop,,,0,,,
 temperature,opus46-t1,L2Q8,P0,,O1,1,automatic,1,pass,1,stop,,,0,,,
-temperature,opus46-t1,L2Q9,P0,,O1,1,human,0,insufficient,1,stop,,,0,,,
+temperature,opus46-t1,L2Q9,P0,,O1,1,human,1,pass,1,stop,,,0,,,
 temperature,opus46-t1,L3Q1,P0,,O2,1,automatic,1,pass,1,stop,,,0,,,
 temperature,opus46-t1,L3Q10,P0,,O1,1,automatic,1,pass,1,unknown,,,0,,,
 temperature,opus46-t1,L3Q11,P0,,O2,0,human,0,insufficient,0,unknown,,,0,,,

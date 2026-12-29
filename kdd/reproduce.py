@@ -260,7 +260,9 @@ def overview(result):
         f'| Rank | Model | Passes / {scores[0]["n"]} | H (%) | Astra (%) | Astra-Adj. (%) | Direct / {n} | Via code / {n} |',
         '| ---: | :--- | ---: | ---: | ---: | ---: | ---: | ---: |',
     ]
-    for rank, row in enumerate(scores, 1):
+    for position, row in enumerate(scores, 1):
+        if position == 1 or row["passed"] != scores[position - 2]["passed"]:
+            rank = position
         answer = row["direct"] if row["direct"] is not None else "—"
         text.append(
             f'| {rank} | {row["model"]} | {row["passed"]} | **{row["primary"]:.1f}** | '

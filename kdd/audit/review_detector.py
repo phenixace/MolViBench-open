@@ -55,6 +55,13 @@ def replay(row, rec, card, body, previous):
             return ("yes" if result["state"] == "pass" else "no", result["reason"],
                     "geometry" if events is None else "scaffold")
         return
+    if rec.get("binding", {}).get("resolved"):
+        # The archived route describes the initial call. Reclassify the typed
+        # call independently while preserving the original review assignment.
+        from .review_triage import classify
+        group = classify({"task": k, "turn": s, "length": False}, rec, card)
+        if group == "pass":
+            return "yes", "All examples match under the declared interface.", "validator"
     answer = body["answer"]
     if k.startswith(("L4Q", "L5Q")):
         later, earlier, control = review_audit.recheck(i, k, s, rec, card, answer, previous)

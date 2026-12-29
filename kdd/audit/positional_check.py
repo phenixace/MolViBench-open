@@ -1,4 +1,4 @@
-"""Isolated positional-call diagnostic, restricted to macOS. No model API or score changes."""
+"""Isolated execution diagnostic, restricted to macOS. No model API or score changes."""
 
 import ast, csv, hashlib, json, subprocess, sys, tempfile, warnings
 from collections import Counter
@@ -67,7 +67,22 @@ print(json.dumps([status,produced]))
 '''
 
 
-def worker(code, args):
+def worker(code, args, *, task=None):
+    """Resolve the argument representation before executing any example."""
+    child = CHILD
+    if task is not None:
+        from .review_binding import execution_plan
+        from evaluate.interfaces import preparation
+        from textwrap import indent
+        plan = execution_plan(task, "P0", code, args)
+        if plan:
+            args = plan.args
+            if plan.conversion:
+                marker = "                func(*args)"
+                if child.count(marker) != 1:
+                    raise RuntimeError("Missing typed input hook")
+                child = child.replace(marker, indent(preparation(plan.conversion), " " * 16) + marker)
+
     import rdkit, sysconfig
 
     base = Path(rdkit.__file__).resolve().parents[1]
@@ -88,7 +103,7 @@ def worker(code, args):
     try:
         with tempfile.TemporaryDirectory() as folder:
             proc = subprocess.run(
-                [sys.executable, "-I", "-B", "-S", "-c", CHILD, str(base), str(lib), str(site)],
+                [sys.executable, "-I", "-B", "-S", "-c", child, str(base), str(lib), str(site)],
                 input=json.dumps(dict(code=code, args=repr(args))).encode(),
                 cwd=folder,
                 env=env,

@@ -6,28 +6,28 @@ The last two columns count correct answers on the same 33 chemistry questions. A
 
 | Rank | Model | Passes / 338 | H (%) | Astra (%) | Astra-Adj. (%) | Direct / 33 | Via code / 33 |
 | ---: | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | Claude Opus 5 | 303 | **89.6** | 82.5 | 88.5 | — | 32 |
-| 2 | Claude Opus 4.6 | 287 | **84.9** | 68.9 | 80.8 | — | 31 |
-| 3 | GPT-5.6 Sol | 286 | **84.6** | 89.9 | 88.8 | — | 33 |
-| 4 | GPT-6 Astra | 285 | **84.3** | 97.6 | 90.5 | — | 33 |
-| 5 | GPT-5.3 Codex | 274 | **81.1** | 77.2 | 81.7 | — | 32 |
+| 1 | Claude Opus 5 | 304 | **89.9** | 82.5 | 88.5 | — | 32 |
+| 2 | Claude Opus 4.6 | 287 | **84.9** | 68.9 | 81.4 | — | 31 |
+| 2 | GPT-5.6 Sol | 287 | **84.9** | 89.9 | 88.8 | — | 33 |
+| 4 | GPT-6 Astra | 286 | **84.6** | 97.6 | 90.5 | — | 33 |
+| 5 | GPT-5.3 Codex | 276 | **81.7** | 77.2 | 81.7 | — | 32 |
 | 6 | GLM 5.4 | 272 | **80.5** | 75.4 | 81.4 | — | 30 |
-| 7 | Kimi K3.1 Pro | 265 | **78.4** | 82.5 | 80.2 | — | 31 |
-| 8 | Qwen4 Max | 263 | **77.8** | 75.1 | 76.6 | — | 33 |
+| 7 | Kimi K3.1 Pro | 266 | **78.7** | 82.5 | 80.2 | — | 31 |
+| 8 | Qwen4 Max | 264 | **78.1** | 75.1 | 76.6 | — | 33 |
 | 9 | Kimi K2.6 | 257 | **76.0** | 78.7 | 81.7 | — | 30 |
 | 10 | GPT-5.4 | 250 | **74.0** | 64.8 | 71.3 | — | 31 |
-| 11 | DeepSeek V4.1 Flash | 231 | **68.3** | 68.3 | 68.3 | — | 32 |
-| 12 | Qwen3.7 Plus | 219 | **64.8** | 60.7 | 64.8 | — | 30 |
+| 11 | DeepSeek V4.1 Flash | 232 | **68.6** | 68.3 | 68.3 | — | 32 |
+| 12 | Qwen3.7 Plus | 219 | **64.8** | 60.7 | 65.1 | — | 30 |
 | 13 | Claude Opus 5.5 | 217 | **64.2** | 70.7 | 64.8 | — | 33 |
-| 14 | GPT-5.2 Codex | 216 | **63.9** | 64.5 | 65.1 | — | 29 |
-| 15 | Kimi K2.5 | 206 | **60.9** | 53.8 | 58.6 | — | 22 |
+| 13 | GPT-5.2 Codex | 217 | **64.2** | 64.5 | 65.4 | — | 30 |
+| 15 | Kimi K2.5 | 206 | **60.9** | 53.8 | 58.6 | — | 23 |
 | 16 | GLM 5.3 | 205 | **60.7** | 57.7 | 60.4 | — | 22 |
 | 17 | MiniMax M4 | 202 | **59.8** | 67.8 | 63.3 | — | 27 |
-| 18 | MiniMax M3 | 195 | **57.7** | 63.3 | 58.6 | — | 29 |
-| 19 | DeepSeek V3.2 | 181 | **53.6** | 46.2 | 53.0 | — | 23 |
-| 20 | MiniMax M2.5 | 146 | **43.2** | 35.2 | 38.5 | — | 22 |
-| 21 | Llama 3.1 8B Instruct | 31 | **9.2** | 8.6 | 9.5 | 18 | 4 |
-| 22 | ChemDFM-R 14B | 21 | **6.2** | 7.7 | 7.4 | 25 | 3 |
+| 18 | MiniMax M3 | 196 | **58.0** | 63.3 | 58.6 | — | 29 |
+| 19 | DeepSeek V3.2 | 182 | **53.8** | 46.2 | 53.3 | — | 23 |
+| 20 | MiniMax M2.5 | 147 | **43.5** | 35.2 | 39.3 | — | 23 |
+| 21 | Llama 3.1 8B Instruct | 33 | **9.8** | 8.6 | 9.5 | 18 | 5 |
+| 22 | ChemDFM-R 14B | 25 | **7.4** | 7.7 | 7.4 | 25 | 3 |
 | 23 | Chem-R 8B | 0 | **0.0** | 0.0 | 0.0 | 14 | 0 |
 
 [Per-task results](outcomes.csv) · [Scoring code](../reproduce.py) · [Model details](../data/models.csv) · [Reproduction guide](../README.md#reproduce-the-scores)
@@ -47,7 +47,7 @@ Each row identifies a model run, a task and a turn. The [model list](../data/mod
 
 `primary` is the binary outcome. For coding tasks, `decision` records whether it came from an automatic check, an annotator or the terminal output limit. The annotator assessed uncertain and disputed submissions. The `rules` score credits verified passes. The `rule_state` field distinguishes a demonstrated failure from insufficient evidence. The independent `judge` score and rule score share the terminal output limit.
 
-`fixed_call` measures execution on 154 fixed-goal tasks. A value of `returned` means every positional call completed without an uncaught exception, including returns of `None`. Other values identify the first failure. Seven file-writing tasks fall outside this diagnostic.
+`fixed_call` measures execution on 154 fixed-goal tasks. The evaluator fixes the examples and selects a compatible input format before execution. A value of `returned` means every example completed without an uncaught exception. It includes returns of `None` and says nothing about chemical correctness. Other values identify the first failure. Seven file-writing tasks fall outside this diagnostic.
 
 `finish` and `selected_limit` give the final attempt’s recorded stop reason and token budget where available. Only length stops could trigger a retry. `output_review` classifies incomplete or unparsable outputs. The incomplete count includes recorded length stops, code cuts and reasoning without an answer. `refusal` distinguishes empty replies from partial replies in the Opus 5.5 refusal analysis. `unmarked_input` identifies conditional programs that returned an input property without signaling an unmet condition.
 

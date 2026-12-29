@@ -24,6 +24,8 @@ Place a trusted implementation of `level_function` under `submissions/P0/level1/
 python -m evaluate submissions --stage P0 --task L1Q2 --out build/check.json
 ```
 
+The [input adapter](../evaluate/interfaces.py) uses the task and the submitted function to choose a single calling convention for all examples before execution. For instance, a function may accept an RDKit molecule in place of a SMILES string.
+
 The [runner](../evaluate/runner.py) uses the [input catalog](../evaluate/catalog.py) and [task checks](../evaluate/checks.py). Its output describes that local test. The paper’s primary score also incorporates supplementary evidence and human decisions.
 
 The [offline review guide](../review/README.md) explains how to inspect recorded outputs and prepare a separate set of decisions.

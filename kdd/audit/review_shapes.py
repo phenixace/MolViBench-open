@@ -17,6 +17,9 @@ TEXT = {
 
 
 def plan(k, stage, src, args):
+    from evaluate.interfaces import resolve
+    if resolve(k, stage, src, args):
+        return
     if not args:
         return
     f = next(

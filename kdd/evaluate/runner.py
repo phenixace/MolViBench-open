@@ -102,13 +102,13 @@ def signature(value):
     return {frozenset(g["members"]): g["representative"] for g in value["groups"]}
 
 
-def run_case(program, key, args, timeout, seed, *, dataframe=False):
+def run_case(program, key, args, timeout, seed, *, dataframe=False, conversion=""):
     """Only for locally trusted code. A subprocess is not a security boundary."""
 
     def call(values):
         result = execute_function_subprocess(
             str(program), "level_function", values, {}, timeout, seed=seed,
-            task_id=key, dataframe=dataframe
+            task_id=key, dataframe=dataframe, conversion=conversion
         )
         if not result["success"]:
             if result.get("timeout"):
@@ -218,16 +218,16 @@ def evaluate(folder, stage, keys, seed, timeout, *, evidence=None, run_id=None):
             rows.append(dict(**item, state="infra", reason=f"reference exception {type(exc).__name__}"))
             continue
 
-        def collect(raw, inputs=inputs, key=key, *, dataframe=False):
+        def collect(raw, inputs=inputs, key=key, *, dataframe=False, conversion=""):
             values = []
             for i, args in enumerate(inputs):
                 with scratch():
                     local = Path.cwd() / "submission.py"
                     local.write_bytes(raw)
-                    values.append(run_case(local, key, args, timeout, seed + i, dataframe=dataframe))
+                    values.append(run_case(local, key, args, timeout, seed + i, dataframe=dataframe, conversion=conversion))
             return values
 
-        fit_events = None
+        fit_events = plan = None
         if scaffold_controls.needs_control(key, stage):
             from audit.review_binding import adapt
             # Resolve the original signature before adding the observation wrapper.
@@ -245,7 +245,13 @@ def evaluate(folder, stage, keys, seed, timeout, *, evidence=None, run_id=None):
                 observed.append(output)
                 fit_events.append(events)
         else:
-            observed = collect(code)
+            if TASKS[key]["openness"] == "O1":
+                from audit.review_binding import execution_plan
+                plan = execution_plan(key, stage, code.decode("utf-8", errors="replace"), inputs)
+            else:
+                from .interfaces import resolve
+                plan = resolve(key, stage, code, inputs)
+            observed = collect(code, plan.args, conversion=plan.conversion) if plan else collect(code)
         previous = repeats = None
         if key == "L5Q37" and stage == "P1" and program(folder / "P0", key).is_file():
             previous = collect(program(folder / "P0", key).read_bytes())
@@ -257,9 +263,9 @@ def evaluate(folder, stage, keys, seed, timeout, *, evidence=None, run_id=None):
             record = review_record(row, code, inputs, observed, previous, repeats, seed, run_id)
             row["reviewable"] = record is not None
             if record is not None:
+                if plan:
+                    record["input_binding"] = plan.note
                 if fit_events is not None:
-                    if plan:
-                        record["input_binding"] = plan.note
                     for case, events in zip(record["cases"], fit_events, strict=True):
                         case["model_trace"] = events
                 evidence.append(record)

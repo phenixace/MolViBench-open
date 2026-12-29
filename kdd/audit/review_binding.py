@@ -5,6 +5,7 @@ experimental condition is labelled explicitly, never treated as a lossless repac
 """
 
 import ast
+from evaluate.interfaces import resolve
 import re
 from dataclasses import dataclass, field
 
@@ -104,6 +105,8 @@ class Binding:
     mol_indices: tuple = ()
     dataframe: bool = False
     mol_lists: bool = False
+    conversion: str = ""
+    resolved: bool = False
 
     @property
     def mol_first(self):
@@ -119,6 +122,8 @@ class Binding:
             note=self.note,
             comparable=self.comparable,
             revision=REVISION,
+            **({"resolved": True} if self.resolved else {}),
+            **({"conversion": self.conversion} if self.conversion else {}),
             **({"library": True} if self.library else {}),
             **({"dataframe": True} if self.dataframe else {}),
             **({"mol_lists": True} if self.mol_lists else {}),
@@ -129,6 +134,23 @@ class Binding:
 
     def calls(self):
         from audit.review_calls import describe
+        if self.conversion:
+            calls = []
+            for args in self.args:
+                expr = [repr(x) for x in args]
+                types = [type(x).__name__ for x in args]
+                if self.conversion == "mol":
+                    expr[0], types[0] = f"Chem.MolFromSmiles({args[0]!r})", "Mol"
+                elif self.conversion == "mol_list":
+                    expr[0], types[0] = f"[Chem.MolFromSmiles(s) for s in {args[0]!r}]", "list[Mol]"
+                elif self.conversion == "coordinates":
+                    expr[1:] = [f"np.asarray({x!r}, dtype=float)" for x in args[1:]]
+                    types[1:] = ["ndarray"] * (len(args)-1)
+                elif self.conversion == "fingerprints":
+                    expr = [f"rdFingerprintGenerator.GetMorganGenerator(radius=2, fpSize=2048).GetFingerprint(Chem.MolFromSmiles({x!r}))" for x in args]
+                    types = ["ExplicitBitVect"] * len(args)
+                calls.append(dict(types=", ".join(types), text="level_function(" + ", ".join(expr) + ")"))
+            return calls
         if self.mol_lists:
             return [dict(types='2 arguments · list[Mol], list[Mol]',text="level_function("+", ".join(f"[Chem.MolFromSmiles(s) for s in {v!r}]" for v in a)+")") for a in self.args]
         calls=[describe(a, self.kwargs, mol_indices=self.mol_indices) for a in self.args]
@@ -253,6 +275,9 @@ def missing_input(k, src):
 
 
 def adapt(k, stage, src, args):
+    plan = resolve(k, stage, src, args)
+    if plan:
+        return Binding(plan.args, plan.note, conversion=plan.conversion, resolved=True)
     if stage=="P0" and k in {"L5Q54","L5Q55","L5Q56","L5Q63","L5Q58"} and args:
         plan=activity_inputs(k,src,args)
         if plan or k=="L5Q58":
@@ -481,3 +506,19 @@ def activity_inputs(k,src,args):
             return Binding([({"smiles":a,"activity":b},) for a,b in args],
                            'Passed a column dictionary with the default split.')
     return None
+
+
+def execution_plan(key, stage, source, inputs):
+    """Use only comparable, fully specified calls in the execution diagnostic."""
+    from evaluate.interfaces import Plan
+
+    try:
+        binding = adapt(key, stage, source, inputs)
+    except (SyntaxError, ValueError, RecursionError):
+        return None
+    if not binding or not binding.comparable or binding.kwargs or binding.library:
+        return None
+    if binding.dataframe or binding.mol_lists or binding.mol_indices not in ((), (0,)):
+        return None
+    conversion = "mol" if binding.mol_indices else binding.conversion
+    return Plan(binding.args, binding.note, conversion)

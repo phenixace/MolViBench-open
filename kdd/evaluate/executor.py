@@ -158,7 +158,7 @@ def _kill_proc_tree(pid: int):
 def execute_function_subprocess(filepath: str, func_name: str, args: list, kwargs: dict,
                                 timeout: int = DEFAULT_TIMEOUT,
                                 seed: Optional[int] = None, *, task_id: Optional[str] = None,
-                                dataframe: bool = False) -> dict:
+                                dataframe: bool = False, conversion: str = "") -> dict:
     """
     Execute a function from a file in an isolated subprocess.
     Uses JSON for results. A subprocess alone is not a security sandbox.
@@ -177,6 +177,7 @@ def execute_function_subprocess(filepath: str, func_name: str, args: list, kwarg
         }
     """
     filepath = os.path.abspath(filepath)
+    from .interfaces import preparation
     # Create a wrapper script that imports and calls the function
     wrapper_code = f'''
 import sys, json, traceback, os, inspect
@@ -311,6 +312,7 @@ if func is None:
 import ast
 args = ast.literal_eval({repr(args)!r})
 kwargs = ast.literal_eval({repr(kwargs)!r})
+{preparation(conversion)}
 if {dataframe!r}:
     import pandas as pd
     args = (pd.DataFrame(args[0]), *args[1:])
