@@ -9,7 +9,134 @@
   "judge_agreement": 84.7,
   "fixed_call_tasks": 154,
   "fixed_call_n": 3542,
-  "fixed_call_disagreements": 304,
+  "fixed_call_disagreements": 594,
+  "execution": {
+    "n": 3542,
+    "completed": 3033,
+    "esr": 85.63,
+    "primary_passes": 2563,
+    "astra_adj_passes": 2635,
+    "completed_but_failed": 532,
+    "incomplete_but_passed": 62,
+    "esr_vs_astra_adj": 612,
+    "astra_adj_vs_primary": 192,
+    "outcomes": {
+      "entry": 40,
+      "exception": 6,
+      "import": 48,
+      "invalid_length": 73,
+      "permission": 29,
+      "returned": 3033,
+      "syntax": 172,
+      "type_error": 141
+    }
+  },
+  "execution_by_level": {
+    "L1": {
+      "n": 1610,
+      "completed": 1486,
+      "esr": 92.3,
+      "primary_passes": 1302,
+      "astra_adj_passes": 1304,
+      "completed_but_failed": 195,
+      "incomplete_but_passed": 11,
+      "esr_vs_astra_adj": 212,
+      "astra_adj_vs_primary": 46,
+      "outcomes": {
+        "entry": 5,
+        "import": 6,
+        "invalid_length": 19,
+        "permission": 13,
+        "returned": 1486,
+        "syntax": 72,
+        "type_error": 9
+      }
+    },
+    "L2": {
+      "n": 667,
+      "completed": 538,
+      "esr": 80.66,
+      "primary_passes": 450,
+      "astra_adj_passes": 493,
+      "completed_but_failed": 94,
+      "incomplete_but_passed": 6,
+      "esr_vs_astra_adj": 141,
+      "astra_adj_vs_primary": 59,
+      "outcomes": {
+        "entry": 8,
+        "exception": 2,
+        "import": 7,
+        "invalid_length": 17,
+        "permission": 5,
+        "returned": 538,
+        "syntax": 30,
+        "type_error": 60
+      }
+    },
+    "L3": {
+      "n": 667,
+      "completed": 519,
+      "esr": 77.81,
+      "primary_passes": 436,
+      "astra_adj_passes": 438,
+      "completed_but_failed": 122,
+      "incomplete_but_passed": 39,
+      "esr_vs_astra_adj": 153,
+      "astra_adj_vs_primary": 40,
+      "outcomes": {
+        "entry": 13,
+        "exception": 2,
+        "import": 16,
+        "invalid_length": 21,
+        "permission": 5,
+        "returned": 519,
+        "syntax": 30,
+        "type_error": 61
+      }
+    },
+    "L4": {
+      "n": 276,
+      "completed": 213,
+      "esr": 77.17,
+      "primary_passes": 126,
+      "astra_adj_passes": 146,
+      "completed_but_failed": 91,
+      "incomplete_but_passed": 4,
+      "esr_vs_astra_adj": 77,
+      "astra_adj_vs_primary": 36,
+      "outcomes": {
+        "entry": 10,
+        "exception": 1,
+        "import": 12,
+        "invalid_length": 9,
+        "permission": 3,
+        "returned": 213,
+        "syntax": 18,
+        "type_error": 10
+      }
+    },
+    "L5": {
+      "n": 322,
+      "completed": 277,
+      "esr": 86.02,
+      "primary_passes": 249,
+      "astra_adj_passes": 254,
+      "completed_but_failed": 30,
+      "incomplete_but_passed": 2,
+      "esr_vs_astra_adj": 29,
+      "astra_adj_vs_primary": 11,
+      "outcomes": {
+        "entry": 4,
+        "exception": 1,
+        "import": 7,
+        "invalid_length": 7,
+        "permission": 3,
+        "returned": 277,
+        "syntax": 22,
+        "type_error": 1
+      }
+    }
+  },
   "all_p0": {
     "n": 8450,
     "passed": 5224,
@@ -20,7 +147,135 @@
     "judge_agreement": 84.4,
     "fixed_call_tasks": 154,
     "fixed_call_n": 3850,
-    "fixed_call_disagreements": 344,
+    "fixed_call_disagreements": 647,
+    "execution": {
+      "n": 3850,
+      "completed": 3316,
+      "esr": 86.13,
+      "primary_passes": 2815,
+      "astra_adj_passes": 2894,
+      "completed_but_failed": 574,
+      "incomplete_but_passed": 73,
+      "esr_vs_astra_adj": 662,
+      "astra_adj_vs_primary": 211,
+      "outcomes": {
+        "entry": 43,
+        "exception": 7,
+        "import": 49,
+        "invalid_length": 73,
+        "permission": 32,
+        "returned": 3316,
+        "syntax": 175,
+        "type_error": 155
+      }
+    },
+    "execution_by_level": {
+      "L1": {
+        "n": 1750,
+        "completed": 1623,
+        "esr": 92.74,
+        "primary_passes": 1429,
+        "astra_adj_passes": 1431,
+        "completed_but_failed": 207,
+        "incomplete_but_passed": 13,
+        "esr_vs_astra_adj": 226,
+        "astra_adj_vs_primary": 50,
+        "outcomes": {
+          "entry": 5,
+          "exception": 1,
+          "import": 6,
+          "invalid_length": 19,
+          "permission": 13,
+          "returned": 1623,
+          "syntax": 72,
+          "type_error": 11
+        }
+      },
+      "L2": {
+        "n": 725,
+        "completed": 589,
+        "esr": 81.24,
+        "primary_passes": 493,
+        "astra_adj_passes": 540,
+        "completed_but_failed": 102,
+        "incomplete_but_passed": 6,
+        "esr_vs_astra_adj": 151,
+        "astra_adj_vs_primary": 65,
+        "outcomes": {
+          "entry": 11,
+          "exception": 2,
+          "import": 7,
+          "invalid_length": 17,
+          "permission": 5,
+          "returned": 589,
+          "syntax": 30,
+          "type_error": 64
+        }
+      },
+      "L3": {
+        "n": 725,
+        "completed": 566,
+        "esr": 78.07,
+        "primary_passes": 480,
+        "astra_adj_passes": 481,
+        "completed_but_failed": 131,
+        "incomplete_but_passed": 45,
+        "esr_vs_astra_adj": 167,
+        "astra_adj_vs_primary": 45,
+        "outcomes": {
+          "entry": 13,
+          "exception": 2,
+          "import": 17,
+          "invalid_length": 21,
+          "permission": 6,
+          "returned": 566,
+          "syntax": 33,
+          "type_error": 67
+        }
+      },
+      "L4": {
+        "n": 300,
+        "completed": 235,
+        "esr": 78.33,
+        "primary_passes": 138,
+        "astra_adj_passes": 162,
+        "completed_but_failed": 102,
+        "incomplete_but_passed": 5,
+        "esr_vs_astra_adj": 85,
+        "astra_adj_vs_primary": 40,
+        "outcomes": {
+          "entry": 10,
+          "exception": 1,
+          "import": 12,
+          "invalid_length": 9,
+          "permission": 3,
+          "returned": 235,
+          "syntax": 18,
+          "type_error": 12
+        }
+      },
+      "L5": {
+        "n": 350,
+        "completed": 303,
+        "esr": 86.57,
+        "primary_passes": 275,
+        "astra_adj_passes": 280,
+        "completed_but_failed": 32,
+        "incomplete_but_passed": 4,
+        "esr_vs_astra_adj": 33,
+        "astra_adj_vs_primary": 11,
+        "outcomes": {
+          "entry": 4,
+          "exception": 1,
+          "import": 7,
+          "invalid_length": 7,
+          "permission": 5,
+          "returned": 303,
+          "syntax": 22,
+          "type_error": 1
+        }
+      }
+    },
     "thinking_responses": 676,
     "negative_controls": {
       "flagged": 341,

@@ -24,6 +24,26 @@ def rate(rows, field="primary"):
     return round(100 * sum(int(r[field]) for r in rows) / len(rows), 1)
 
 
+def execution_summary(rows):
+    """Compare execution and adjudication on the same set of first responses."""
+    check(rows, "No execution records")
+    n = len(rows)
+    completed = [r["fixed_call"] == "returned" for r in rows]
+    human = [r["primary"] == "1" for r in rows]
+    adj = [(r["judge"] if r["rule_state"] == "insufficient" else r["rules"]) == "1"
+           for r in rows]
+    counts = Counter(r["fixed_call"] for r in rows)
+    check(set(counts) <= {"returned", "entry", "syntax", "invalid_length", "type_error",
+                          "import", "permission", "exception", "timeout"}, "Invalid execution status")
+    return dict(n=n, completed=sum(completed), esr=round(100 * sum(completed) / n, 2),
+                primary_passes=sum(human), astra_adj_passes=sum(adj),
+                completed_but_failed=sum(e and not h for e, h in zip(completed, human)),
+                incomplete_but_passed=sum(h and not e for e, h in zip(completed, human)),
+                esr_vs_astra_adj=sum(e != a for e, a in zip(completed, adj)),
+                astra_adj_vs_primary=sum(a != h for a, h in zip(adj, human)),
+                outcomes=dict(sorted(counts.items())))
+
+
 def first_turn_summary(rows):
     agreements = sum(r["primary"] == r["judge"] for r in rows)
     fixed = [r for r in rows if r["fixed_call"]]
@@ -32,7 +52,10 @@ def first_turn_summary(rows):
                 judge_agreements=agreements, judge_agreement=round(100 * agreements / len(rows), 1),
                 fixed_call_tasks=len({r["task_id"] for r in fixed}), fixed_call_n=len(fixed),
                 fixed_call_disagreements=sum((r["fixed_call"] == "returned") != (r["primary"] == "1")
-                                             for r in fixed))
+                                             for r in fixed),
+                execution=execution_summary(fixed),
+                execution_by_level={level: execution_summary([r for r in fixed if r["task_id"].startswith(level+"Q")])
+                                    for level in LEVELS})
 
 
 def conditional_comparison(left, right):
@@ -189,7 +212,9 @@ def reproduce(*, output=None):
     for m in p0_runs:
         check({k for k, r in by["P0", m].items() if r["fixed_call"]} == fixed_tasks,
               "Inconsistent fixed-call cohort")
-    check(all(tasks[k]["openness"] == "O1" for k in fixed_tasks), "Unexpected fixed-call task")
+    file_tasks = {"L2Q28", "L2Q29", "L2Q30", "L2Q31", "L2Q32", "L2Q33", "L4Q63"}
+    check(fixed_tasks == {k for k in tasks if tasks[k]["openness"] == "O1"} - file_tasks,
+          "Unexpected execution cohort")
     diagnostics = dict(**first_turn_summary(all_p0), thinking_responses=len(all_p0) - len(main),
                        negative_controls=dict(flagged=len(silent), judge_pass=sum(int(r["judge"]) for r in silent)))
     stats = dict(models=len(settings), **first_turn_summary(main), all_p0=diagnostics,

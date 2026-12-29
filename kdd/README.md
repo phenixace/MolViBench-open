@@ -12,7 +12,7 @@ python reproduce.py --out build
 
 Compare `build/scores.csv`, `build/thinking.csv`, `build/diagnostics.json` and `build/workflows.csv` with the [published tables and diagnostics](results/README.md). Choose a new output directory for each run. The primary score is the fraction of requests that passed execution-based evaluation with human adjudication. The other columns report a rule-only replay and an LLM judge.
 
-Model and workflow scores use 7,774 initial responses. The evaluator diagnostics include the two thinking runs for a total of 8,450 responses. The fixed-call diagnostic covers the 154 eligible tasks in all 25 runs.
+Model and workflow scores use 7,774 initial responses. The evaluator diagnostics include the two thinking runs for a total of 8,450 responses. Execution Success Rate (ESR) covers 154 fixed-goal tasks in all 25 runs. It measures how often the program compiles and completes every example without an uncaught exception. Any return value, including `None`, counts. Task-specific checks and human adjudication determine the primary score separately.
 
 ## Generate requests
 

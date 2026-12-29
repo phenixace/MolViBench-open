@@ -108,9 +108,31 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(all_p0["n"] - stats["n"], sum(p["n"] for p in pairs.values()))
         self.assertEqual(all_p0["judge_agreements"], sum(r["primary"] == r["judge"] for r in p0))
         self.assertEqual(all_p0["fixed_call_n"], sum(bool(r["fixed_call"]) for r in p0))
+        fixed = [r for r in p0 if r["fixed_call"]]
+        esr = all_p0["execution"]
+        completed = sum(r["fixed_call"] == "returned" for r in fixed)
+        self.assertEqual(esr["esr"], round(100 * completed / len(fixed), 2))
+        self.assertEqual(esr["completed_but_failed"] + esr["incomplete_but_passed"],
+                         all_p0["fixed_call_disagreements"])
+        self.assertEqual(esr["astra_adj_passes"], sum(
+            r["rule_state"] == "pass" or (r["rule_state"] == "insufficient" and r["judge"] == "1")
+            for r in fixed))
+        self.assertEqual(sum(block["completed"] for block in all_p0["execution_by_level"].values()),
+                         completed)
         self.assertEqual(all_p0["negative_controls"]["flagged"], sum(r["unmarked_input"] == "1" for r in p0))
         for row in exports["workflows.csv"]:
             self.assertEqual(row["n"], len(names) * row["tasks"])
+
+    def test_execution_is_independent_of_verdict(self):
+        from reproduce import execution_summary
+        row = dict(primary="0", rules="0", rule_state="fail", judge="1", fixed_call="returned")
+        other = dict(row, primary="1", rule_state="insufficient", fixed_call="type_error")
+        summary = execution_summary([row, other])
+        self.assertEqual(summary["esr"], 50)
+        self.assertEqual(summary["esr_vs_astra_adj"], 2)
+        self.assertEqual(summary["astra_adj_vs_primary"], 0)
+        with self.assertRaises(ValueError):
+            execution_summary([dict(row, fixed_call="none")])
 
     def test_partial_results_are_rejected(self):
         from unittest.mock import patch

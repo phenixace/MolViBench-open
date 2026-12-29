@@ -59,10 +59,8 @@ with contextlib.redirect_stdout(Sink()), contextlib.redirect_stderr(Sink()):
         if not callable(func):status='entry'
         else:
             for args in arguments:
-                value=func(*args)
-                if value is None:
-                    status='none'
-                    break
+                # Execution success depends only on normal completion, including None.
+                func(*args)
                 produced+=1
     except BaseException as e:status=failure(e)
 print(json.dumps([status,produced]))
@@ -105,7 +103,7 @@ def worker(code, args):
     try:
         status, done = json.loads(proc.stdout)
         if (
-            status not in ("returned", "entry", "permission", "import", "type_error", "exception", "none")
+            status not in ("returned", "entry", "permission", "import", "type_error", "exception")
             or not isinstance(done, int)
             or done < 0
             or done > len(args)
@@ -118,10 +116,18 @@ def worker(code, args):
         return "transport", 0
 
 
+def check_completion():
+    inputs = [(None,), (False,), (0,), ([],), ("",)]
+    assert worker("def level_function(x): return x", inputs) == ("returned", len(inputs))
+    source = "def level_function(x):\n    if x is None: return None\n    raise ValueError()"
+    assert worker(source, inputs) == ("exception", 1)
+
+
 def control():
     assert sys.platform == "darwin" and rdBase.rdkitVersion == "2025.03.3"
     assert len(TASKS_TEST) == 154
     seal.verify()
+    check_completion()
     from audit.review_examples import build
     refs = build()
     for k, v in TASKS_TEST.items():
@@ -133,7 +139,7 @@ def control():
             "from rdkit import Chem\ndef level_function(x):return Chem.MolFromSmiles(x).GetNumAtoms()",
             "returned",
         ),
-        ("def level_function(x): return None", "none"),
+        ("def level_function(x): return None", "returned"),
         ("def level_function(x,y):return x", "type_error"),
         ('def level_function(x):return open("probe","w")', "permission"),
         (

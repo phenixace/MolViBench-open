@@ -30,7 +30,9 @@ For the dialogue comparison use `claude-opus-4.6` for the dialogue arm and `clau
 - `output_review` records manual inspection of incomplete or unparsable programs. The values are `code_cut`, `no_answer_after_think` and `syntax_error`. A blank means no such annotation. In `scores.csv`, `length` counts recorded length stops only. The paper's `Inc.` column corresponds to `incomplete`, which counts rows with `finish=length` or either of the first two review labels.
 - `refusal` distinguishes an empty answer from a partial fragment in the Claude Opus 5.5 provider-refusal audit. A blank field elsewhere makes no claim about unrecorded causes. The provider code and OpenRouter filter category agreed on all 73 records.
 - `unmarked_input` groups four diagnostics for a program returning the input property on a failed condition without signaling that the operation was skipped. It is an analysis flag, independent of the reporting denominator.
-- `fixed_call` covers 3,850 initial programs on 154 fixed-goal tasks, excluding seven file tasks. Only `returned` means that all example calls returned a value other than None. This diagnostic does not determine the primary decision.
+- `fixed_call` records execution on 3,850 initial responses to 154 fixed-goal tasks. Seven tasks that write files are excluded because the diagnostic uses a read-only sandbox. The runner compiles the code and calls `level_function` with positional arguments in the supplied order. A status of `returned` means that every call completed normally, including calls that returned `None` or caught an exception internally. Any other recorded status identifies the first failure. Blank cells fall outside the cohort.
+
+For RQ2, use `all_p0.execution` and `all_p0.execution_by_level` in `diagnostics.json`. ESR is the percentage of submissions with status `returned`. The comparison uses the same submissions for human-adjudicated evaluation and Astra-adjudicated evaluation. The latter uses the judge label only when the rules report insufficient evidence.
 
 ## Workflow summaries
 
