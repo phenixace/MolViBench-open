@@ -5,7 +5,7 @@ from copy import deepcopy
 from functools import lru_cache
 from pathlib import Path
 
-from evaluate.fixtures import AMIDE, REVERSE, task_cases
+from evaluate.fixtures import AMIDE, REVERSE, STEREO_TASKS, stereo_pairs, task_cases
 from evaluate.scaffold_controls import extra_cases
 from evaluate.molecules import (
     MOLECULE_ACTIVITIES, MOLECULE_LABELS, MOLECULE_LIBRARY, MOLECULE_PAIRS,
@@ -271,6 +271,8 @@ def _cases(key, seed):
 
 def cases(key, seed=42, stage=None):
     """Without a stage expose the full fixture bank for reference diagnostics."""
+    if key in STEREO_TASKS:
+        return stereo_pairs(stage)
     items = deepcopy(_cases(key, seed))
     if key == "L2Q19":
         # A tetrahedral carbon bonded to four heavy atoms cannot be drawn flat in 3D.

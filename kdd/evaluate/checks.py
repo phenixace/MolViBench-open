@@ -155,6 +155,44 @@ def check_export(key, stage, args, pred, ref):
     return decide(canon(pred) == canon(args[0]), "exported structure")
 
 
+def _possible_partition(strings, method, link, targets):
+    """Can globally closest merges yield these groups under some tie ordering?"""
+    # The benchmark libraries are small. Unbounded tie searches on larger
+    # libraries should go to review rather than reject a valid partition.
+    if len(strings) > 24:
+        return None
+    distances = 1 - similarities(strings, method)
+    owner = {member: group for group in targets for member in group}
+
+    def separation(a, b):
+        edges = [distances[i, j] for i in a for j in b]
+        if link == "average":
+            return math.fsum(edges) / len(edges)
+        return min(edges) if link == "single" else max(edges)
+
+    # Merges cannot be undone. Only follow closest pairs inside one target
+    # group, while computing the minimum over *all* pairs at each step.
+    pending = [tuple((i,) for i in range(len(strings)))]
+    seen = set(pending)
+    while pending:
+        parts = pending.pop()
+        if len(parts) == len(targets):
+            return True
+        pairs = [(separation(a, b), a, b) for a, b in combinations(parts, 2)]
+        closest = min(pairs)[0]
+        for distance, a, b in pairs:
+            if distance > closest + 1e-12 or owner[a[0]] != owner[b[0]]:
+                continue
+            merged = tuple(sorted(a + b))
+            state = tuple(sorted([c for c in parts if c != a and c != b] + [merged]))
+            if state not in seen:
+                if len(seen) >= 2048:
+                    return None
+                seen.add(state)
+                pending.append(state)
+    return False
+
+
 def check_cluster(strings, pred, stage):
     """Groups carry input row indices, including repeated and equivalent SMILES."""
     if not isinstance(pred, dict) or "groups" not in pred:
@@ -206,7 +244,12 @@ def check_cluster(strings, pred, stage):
         return unknown("unrecognized clustering method")
     replay = cluster_groups(strings, method, len(groups), link)
     if observed != set(map(frozenset, replay)):
-        return fail("declared method does not reproduce partition")
+        possible = _possible_partition(strings, method, link, observed)
+        if possible is None:
+            return unknown("tied linkage ordering requires review")
+        if not possible:
+            return fail("no valid merge order under the declared linkage")
+        return passed("valid tied linkage order and QED maxima")
     return passed("partition replay and QED maxima")
 
 

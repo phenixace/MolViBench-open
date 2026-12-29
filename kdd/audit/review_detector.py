@@ -8,6 +8,7 @@ from collections import Counter
 from contextlib import closing
 
 from rdkit import rdBase
+from evaluate.fixtures import STEREO_TASKS
 from evaluate.scaffold_controls import needs_control
 
 from . import (
@@ -28,13 +29,23 @@ def unpack(blob):
     return json.loads(zlib.decompress(blob))
 
 
+def required_check(key, stage):
+    if key in STEREO_TASKS:
+        return "stereochemistry"
+    if key in {"L2Q19", "L2Q24"}:
+        return "geometry"
+    if needs_control(key, stage):
+        return "scaffold"
+
+
 def replay(row, rec, card, body, previous):
     """One submission, without human notes. A demonstrated failure beats a positive example."""
     i, k, s = row["blind_id"], row["task"], row["stage"]
     group = row["route"]
     if group in ("length", "api_fail", "no_code", "previous") or rec.get("source") != s:
         return
-    if k in {"L2Q19", "L2Q24"} or needs_control(k, s):
+    check = required_check(k, s)
+    if check:
         from evaluate.runner import assess
         examples = card.get("examples", [])
         rows = rec.get("rows", [])
@@ -42,18 +53,19 @@ def replay(row, rec, card, body, previous):
                 or rec.get("reason") or any("value" not in r or "error" in r for r in rows)):
             return
         inputs, refs = zip(*examples)
-        events = None
-        if needs_control(k, s):
+        events = generic_controls = None
+        if check == "scaffold":
             from .review_choices import signature
             answer = body["answer"] if s == "P0" else extract_code(body["answer"])
             trace = rec.get("l5_trace", {})
             if trace.get("signature") != signature(answer) or len(trace.get("events", [])) != len(rows):
                 return
             events = trace["events"]
-        result = assess(k, s, inputs, refs, [r["value"] for r in rows], fit_events=events)
+            generic_controls = trace.get("generic_controls")
+        result = assess(k, s, inputs, refs, [r["value"] for r in rows], fit_events=events,
+                        generic_controls=generic_controls)
         if result["state"] in ("pass", "fail"):
-            return ("yes" if result["state"] == "pass" else "no", result["reason"],
-                    "geometry" if events is None else "scaffold")
+            return ("yes" if result["state"] == "pass" else "no", result["reason"], check)
         return
     if rec.get("binding", {}).get("resolved"):
         # The archived route describes the initial call. Reclassify the typed
@@ -88,7 +100,7 @@ def replay(row, rec, card, body, previous):
 
 def decide(row, rec, card, body, previous):
     suggestion = replay(row, rec, card, body, previous)
-    if row["task"] in {"L2Q19", "L2Q24"} or needs_control(row["task"], row["stage"]):
+    if required_check(row["task"], row["stage"]):
         return suggestion
     if suggestion and suggestion[0] == "no":
         return suggestion
@@ -107,7 +119,7 @@ def decide(row, rec, card, body, previous):
 
 
 def apply(rows, board, meta):
-    """Preserve the pre-replay outcome separately for the closed hybrid cohort."""
+    """Apply execution checks independently of human decisions and retain the screening route."""
     if rdBase.rdkitVersion != "2025.03.3":
         raise ValueError("Use RDKit 2025.03.3 for replay")
     inputs = ["evidence.sqlite", "deck.sqlite", "additions.json"]
@@ -125,7 +137,7 @@ def apply(rows, board, meta):
         cards = {k: unpack(b) for k, b in db.execute("SELECT id,blob FROM cards")}
         for row in sorted(rows, key=lambda r: (r["stage"], r["blind_id"])):
             i, k, s = row["blind_id"], row["task"], row["stage"]
-            measured = k in {"L2Q19", "L2Q24"} or needs_control(k, s)
+            measured = required_check(k, s)
             if row["rule_state"] == "fail" and (
                 not measured or row["route"] in {"api_fail", "no_code", "length"}
             ):
@@ -172,8 +184,8 @@ def apply(rows, board, meta):
                     rec = full_preview(rec, unpack(blob))
             proposed = decide(row, rec, cards[k + "/" + s], body, previous)
             if not proposed and measured and row["rule_state"] == "pass":
-                # Keep the stored board decision separate from this fresh replay.
-                result[i] = dict(rule_state="insufficient", strict=0, rule="scaffold" if needs_control(k, s) else "geometry",
+                # A match on a subset of the required controls needs human review.
+                result[i] = dict(rule_state="insufficient", strict=0, rule=measured,
                                  reason="Missing required execution evidence.")
             if proposed:
                 vote, reason, rule = proposed

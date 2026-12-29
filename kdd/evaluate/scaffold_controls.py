@@ -53,15 +53,66 @@ def has_controls(key, stage, inputs):
     )
 
 
-def single_generic_family(library):
-    """Can a generic Murcko definition collapse the entire library to one group?"""
+def _generic_families(library):
     from rdkit.Chem.Scaffolds.MurckoScaffold import GetScaffoldForMol, MakeScaffoldGeneric
 
     def family(s):
         core = GetScaffoldForMol(Chem.MolFromSmiles(s))
         return Chem.MolToSmiles(MakeScaffoldGeneric(core))
 
-    return len({family(s) for s in library}) == 1
+    return [family(s) for s in library]
+
+
+def single_generic_family(library):
+    """Can a generic Murcko definition collapse the entire library to one group?"""
+    return len(set(_generic_families(library))) == 1
+
+
+def generic_probe_index(key, stage, inputs, outputs, events):
+    """Only an empty result on the otherwise unsplittable control needs these probes."""
+    if (key, stage) != ("L5Q63", "P0") or events is None:
+        return None
+    control = extra_cases(key, stage)[-1]
+    for i, args in enumerate(inputs):
+        if (outputs[i] is None and events[i] == [] and tuple(args) == control
+                and all(v is not None for j, v in enumerate(outputs) if j != i)):
+            return i
+    return None
+
+
+def generic_probes():
+    """Two equally sized families even after genericization, in both row orders."""
+    library, labels = extra_cases("L5Q63", "P0")[0]
+    # Benzene and furan give six- and five-membered generic scaffolds.
+    order = [6 * ring + group for group in range(5) for ring in (0, 4)]
+    return [([library[i] for i in seq], [labels[i] for i in seq]) for seq in (order, order[::-1])]
+
+
+def check_generic_controls(inputs, outputs, events, index, probes):
+    """Resolve an omitted single-family split only with consistent generic evidence."""
+    expected = generic_probes()
+    if not isinstance(probes, list) or len(probes) != len(expected):
+        return "unverified", "Missing two-family scaffold controls."
+    # Validate the controls against the exact libraries, rows and activity labels.
+    for args, row in zip(expected, probes):
+        if (not isinstance(row, dict) or not isinstance(row.get("args"), (tuple, list))
+                or tuple(row["args"]) != args or "value" not in row or "error" in row
+                or not isinstance(row.get("events"), list)):
+            return "unverified", "Incomplete two-family scaffold evidence."
+    for args, row in zip(expected, probes):
+        if row["value"] is None:
+            return "fail", "No metrics on two separable scaffold families of five molecules each."
+        result = verify_trace("L5Q63", "P0", args, row["value"], row["events"], generic=True)
+        if result[0] != "pass":
+            return result
+    # An alternative successful split alone does not explain a missing result.
+    # Every other fitted model must have kept generic scaffolds together too.
+    for i, args in enumerate(inputs):
+        if i != index:
+            result = verify_trace("L5Q63", "P0", args, outputs[i], events[i], generic=True)
+            if result[0] != "pass":
+                return result
+    return "pass", "One generic family cannot be split. Both two-family controls verified."
 
 
 def check_split(key, stage, args, train, test):
@@ -222,16 +273,16 @@ def _test_predictions(values, reported):
     return [mapped[str(i)] for i in reported]
 
 
-def verify_trace(key, stage, args, output, events):
+def verify_trace(key, stage, args, output, events, *, generic=False):
     """Check recorded fit/predict inputs and held-out metrics. Unsupported formats defer to review."""
     try:
-        return _verify_trace(key, stage, args, output, events)
+        return _verify_trace(key, stage, args, output, events, generic=generic)
     except (ValueError, TypeError, AttributeError, IndexError, KeyError, RuntimeError,
             ArithmeticError, StopIteration):
         return "unverified", "Could not align the fit, prediction and output records."
 
 
-def _verify_trace(key, stage, args, output, events):
+def _verify_trace(key, stage, args, output, events, *, generic=False):
     library, labels = args
     if key not in {"L5Q55", "L5Q63"}:
         return "unverified", "No supported fit and prediction check for this task."
@@ -273,6 +324,10 @@ def _verify_trace(key, stage, args, output, events):
         return "unverified", violation
     if violation:
         return "fail", violation
+    if generic:
+        families = _generic_families(library)
+        if {families[i] for i in train} & {families[i] for i in test}:
+            return "unverified", "Cannot infer a consistent generic scaffold split."
     if not all(_close(y, labels[i], 1e-6) for i, y in zip(train, fit[4], strict=True)):
         return "unverified", "Training labels could not be aligned."
     if isinstance(output, (list, tuple)) and len(output) == 2 and key == "L5Q63" and stage == "P0":

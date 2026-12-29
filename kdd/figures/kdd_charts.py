@@ -452,7 +452,7 @@ def followups(summary, directory):
         change = c["01"] - c["10"]
         text(229, y, f"{change:+d}".replace("-", "−"), 8.25, TEAL if change > 0 else RUST, True)
     ax.plot([zero, zero], [33, 88], lw=0.8, color="white")
-    text(1, 103, f"(b)  How the {fixes} corrections were scored", 8.3, INK, True, "left")
+    text(1, 103, f"(b)  How the {fixes} gains under H were scored", 8.3, INK, True, "left")
     ax.plot([1, 243], [112, 112], lw=0.62, color=RULE)
     keys = ("00", "10", "01", "11")
     for idx, label in enumerate(["Both fail", "Pass → Fail", "Fail → Pass", "Both pass"]):

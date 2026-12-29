@@ -147,6 +147,10 @@ def reproduce(*, output=None):
         check(r["openness"] == tasks[r["task_id"]]["openness"], "Task label changed")
         check(r["primary"] in ("0", "1"), "Unresolved primary score")
         if r["scope"] != "chemistry":
+            check(r["decision"] in {"automatic", "human", "length"}, "Unresolved coding decision")
+            if r["decision"] == "automatic":
+                check(r["rule_state"] != "insufficient" and r["primary"] == r["rules"],
+                      f"Automatic decision lacks a matching rule verdict for {config} {scope} {key}")
             check((r["rules"], r["judge"]) in {("0","0"),("1","0"),("0","1"),("1","1")}
                   and r["rule_state"] in {"pass", "fail", "insufficient"}
                   and (r["rules"] == "1") == (r["rule_state"] == "pass"), "Invalid comparison")

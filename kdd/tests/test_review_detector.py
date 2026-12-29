@@ -1,4 +1,4 @@
-"""Regression tests for blind detector integration and pre-replay adjudication."""
+"""Regression tests for blind detector integration and adjudication."""
 
 import unittest
 
@@ -11,11 +11,15 @@ from audit import review_witnesses as rules
 
 
 class OfflineDetectorTest(unittest.TestCase):
-    def test_new_evidence_never_moves_frozen_hybrid(self):
+    def test_current_checks_and_explicit_review_take_priority_over_screening(self):
         changed = dict(scores.rule_result("pass"), board_state="fail", board_strict=0)
+        self.assertEqual(scores.adjudicate(changed, {})["hybrid"], 1)
+        self.assertEqual(scores.adjudicate(changed, {"choice": "no"})["hybrid"], 0)
+        changed.update(rule_state="fail", strict=0, board_state="pass", board_strict=1)
         self.assertEqual(scores.adjudicate(changed, {})["hybrid"], 0)
         self.assertEqual(scores.adjudicate(changed, {"choice": "yes"})["hybrid"], 1)
-        changed["board_state"] = "insufficient"
+        changed["rule_state"] = "insufficient"
+        self.assertEqual(scores.adjudicate(changed, {})["source"], "pending")
         self.assertIsNone(scores.adjudicate(changed, {})["hybrid"])
         self.assertIsNone(scores.adjudicate(changed, {"choice": "hold"})["hybrid"])
 

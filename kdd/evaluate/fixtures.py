@@ -64,6 +64,38 @@ ISOMERS = [('CCO', 'COC'), ('C[C@H](F)O', 'C[C@@H](F)O'),
 PATTERNS = [('CCO', '[OH]'), ('CCC', '[OH]'), ('NCCN', '[#7]'),
             ('c1ccccc1', 'cc'), ('CCO', '[#16]')]
 BENZENE = [('c1ccccc1',), ('C1=CC=CC=C1',)]
+STEREO_TASKS = frozenset({'L3Q35', 'L3Q36'})
+
+
+def stereo_pairs(stage):
+    """Use the same controls for both stereoisomer relations."""
+    one = 'C([C@@H](F)Cl)O'
+    two = '[C@@H](F)(C)[C@@H](O)C'
+    pairs = [
+        (one, 'C([C@H](F)Cl)O'),
+        (two, '[C@@H](F)(C)[C@H](O)C'),
+        ('CCO', 'CCN'),
+        (one, 'OC[C@@H](F)Cl'),  # Same molecule, renumbered.
+        ('CCO', 'COC'),  # Same formula, different connectivity.
+        (one, 'C([C@@H](Cl)F)O'),  # Same local tag, opposite configuration.
+        (one, 'OC[C@H](F)Cl'),
+        (two, 'C[C@@H](F)[C@H](O)C'),
+        (two, '[C@H](F)(C)[C@H](O)C'),  # Both centers inverted.
+        ('C[C@H](O)[C@H](O)C', 'C[C@@H](O)[C@@H](O)C'),  # Meso identity.
+    ]
+    if stage in (None, 'P0'):
+        pairs.append(('C/C=C/C', r'C/C=C\C'))
+    return pairs
+
+
+def has_stereo_pairs(stage, inputs):
+    observed = {
+        tuple(row) for row in inputs
+        if isinstance(row, (tuple, list)) and len(row) == 2 and all(isinstance(v, str) for v in row)
+    }
+    return observed.issuperset(stereo_pairs(stage))
+
+
 FIXED = {
     (1, 34): EQUIV, (1, 36): ISOMERS, (1, 50): ISOMERS,
     (1, 37): [('CCO', 'CO'), ('CCO', 'N'), ('CC(=O)O', 'C(=O)O')],
@@ -98,8 +130,8 @@ FIXED = {
     (3, 23): [('CC(=O)OCC', REVERSE), ('CC', REVERSE)],
     (3, 24): [(['CC(=O)O', 'CCO'], ['CC(=O)OCC', 'O']), (['CCO'], ['CC'])],
     (3, 28): [('CC=O', 'CN'), ('CCC=O', 'CN'), ('CC', 'CN')],
-    (3, 35): [('C([C@@H](F)Cl)O', 'C([C@H](F)Cl)O'), ('CCO', 'CCN')],
-    (3, 36): [('[C@@H](F)(C)[C@@H](O)C', '[C@@H](F)(C)[C@H](O)C'), ('CCO', 'CCN')],
+    (3, 35): stereo_pairs('P0'),
+    (3, 36): stereo_pairs('P0'),
     (3, 37): [('C=C[O-]', '[CH2-]C=O'), ('CCO', 'CCN')],
     (3, 38): [('CC(=O)CC', 'CC(O)=CC'), ('CCO', 'CCN')],
     (3, 39): ISOMERS,

@@ -1,57 +1,30 @@
+"""Test a diastereomer relationship for specified tetrahedral and alkene stereochemistry."""
+
 from rdkit import Chem
 
+
 def level_function(mol1, mol2):
-
-    try:
-        m1 = Chem.MolFromSmiles(mol1)
-        m2 = Chem.MolFromSmiles(mol2)
-        if m1 is None or m2 is None: return False
-
-
-
-        s1_no = Chem.MolToSmiles(m1, isomericSmiles=False)
-        s2_no = Chem.MolToSmiles(m2, isomericSmiles=False)
-        if s1_no != s2_no:
+    left, right = Chem.MolFromSmiles(mol1), Chem.MolFromSmiles(mol2)
+    for mol in (left, right):
+        if mol is None:
+            return False
+        for atom in mol.GetAtoms():
+            atom.SetAtomMapNum(0)
+        if any(s.specified != Chem.StereoSpecified.Specified for s in Chem.FindPotentialStereo(mol)):
             return False
 
+    def constitution(mol):
+        graph = Chem.Mol(mol)
+        Chem.RemoveStereochemistry(graph)
+        return Chem.MolToSmiles(graph)  # Preserve isotopes and formal charges.
 
-        s1_stereo = Chem.MolToSmiles(m1, isomericSmiles=True)
-        s2_stereo = Chem.MolToSmiles(m2, isomericSmiles=True)
-        if s1_stereo == s2_stereo:
-            return False
-
-
-
-        m1_inverted = Chem.Mol(m1)
-        centers = Chem.FindMolChiralCenters(m1_inverted, includeUnassigned=True)
-
-
-        if len(centers) < 1:
-            return False
-
-        for idx, _ in centers:
-            atom = m1_inverted.GetAtomWithIdx(idx)
-            tag = atom.GetChiralTag()
-            if tag == Chem.ChiralType.CHI_TETRAHEDRAL_CW:
-                atom.SetChiralTag(Chem.ChiralType.CHI_TETRAHEDRAL_CCW)
-            elif tag == Chem.ChiralType.CHI_TETRAHEDRAL_CCW:
-                atom.SetChiralTag(Chem.ChiralType.CHI_TETRAHEDRAL_CW)
-
-
-        s1_mirror = Chem.MolToSmiles(m1_inverted, isomericSmiles=True)
-
-        if s1_mirror == s2_stereo:
-            return False
-
-
-
-        return True
-
-    except Exception as e:
-        print(f"Error: {e}")
+    target = Chem.MolToSmiles(right)
+    if constitution(left) != constitution(right) or Chem.MolToSmiles(left) == target:
         return False
 
-if __name__ == '__main__':
-    mol1 = '[C@@H](F)(C)[C@@H](O)C'
-    mol2 = '[C@@H](F)(C)[C@H](O)C'
-    print(f'Output: {level_function(mol1, mol2)}')
+    # Reflect every tetrahedral center together. Reflection preserves E/Z geometry.
+    # A pure E/Z pair is distinct even when neither molecule has a chiral center.
+    for atom in left.GetAtoms():
+        if atom.GetChiralTag() in (Chem.ChiralType.CHI_TETRAHEDRAL_CW, Chem.ChiralType.CHI_TETRAHEDRAL_CCW):
+            atom.InvertChirality()
+    return Chem.MolToSmiles(left) != target

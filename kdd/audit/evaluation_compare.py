@@ -52,7 +52,7 @@ def rule_result(route, screen=None):
 
 
 def adjudicate(rule, event):
-    """Reproduce the manual queue without treating unanswered items as human negatives."""
+    """Use the explicit human decision or the current conclusive execution check."""
     manual = SCORES.get(event.get("choice"))
     if rule["rule"] == "length":
         return {"manual": None, "hybrid": 0, "source": "length"}
@@ -60,9 +60,9 @@ def adjudicate(rule, event):
         return {"manual": manual, "hybrid": manual, "source": "human"}
     if event.get("choice") or event.get("flag") or event.get("note"):
         return {"manual": None, "hybrid": None, "source": "reserved"}
-    if rule.get("board_state", rule["rule_state"]) == "insufficient":
+    if rule["rule_state"] == "insufficient":
         return {"manual": None, "hybrid": None, "source": "pending"}
-    return {"manual": None, "hybrid": rule.get("board_strict", rule["strict"]), "source": "automatic"}
+    return {"manual": None, "hybrid": rule["strict"], "source": "automatic"}
 
 
 def pair(rows, a, b):

@@ -18,6 +18,7 @@ from .artifacts import run_export
 from .catalog import EDITION, TASKS, cases, prompt
 from .checks import Verdict, combine, equal, fail, judge, primitive, unknown
 from .chemistry import canon
+from .fixtures import STEREO_TASKS, has_stereo_pairs
 from .references import reference
 
 
@@ -44,7 +45,8 @@ def witness(key, stage, seed):
     return inputs, outputs
 
 
-def assess(key, stage, inputs, refs, observed, previous=None, repeats=None, *, fit_events=None):
+def assess(key, stage, inputs, refs, observed, previous=None, repeats=None, *,
+           fit_events=None, generic_controls=None):
     """A task is a conjunction of checks. Unverified observations remain in N."""
     prompt(key, stage=stage)
     if len(inputs) != len(refs) or len(inputs) != len(observed) or not inputs:
@@ -79,9 +81,16 @@ def assess(key, stage, inputs, refs, observed, previous=None, repeats=None, *, f
                     elif set(signature(value)) != set(signature(repeats[i])):
                         result = fail("unstable partition")
         results.append(result)
+    index = scaffold_controls.generic_probe_index(key, stage, inputs, observed, fit_events)
+    if index is not None and results[index].state == "unverified":
+        results[index] = Verdict(*scaffold_controls.check_generic_controls(
+            inputs, observed, fit_events, index, generic_controls
+        ))
     summary = combine(results)
     if summary.state == "pass":
-        if not scaffold_controls.has_controls(key, stage, inputs):
+        if key in STEREO_TASKS and not has_stereo_pairs(stage, inputs):
+            summary = unknown("missing stereoisomer controls")
+        elif not scaffold_controls.has_controls(key, stage, inputs):
             summary = unknown("missing repeated-scaffold controls")
         elif key == "L2Q35" and len({canon(s) for s in observed}) < 2:
             summary = unknown("no variation across seeds")
@@ -227,7 +236,7 @@ def evaluate(folder, stage, keys, seed, timeout, *, evidence=None, run_id=None):
                     values.append(run_case(local, key, args, timeout, seed + i, dataframe=dataframe, conversion=conversion))
             return values
 
-        fit_events = plan = None
+        generic_controls = fit_events = plan = None
         if scaffold_controls.needs_control(key, stage):
             from audit.review_binding import adapt
             # Resolve the original signature before adding the observation wrapper.
@@ -244,6 +253,18 @@ def evaluate(folder, stage, keys, seed, timeout, *, evidence=None, run_id=None):
                 output, events = scaffold_controls.unpack_result(run) if traced != code else (run, [])
                 observed.append(output)
                 fit_events.append(events)
+            if scaffold_controls.generic_probe_index(key, stage, inputs, observed, fit_events) is not None:
+                probes = scaffold_controls.generic_probes()
+                probe_plan = adapt(key, stage, code.decode("utf-8"), probes)
+                runs = collect(traced, probe_plan.args if probe_plan else probes,
+                               dataframe=bool(probe_plan and probe_plan.dataframe))
+                generic_controls = []
+                for args, run in zip(probes, runs, strict=True):
+                    value, events = scaffold_controls.unpack_result(run)
+                    if isinstance(value, Verdict):
+                        generic_controls.append(dict(args=args, error=value.reason))
+                    else:
+                        generic_controls.append(dict(args=args, value=value, events=events))
         else:
             if TASKS[key]["openness"] == "O1":
                 from audit.review_binding import execution_plan
@@ -257,7 +278,8 @@ def evaluate(folder, stage, keys, seed, timeout, *, evidence=None, run_id=None):
             previous = collect(program(folder / "P0", key).read_bytes())
         if key == "L5Q37" and stage == "P2":
             repeats = collect(code)
-        row = assess(key, stage, inputs, refs, observed, previous, repeats, fit_events=fit_events)
+        row = assess(key, stage, inputs, refs, observed, previous, repeats, fit_events=fit_events,
+                     generic_controls=generic_controls)
         rows.append(row)
         if evidence is not None:
             record = review_record(row, code, inputs, observed, previous, repeats, seed, run_id)
@@ -268,6 +290,8 @@ def evaluate(folder, stage, keys, seed, timeout, *, evidence=None, run_id=None):
                 if fit_events is not None:
                     for case, events in zip(record["cases"], fit_events, strict=True):
                         case["model_trace"] = events
+                if generic_controls is not None:
+                    record["generic_controls"] = primitive(generic_controls)
                 evidence.append(record)
     ready = [r for r in rows if stage >= TASKS[r["task_id"]]["goal_stage"]]
     rules = hashlib.sha256()
