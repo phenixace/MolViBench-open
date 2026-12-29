@@ -32,7 +32,17 @@ For the dialogue comparison use `claude-opus-4.6` for the dialogue arm and `clau
 - `unmarked_input` groups four diagnostics for a program returning the input property on a failed condition without signaling that the operation was skipped. It is an analysis flag, independent of the reporting denominator.
 - `fixed_call` records execution on 3,850 initial responses to 154 fixed-goal tasks. Seven tasks that write files are excluded because the diagnostic uses a read-only sandbox. The runner compiles the code and calls `level_function` with positional arguments in the supplied order. A status of `returned` means that every call completed normally, including calls that returned `None` or caught an exception internally. Any other recorded status identifies the first failure. Blank cells fall outside the cohort.
 
-For RQ2, use `all_p0.execution` and `all_p0.execution_by_level` in `diagnostics.json`. ESR is the percentage of submissions with status `returned`. The comparison uses the same submissions for human-adjudicated evaluation and Astra-adjudicated evaluation. The latter uses the judge label only when the rules report insufficient evidence.
+For RQ2, use the top-level `execution` and `execution_by_level` fields in `diagnostics.json` (3,542 rows). The appendix uses `all_p0.execution` to include both thinking runs (3,850 rows). ESR is the percentage of submissions with status `returned`. The comparison uses the same submissions for human-adjudicated evaluation and Astra-adjudicated evaluation. The latter uses the judge label only when the rules report insufficient evidence.
+
+## Direct answers and program outputs
+
+The [direct questions](../audit/transfer_pilot/chemistry.jsonl) give one or two specific inputs for each of 24 tasks. The [program records](qa_program_outputs.jsonl) contain one result per ranked model and input (23 × 33). They come from the same first-turn functions as the main evaluation. The [scorer](../paired_qa.py) matches each `case_id` to its [answer key](../audit/transfer_pilot/answer_key.jsonl). A correct result earns one point. Errors, null outputs and missing programs earn zero. Whole-task decisions use additional tests and are scored separately.
+
+The `binding` field records how the function takes its inputs. Most accept positional arguments directly. Other functions take a tuple, RDKit molecules at the listed zero-based positions, a list of SMARTS values or a reaction string with the indicated arrow. L2Q9–11 ask for methyl substitution on benzene by default. Functions with no mandatory parameters use their defaults. The others receive benzene. Columns ending in `_excluding_benzene` omit these three questions from both sides of the comparison.
+
+The scorer compares Boolean values, counts and formulas by type and value. For structures it compares canonical isomeric SMILES and preserves multiplicity. Screening results can identify the selected molecules through SMILES, records with a SMILES field or an input-aligned Boolean mask.
+
+The [per-model table](qa_comparison.csv) counts correct direct responses from the chemistry scope in `outcomes.csv` and correct program results. Blank direct-answer cells mean the model was evaluated only through code.
 
 ## Workflow summaries
 

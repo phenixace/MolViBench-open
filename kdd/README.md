@@ -12,7 +12,17 @@ python reproduce.py --out build
 
 Compare `build/scores.csv`, `build/thinking.csv`, `build/diagnostics.json` and `build/workflows.csv` with the [published tables and diagnostics](results/README.md). Choose a new output directory for each run. The primary score is the fraction of requests that passed execution-based evaluation with human adjudication. The other columns report a rule-only replay and an LLM judge.
 
-Model and workflow scores use 7,774 initial responses. The evaluator diagnostics include the two thinking runs for a total of 8,450 responses. Execution Success Rate (ESR) covers 154 fixed-goal tasks in all 25 runs. It measures how often the program compiles and completes every example without an uncaught exception. Any return value, including `None`, counts. Task-specific checks and human adjudication determine the primary score separately.
+Model and workflow scores use 7,774 initial responses. The main execution diagnostic covers 3,542 responses from the same 23 models on 154 fixed-goal tasks. Appendix comparisons include two additional thinking runs. Execution Success Rate (ESR) measures how often the program compiles and completes every example without an uncaught exception. Any return value, including `None`, counts. Task-specific checks and human adjudication determine the primary score separately.
+
+### Direct chemistry answers and program outputs
+
+For RQ3, compare answers on the same 33 inputs with RDKit installed. Run the following command after creating `build` above.
+
+```sh
+python paired_qa.py --out build/qa_comparison.csv
+```
+
+The [comparison](results/qa_comparison.csv) scores the [recorded program outputs](results/qa_program_outputs.jsonl) against the [answer key](audit/transfer_pilot/answer_key.jsonl). Only three models also answered the questions directly. See [the matching rules](results/README.md#direct-answers-and-program-outputs) for details.
 
 ## Generate requests
 
@@ -52,7 +62,7 @@ See the [task mapping](data/task_workflows.csv) and [workflow definitions](data/
 
 ## Figures
 
-[Figure 2](figures/overview.pdf) has an [editable diagrams.net source](figures/overview.drawio). To redraw the timeline, openness and ranking figures from the [recorded decisions](results/outcomes.csv) and [illustrative ranking example](figures/ranking_example.json), run
+[Figure 2](figures/overview.pdf) has an [editable diagrams.net source](figures/overview.drawio). To redraw the timeline, openness, follow-up and ranking figures from the [recorded decisions](results/outcomes.csv) and [illustrative ranking example](figures/ranking_example.json), run
 
 ```sh
 python figures/kdd_charts.py build/figures
