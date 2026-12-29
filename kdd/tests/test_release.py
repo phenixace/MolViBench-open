@@ -63,7 +63,7 @@ class ReleaseTests(unittest.TestCase):
 
         read = calc.read
         data = read("results/outcomes.csv")
-        configs = {r["configuration"]: r["display"] for r in read("results/configurations.csv")
+        configs = {r["configuration"]: r["display"] for r in read("data/models.csv")
                    if r["main"] == "1"}
         main = [r for r in data if r["scope"] == "P0" and r["configuration"] in configs]
         scores, stats = reproduce()
@@ -89,13 +89,13 @@ class ReleaseTests(unittest.TestCase):
     def test_thinking_pairs_and_response_diagnostics(self):
         from reproduce import read
         p0 = [r for r in read("results/outcomes.csv") if r["scope"] == "P0"]
-        cfg = read("results/configurations.csv")
+        cfg = read("data/models.csv")
         names = {r["configuration"]: r["display"] for r in cfg if r["main"] == "1"}
         modes = {r["configuration"]: r["thinking_for"] for r in cfg if r["thinking_for"]}
         self.assertEqual((len(names), len(modes)), (23, 2))
         exports = {}
         _, stats = reproduce(output=exports)
-        pairs = {r["model"]: r for r in exports["thinking.csv"]}
+        pairs = {r["model"]: r for r in exports["thinking"]}
         self.assertEqual(set(pairs), {names[m] for m in modes.values()})
         for mode, standard in modes.items():
             x, y = [{r["task_id"] for r in p0 if r["configuration"] == m and r["primary"] == "1"}
@@ -120,7 +120,7 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(sum(block["completed"] for block in all_p0["execution_by_level"].values()),
                          completed)
         self.assertEqual(all_p0["negative_controls"]["flagged"], sum(r["unmarked_input"] == "1" for r in p0))
-        for row in exports["workflows.csv"]:
+        for row in exports["workflows"]:
             self.assertEqual(row["n"], len(names) * row["tasks"])
 
     def test_execution_is_independent_of_verdict(self):

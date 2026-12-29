@@ -11,6 +11,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT))
 MANIFEST = HERE / "reference_release.json"
+REFERENCE_CHECKS = HERE / "reference_checks.csv"
 
 
 def sha(path):
@@ -53,9 +54,8 @@ def build():
             raise ValueError(f"Missing reference for {key}")
         routes[key] = dict(source=source, function=function, goal_stage=TASKS[key]["goal_stage"],
                            literal_assertions=counts[key])
-    checks = ROOT / "results/reference_checks.csv"
     expected = {(k, stage, str(seed)) for k, stage in pairs for seed in (42, 43, 44)}
-    for row in read(checks):
+    for row in read(REFERENCE_CHECKS):
         k, stage, seed = (row[field] for field in ("task_id", "stage", "seed"))
         if (k, stage, seed) not in expected:
             raise ValueError(f"Unexpected or duplicate reference check for {k}, {stage}, {seed}")
@@ -66,7 +66,7 @@ def build():
             raise ValueError(f"Inconsistent evidence for {k}, {stage}, {seed}")
     if expected:
         raise ValueError("Reference checks missing")
-    files = {checks, ROOT / "requirements.txt", data / "release.json",
+    files = {REFERENCE_CHECKS, ROOT / "requirements.txt", data / "release.json",
              HERE / "known_checks.csv", HERE / "challenge_checks.csv",
              ROOT / "answer_extraction.py", ROOT / "generation_prompts.py", ROOT / "export_prompts.py"}
     files.update(data / k for k in meta["sha256"])

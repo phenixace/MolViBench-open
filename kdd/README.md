@@ -1,28 +1,17 @@
 # MolViBench: Evaluating LLMs on Molecular Vibe Coding
 
-MolViBench tests whether a model can turn a chemist’s request into a working Python function. It includes 338 initial requests, 268 first follow-ups and 53 second follow-ups. The [main results](results/scores.csv) include one row per model for 23 models. A [paired comparison](results/thinking.csv) tests thinking mode on the same 338 requests for Claude Opus 4.6 and DeepSeek V3.2.
+MolViBench tests whether a model can turn a chemist’s request into a working Python function. It includes 338 initial requests, 268 first follow-ups and 53 second follow-ups. The [results table](results/README.md) ranks 23 models by human-adjudicated execution and compares direct answers with computed answers on the same inputs.
 
 ## Reproduce the scores
 
-Run from this directory with Python 3.10 or later. The calculation uses the standard library and the [recorded decisions](results/outcomes.csv).
+Run from this directory with Python 3.10 or later. The [per-task results](results/outcomes.csv) supply all model decisions and program outputs for the paired chemistry questions.
 
 ```sh
-python reproduce.py --out build
+python -m pip install -r requirements.txt
+python reproduce.py --out build/results.json
 ```
 
-Compare `build/scores.csv`, `build/thinking.csv`, `build/diagnostics.json` and `build/workflows.csv` with the [published tables and diagnostics](results/README.md). Choose a new output directory for each run. The primary score is the fraction of requests that passed execution-based evaluation with human adjudication. The other columns report a rule-only replay and an LLM judge.
-
-Model and workflow scores use 7,774 initial responses. The main execution diagnostic covers 3,542 responses from the same 23 models on 154 fixed-goal tasks. Appendix comparisons include two additional thinking runs. Execution Success Rate (ESR) measures how often the program compiles and completes every example without an uncaught exception. Any return value, including `None`, counts. Task-specific checks and human adjudication determine the primary score separately.
-
-### Direct chemistry answers and program outputs
-
-For RQ3, compare answers on the same 33 inputs with RDKit installed. Run the following command after creating `build` above.
-
-```sh
-python paired_qa.py --out build/qa_comparison.csv
-```
-
-The [comparison](results/qa_comparison.csv) scores the [recorded program outputs](results/qa_program_outputs.jsonl) against the [answer key](audit/transfer_pilot/answer_key.jsonl). Only three models also answered the questions directly. See [the matching rules](results/README.md#direct-answers-and-program-outputs) for details.
+The command prints the ranking and writes one report. It includes execution and judge diagnostics, paired conversations, workflow scores, the thinking-mode comparisons and a sensitivity analysis for the chemistry questions. Omit `--out` to display the ranking without writing a file.
 
 ## Generate requests
 
@@ -44,7 +33,6 @@ Supply the `messages` array to the model. Save one configuration and run per his
 The reference solutions were manually designed and verified. Use a fresh environment with RDKit 2025.03.3. These commands use the `build` directory created above.
 
 ```sh
-python -m pip install -r requirements.txt
 export PYTHONHASHSEED=42
 python audit/seal.py
 python audit/verify.py build/reference_checks.csv 42 43 44
@@ -68,7 +56,7 @@ See the [task mapping](data/task_workflows.csv) and [workflow definitions](data/
 python figures/kdd_charts.py build/figures
 ```
 
-The [model timeline](results/timeline.csv) gives the source for each date. The timeline and the initial pass rates use one run per model. The script also writes `intervals.json` with the level-adjusted O1 minus O2 gap and the paired change after the first follow-up. Both use 10,000 task resamples and report 95% intervals in percentage points.
+The [model metadata](data/models.csv) gives the source for each date. The timeline and the initial pass rates use one run per model. The script also writes `intervals.json` with the level-adjusted O1 minus O2 gap and the paired change after the first follow-up. Both use 10,000 task resamples and report 95% intervals in percentage points.
 
 ## License
 

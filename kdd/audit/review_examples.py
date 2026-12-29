@@ -13,7 +13,7 @@ def build():
     release = seal.verify()
     recorded = {
         (r["task_id"], r["stage"]): r
-        for r in seal.read(seal.ROOT / "results/reference_checks.csv")
+        for r in seal.read(seal.REFERENCE_CHECKS)
         if r["seed"] == "42"
     }
     RDLogger.DisableLog("rdApp.*")

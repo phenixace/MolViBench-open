@@ -1,53 +1,65 @@
-# Interpreting the released decisions
+# MolViBench results
 
-[Outcomes](outcomes.csv) contains 10,456 experimental positions. A position represents a configuration, task and turn within a named experiment. Identical evaluation inputs can share one decision. Counting all rows as independent programs would inflate the sample size.
+The ranking compares 23 models on 338 initial requests. **H** combines execution tests with human adjudication of uncertain or conflicting cases. **Astra** judges every submission independently. **Astra-Adj.** uses Astra only when the rules cannot decide.
 
-| Scope | Rows | Use |
-| --- | ---: | --- |
-| P0 | 8,450 | 23 models on 338 tasks, plus two thinking runs on the same tasks |
-| dialogue_P0 | 268 | Fresh Claude Opus 4.6 baseline for the paired experiment |
-| P1 | 804 | Three models by 268 first follow-ups |
-| P2 | 159 | Three models by 53 second follow-ups |
-| temperature | 676 | Two additional Claude Opus 4.6 samples |
-| chemistry | 99 | Three local models by 33 direct questions on 24 fixed-goal tasks |
+The last two columns count correct answers on the same 33 chemistry questions. A dash means the model did not take the direct test.
 
-## Selecting responses
+| Rank | Model | Passes / 338 | H (%) | Astra (%) | Astra-Adj. (%) | Direct / 33 | Via code / 33 |
+| ---: | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Claude Opus 5 | 303 | **89.6** | 82.5 | 88.5 | — | 32 |
+| 2 | Claude Opus 4.6 | 287 | **84.9** | 68.9 | 80.8 | — | 31 |
+| 3 | GPT-5.6 Sol | 286 | **84.6** | 89.9 | 88.8 | — | 33 |
+| 4 | GPT-6 Astra | 285 | **84.3** | 97.6 | 90.5 | — | 33 |
+| 5 | GPT-5.3 Codex | 274 | **81.1** | 77.2 | 81.7 | — | 32 |
+| 6 | GLM 5.4 | 272 | **80.5** | 75.4 | 81.4 | — | 30 |
+| 7 | Kimi K3.1 Pro | 265 | **78.4** | 82.5 | 80.2 | — | 31 |
+| 8 | Qwen4 Max | 263 | **77.8** | 75.1 | 76.6 | — | 33 |
+| 9 | Kimi K2.6 | 257 | **76.0** | 78.7 | 81.7 | — | 30 |
+| 10 | GPT-5.4 | 250 | **74.0** | 64.8 | 71.3 | — | 31 |
+| 11 | DeepSeek V4.1 Flash | 231 | **68.3** | 68.3 | 68.3 | — | 32 |
+| 12 | Qwen3.7 Plus | 219 | **64.8** | 60.7 | 64.8 | — | 30 |
+| 13 | Claude Opus 5.5 | 217 | **64.2** | 70.7 | 64.8 | — | 33 |
+| 14 | GPT-5.2 Codex | 216 | **63.9** | 64.5 | 65.1 | — | 29 |
+| 15 | Kimi K2.5 | 206 | **60.9** | 53.8 | 58.6 | — | 22 |
+| 16 | GLM 5.3 | 205 | **60.7** | 57.7 | 60.4 | — | 22 |
+| 17 | MiniMax M4 | 202 | **59.8** | 67.8 | 63.3 | — | 27 |
+| 18 | MiniMax M3 | 195 | **57.7** | 63.3 | 58.6 | — | 29 |
+| 19 | DeepSeek V3.2 | 181 | **53.6** | 46.2 | 53.0 | — | 23 |
+| 20 | MiniMax M2.5 | 146 | **43.2** | 35.2 | 38.5 | — | 22 |
+| 21 | Llama 3.1 8B Instruct | 31 | **9.2** | 8.6 | 9.5 | 18 | 4 |
+| 22 | ChemDFM-R 14B | 21 | **6.2** | 7.7 | 7.4 | 25 | 3 |
+| 23 | Chem-R 8B | 0 | **0.0** | 0.0 | 0.0 | 14 | 0 |
 
-The [configuration key](configurations.csv) maps source identifiers to names. The [model ranking](scores.csv) and [workflow scores](workflows.csv) use P0 rows with `main=1`, one run per model (23 × 338 = 7,774 responses). For Claude Opus 4.6 and DeepSeek V3.2 the ranking uses standard mode.
+[Per-task results](outcomes.csv) · [Scoring code](../reproduce.py) · [Model details](../data/models.csv) · [Reproduction guide](../README.md#reproduce-the-scores)
 
-The two extra P0 runs have a `thinking_for` value pointing to their standard-mode ID. The [thinking comparison](thinking.csv) pairs each response with its standard-mode counterpart on the same task. A gain means only thinking mode passed. A loss means only standard mode passed. Rates are percentages.
+<details>
+<summary>How to read the data</summary>
 
-The top-level first-turn statistics in [diagnostics.json](diagnostics.json) use the 23 ranked models. The `conditional_ranking` block pairs Claude Opus 5 and GPT-6 Astra on the same conditional tasks. The `all_p0` block covers all 8,450 first responses, including the 676 additional thinking responses. It gives the pass rates, agreement between the judge and adjudication, negative-branch checks and fixed-call diagnostic. The latter uses only the 154 eligible tasks in each run.
+Each row identifies a model run, a task and a turn. The [model list](../data/models.csv) maps the run identifiers to display names, dates and sources.
 
-For the dialogue comparison use `claude-opus-4.6` for the dialogue arm and `claude-opus-4-6` for the main baseline. GPT-6 Astra and Qwen4 Max share their first responses across both analyses. Match P1 to P0 and P2 to P1 on task and configuration before counting gains and losses.
+| Scope | Selection |
+| --- | --- |
+| Initial requests | Use `P0` with `main=1` in the model list. Each model answers each task once. |
+| Thinking mode | Pair each run marked `thinking_for` with its standard mode on the same task. |
+| Follow-ups | Match `P1` and `P2` to the preceding turn on the same task and model. Use `dialogue_P0` for the separate Opus 4.6 conversations. |
+| Sampling | The `temperature` runs share tasks with the Opus 4.6 baseline. |
+| Chemistry | Match direct answers by `case_id` to the corresponding `qa_outputs` on first-turn programs. |
 
-## Fields
+`primary` is the binary outcome. For coding tasks, `decision` records whether it came from an automatic check, an annotator or the terminal output limit. The annotator assessed uncertain and disputed submissions. The `rules` score credits verified passes. The `rule_state` field distinguishes a demonstrated failure from insufficient evidence. The independent `judge` score and rule score share the terminal output limit.
 
-- `task_id`, `stage`, `openness` and optional `case_id` link each record to the [question metadata](../data/questions.csv) or [paired questions](../audit/transfer_pilot/chemistry.jsonl).
-- `primary` is the frozen binary decision. For code, `decision` indicates human adjudication, automation, or terminal length failure. An annotator resolved uncertain or disputed cases. For chemistry it describes direct-answer correctness.
-- `rules` and `rule_state` describe the final rule replay. Only demonstrated passes earn one point. Inconclusive checks receive zero. The same rule-only checks apply across experimental groups. Human decisions and judge votes do not enter the rule score. `judge` is the LLM judge with the common final-length rule. These fields are empty for chemistry questions.
-- `finish` is the selected attempt's recorded stop reason. Unknown records lack historical metadata. `selected_limit` is the logged output budget where available. Only length stops could trigger a larger budget. The replacement was taken without comparing scores.
-- `output_review` records manual inspection of incomplete or unparsable programs. The values are `code_cut`, `no_answer_after_think` and `syntax_error`. A blank means no such annotation. In `scores.csv`, `length` counts recorded length stops only. The paper's `Inc.` column corresponds to `incomplete`, which counts rows with `finish=length` or either of the first two review labels.
-- `refusal` distinguishes an empty answer from a partial fragment in the Claude Opus 5.5 provider-refusal audit. A blank field elsewhere makes no claim about unrecorded causes. The provider code and OpenRouter filter category agreed on all 73 records.
-- `unmarked_input` groups four diagnostics for a program returning the input property on a failed condition without signaling that the operation was skipped. It is an analysis flag, independent of the reporting denominator.
-- `fixed_call` records execution on 3,850 initial responses to 154 fixed-goal tasks. Seven tasks that write files are excluded because the diagnostic uses a read-only sandbox. The runner compiles the code and calls `level_function` with positional arguments in the supplied order. A status of `returned` means that every call completed normally, including calls that returned `None` or caught an exception internally. Any other recorded status identifies the first failure. Blank cells fall outside the cohort.
+`fixed_call` measures execution on 154 fixed-goal tasks. A value of `returned` means every positional call completed without an uncaught exception, including returns of `None`. Other values identify the first failure. Seven file-writing tasks fall outside this diagnostic.
 
-For RQ2, use the top-level `execution` and `execution_by_level` fields in `diagnostics.json` (3,542 rows). The appendix uses `all_p0.execution` to include both thinking runs (3,850 rows). ESR is the percentage of submissions with status `returned`. The comparison uses the same submissions for human-adjudicated evaluation and Astra-adjudicated evaluation. The latter uses the judge label only when the rules report insufficient evidence.
+`finish` and `selected_limit` give the final attempt’s recorded stop reason and token budget where available. Only length stops could trigger a retry. `output_review` classifies incomplete or unparsable outputs. The incomplete count includes recorded length stops, code cuts and reasoning without an answer. `refusal` distinguishes empty replies from partial replies in the Opus 5.5 refusal analysis. `unmarked_input` identifies conditional programs that returned an input property without signaling an unmet condition.
 
-## Direct answers and program outputs
+</details>
 
-The [direct questions](../audit/transfer_pilot/chemistry.jsonl) give one or two specific inputs for each of 24 tasks. The [program records](qa_program_outputs.jsonl) contain one result per ranked model and input (23 × 33). They come from the same first-turn functions as the main evaluation. The [scorer](../paired_qa.py) matches each `case_id` to its [answer key](../audit/transfer_pilot/answer_key.jsonl). A correct result earns one point. Errors, null outputs and missing programs earn zero. Whole-task decisions use additional tests and are scored separately.
+<details>
+<summary>How the 33 questions are scored</summary>
 
-The `binding` field records how the function takes its inputs. Most accept positional arguments directly. Other functions take a tuple, RDKit molecules at the listed zero-based positions, a list of SMARTS values or a reaction string with the indicated arrow. L2Q9–11 ask for methyl substitution on benzene by default. Functions with no mandatory parameters use their defaults. The others receive benzene. Columns ending in `_excluding_benzene` omit these three questions from both sides of the comparison.
+The [questions](../audit/transfer_pilot/chemistry.jsonl) give one or two inputs for each of 24 tasks. Each `qa_outputs` entry contains a case identifier, the argument format and either the returned value or a failure type. The [scorer](../paired_qa.py) compares each result with its [target](../audit/transfer_pilot/answer_key.jsonl). Missing answers, errors and null outputs earn zero. A full coding task includes additional tests.
 
-The scorer compares Boolean values, counts and formulas by type and value. For structures it compares canonical isomeric SMILES and preserves multiplicity. Screening results can identify the selected molecules through SMILES, records with a SMILES field or an input-aligned Boolean mask.
+Functions may accept separate arguments, a tuple, RDKit molecules, a list of SMARTS patterns or a reaction string. L2Q9–11 specify methyl substitution on benzene by default. When there are no required arguments we call the function with its defaults. The sensitivity analysis excludes these three questions for every model.
 
-The [per-model table](qa_comparison.csv) counts correct direct responses from the chemistry scope in `outcomes.csv` and correct program results. Blank direct-answer cells mean the model was evaluated only through code.
+Counts, Boolean values and formulas must match in type and value. Structure comparisons use canonical isomeric SMILES and retain duplicates. Screening results can identify molecules through SMILES, records with a SMILES field or a Boolean mask aligned with the input.
 
-## Workflow summaries
-
-[Workflow results](workflows.csv) use the [task mapping](../data/task_workflows.csv). The primary grouping counts each task once. Inclusive groups also count secondary memberships and can overlap. All three scores use the same initial responses within each group.
-
-## Reading the comparisons
-
-One annotator adjudicated uncertain or conflicting cases. Rule replay and adjudication share execution evidence. The [reference self-checks](reference_checks.csv) test reference implementations. [Model release dates](timeline.csv) follow catalog identifiers or dated provider releases.
+</details>

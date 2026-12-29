@@ -1,15 +1,19 @@
 """Score single-input program outputs against the direct chemistry questions (RQ3)."""
 
-import argparse
-import csv
 import json
 from collections import Counter
 from pathlib import Path
 
 from rdkit import Chem, rdBase
-from reproduce import ROOT, check, read
+
+ROOT = Path(__file__).resolve().parent
 
 BENZENE = {"L2Q9", "L2Q10", "L2Q11"}
+
+
+def check(ok, message):
+    if not ok:
+        raise ValueError(message)
 
 
 def records(name):
@@ -52,8 +56,8 @@ def correct(question, value):
     return molecules(value) == target
 
 
-def compare():
-    models = [r["configuration"] for r in read("results/configurations.csv") if r["main"] == "1"]
+def compare(rows, models):
+    """Compare direct answers with individual program results on identical inputs."""
     key = records("audit/transfer_pilot/answer_key.jsonl")
     cases = {r["case_id"]: r for r in key}
     questions = records("audit/transfer_pilot/chemistry.jsonl")
@@ -63,7 +67,7 @@ def compare():
         "Mismatched direct questions and answer key",
     )
     direct = {}
-    for r in read("results/outcomes.csv"):
+    for r in rows:
         if r["scope"] != "chemistry":
             continue
         m, k = r["configuration"], r["case_id"]
@@ -73,11 +77,21 @@ def compare():
     local = {m for m, _ in direct}
     check(set(direct) == {(m, k) for m in local for k in cases}, "Incomplete direct answers")
     programs = {}
-    for r in records("results/qa_program_outputs.jsonl"):
-        m, k = r["configuration"], r["case_id"]
-        check((m, k) not in programs and ("value" in r) != ("error" in r), "Invalid program output")
-        check(r["binding"] != "default" or cases[k]["task_id"] in BENZENE, "Unexpected default binding")
-        programs[m, k] = "value" in r and correct(cases[k], r["value"])
+    for row in rows:
+        if not row["qa_outputs"]:
+            continue
+        m = row["configuration"]
+        check(row["scope"] == "P0" and m in models, "Unexpected output outside the ranked first turns")
+        for item in json.loads(row["qa_outputs"]):
+            k = item["case_id"]
+            check(k in cases and row["task_id"] == cases[k]["task_id"], "Output linked to the wrong task")
+            check(
+                (m, k) not in programs and ("value" in item) != ("error" in item), "Invalid program output"
+            )
+            check(
+                item["binding"] != "default" or cases[k]["task_id"] in BENZENE, "Unexpected default binding"
+            )
+            programs[m, k] = "value" in item and correct(cases[k], item["value"])
     check(set(programs) == {(m, k) for m in models for k in cases}, "Incomplete program outputs")
     reduced = [k for k, q in cases.items() if q["task_id"] not in BENZENE]
     rows = []
@@ -94,34 +108,3 @@ def compare():
             }
         )
     return rows
-
-
-if __name__ == "__main__":
-    cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--out", type=Path, help="New path for model-level counts")
-    args = cli.parse_args()
-    rows = compare()
-    if args.out:
-        with args.out.open("x", encoding="utf-8", newline="") as f:
-            writer = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
-            writer.writeheader()
-            writer.writerows(rows)
-    for suffix in ("", "_excluding_benzene"):
-        hosted = [r["via_code" + suffix] for r in rows if r["direct"] == ""]
-        print(
-            f"{rows[0]['questions' + suffix]} questions, hosted programs {min(hosted)} to {max(hosted)} correct"
-        )
-        for r in rows:
-            n = r["direct" + suffix]
-            if n != "":
-                print(
-                    r["configuration"],
-                    "direct",
-                    n,
-                    "via code",
-                    r["via_code" + suffix],
-                    "hosted models scoring higher than direct",
-                    sum(x > n for x in hosted),
-                    "of",
-                    len(hosted),
-                )

@@ -10,11 +10,14 @@ From the repository root, export all initial requests with `python kdd/export_pr
 
 ## Results
 
-The [model table](kdd/results/scores.csv) ranks 23 models using human-adjudicated execution. The [thinking-mode comparison](kdd/results/thinking.csv) reports the two additional paired runs separately. To recompute scores from [task-level decisions](kdd/results/outcomes.csv), use Python 3.10 or later.
+[**View all 23 models and the matched chemistry questions**](kdd/results/README.md)
+
+The ranking uses human-adjudicated execution on 338 tasks per model. The last two columns compare direct answers with program outputs on the same 33 inputs.
 
 ```sh
 cd kdd
-python reproduce.py --out build
+python -m pip install -r requirements.txt
+python reproduce.py
 ```
 
 ## Resources
@@ -25,7 +28,6 @@ python reproduce.py --out build
 - [Execution and adjudication](kdd/audit/README.md)
 - [Offline English review page and instructions](kdd/review/README.md)
 - [Task-to-workflow mapping](kdd/data/task_workflows.csv)
-- [Evaluation results](kdd/results/README.md)
 
 ## Citation
 

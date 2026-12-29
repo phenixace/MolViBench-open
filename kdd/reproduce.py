@@ -1,4 +1,4 @@
-"""Recompute paper statistics from released task-level decisions. Standard library only."""
+"""Recompute paper statistics from released task-level decisions and program outputs."""
 import argparse
 import csv
 import json
@@ -109,7 +109,7 @@ def reproduce(*, output=None):
             for s in ("P1", "P2")}
     check((len(tasks), len(keys["P1"]), len(keys["P2"])) == (338, 268, 53)
           and keys["P2"] <= keys["P1"] <= set(tasks), "Unexpected task inventory")
-    cfg = read("results/configurations.csv")
+    cfg = read("data/models.csv")
     settings = {r["configuration"]: r["display"] for r in cfg if r["main"] == "1"}
     configured = {r["configuration"] for r in cfg}
     check(len(cfg) == len(configured), "Duplicate configuration")
@@ -173,6 +173,7 @@ def reproduce(*, output=None):
         stats = {f: rate([r for r in v if f in (r["task_id"][:2], r["openness"])]) for f in LEVELS+OPEN}
         results.append(dict(model=label, passed=sum(int(r["primary"]) for r in v), n=len(v),
                             primary=rate(v), **stats, rules=rate(v, "rules"), judge=rate(v, "judge"),
+                            astra_adj=round(100*sum(int(r["judge"] if r["rule_state"]=="insufficient" else r["rules"]) for r in v)/len(v),1),
                             length=sum(r["finish"] == "length" for r in v),
                             incomplete=sum(r["finish"] == "length" or r["output_review"] in
                                            {"code_cut", "no_answer_after_think"} for r in v),
@@ -225,25 +226,57 @@ def reproduce(*, output=None):
                               for m in ("opus46-repeat-t0","opus46-t1")})
     workflows = workflow_scores(main, tasks)
     if output is not None:
-        output["workflows.csv"] = workflows
-        output["thinking.csv"] = pairs
+        output["workflows"] = workflows
+        output["thinking"] = pairs
     return results, stats
+
+
+def report():
+    """Compute the ranking, same-input diagnostic and controls from one set of outcomes."""
+    from paired_qa import compare
+
+    details = {}
+    scores, diagnostics = reproduce(output=details)
+    models = {r["configuration"]: r["display"] for r in read("data/models.csv") if r["main"] == "1"}
+    pairs = compare(read("results/outcomes.csv"), models)
+    qa = {models[r["configuration"]]: r for r in pairs}
+    for row in scores:
+        match = qa[row["model"]]
+        row["questions"] = match["questions"]
+        row["direct"] = match["direct"] if match["direct"] != "" else None
+        row["via_code"] = match["via_code"]
+    details["excluding_benzene"] = [
+        dict(model=models[r["configuration"]], questions=r["questions_excluding_benzene"],
+             direct=r["direct_excluding_benzene"] if r["direct"] != "" else None,
+             via_code=r["via_code_excluding_benzene"]) for r in pairs
+    ]
+    return dict(ranking=scores, diagnostics=diagnostics, **details)
+
+
+def overview(result):
+    scores = result["ranking"]
+    n = scores[0]["questions"]
+    text = [
+        f'| Rank | Model | Passes / {scores[0]["n"]} | H (%) | Astra (%) | Astra-Adj. (%) | Direct / {n} | Via code / {n} |',
+        '| ---: | :--- | ---: | ---: | ---: | ---: | ---: | ---: |',
+    ]
+    for rank, row in enumerate(scores, 1):
+        answer = row["direct"] if row["direct"] is not None else "—"
+        text.append(
+            f'| {rank} | {row["model"]} | {row["passed"]} | **{row["primary"]:.1f}** | '
+            f'{row["judge"]:.1f} | {row["astra_adj"]:.1f} | {answer} | {row["via_code"]} |'
+        )
+    return "\n".join(text)
 
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--out", type=Path, help="Write scores and diagnostics to a new folder")
+    cli.add_argument("--out", type=Path, help="Write the full report to a new JSON file")
     args = cli.parse_args()
-    exports = {}
-    table, report = reproduce(output=exports)
-    exports["scores.csv"] = table
-    text = json.dumps(report, ensure_ascii=False, indent=2)
+    result = report()
     if args.out:
-        args.out.mkdir(parents=True, exist_ok=False)
-        for name, values in exports.items():
-            with (args.out/name).open("w", encoding="utf-8", newline="") as stream:
-                writer = csv.DictWriter(stream, fieldnames=list(values[0]))
-                writer.writeheader()
-                writer.writerows(values)
-        (args.out/"diagnostics.json").write_text(text+"\n", encoding="utf-8")
-    print(text)
+        args.out.parent.mkdir(parents=True, exist_ok=True)
+        with args.out.open("x", encoding="utf-8") as stream:
+            json.dump(result, stream, ensure_ascii=False, indent=2, allow_nan=False)
+            stream.write("\n")
+    print(overview(result))

@@ -489,13 +489,12 @@ def from_decisions():
     base = Path(__file__).resolve().parents[1]
 
     def read(name):
-        with (base / "results" / name).open(encoding="utf-8-sig", newline="") as f:
+        with (base / name).open(encoding="utf-8-sig", newline="") as f:
             return list(csv.DictReader(f))
 
-    settings = read("configurations.csv")
-    meta = {x["display"]: x["configuration"] for x in settings}
+    settings = read("data/models.csv")
     ranked = {x["configuration"] for x in settings if x["main"] == "1"}
-    records = read("outcomes.csv")
+    records = read("results/outcomes.csv")
     keyed = {
         (x["scope"], x["configuration"], x["task_id"]): x
         for x in records
@@ -512,14 +511,14 @@ def from_decisions():
         raise ValueError("Incomplete model comparison")
     levels, paired, timeline = [], [], []
     transitions = transition_counts(keyed, models, first, panel)
-    for v in read("timeline.csv"):
-        m = meta[v["configuration"]]
-        if m not in ranked:
+    for v in sorted(settings, key=lambda row: row["version_date"]):
+        m = v["configuration"]
+        if m not in ranked or not v["version_date"]:
             continue
         counts = [int(keyed["P0", m, k]["primary"]) for k in topics]
         timeline.append(
             dict(
-                configuration=v["configuration"],
+                configuration=v["display"],
                 version_date=v["version_date"],
                 passed=sum(counts),
                 n=len(counts),
