@@ -30,6 +30,8 @@ The [input adapter](../evaluate/interfaces.py) uses the task and the submitted f
 
 The [runner](../evaluate/runner.py) uses the [input catalog](../evaluate/catalog.py) and [task checks](../evaluate/checks.py). Its output describes that local test. The paper’s primary score also incorporates supplementary evidence and human decisions.
 
+The macOS [execution diagnostic](positional_check.py) exposes `measure(task, code, terminal=False)` for an extracted first-turn program. It returns the execution status and the number of completed calls before the first error or zero on timeout. Each program has a private cache and each example has a separate working directory. A normal return counts even if an output file is missing or the chemical result is incorrect. Use `terminal=True` for a final output-limit failure. The aggregate ESR calculation in `reproduce.py` uses the released statuses and runs without the macOS sandbox.
+
 The [offline review guide](../review/README.md) explains how to inspect recorded outputs and prepare a separate set of decisions.
 
 ## Scoring protocol

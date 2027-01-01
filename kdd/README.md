@@ -13,6 +13,8 @@ python reproduce.py --out build/results.json
 
 The command prints the ranking and writes one report. It includes execution and judge diagnostics, paired conversations, workflow scores, the thinking-mode comparisons and a sensitivity analysis for the chemistry questions. Omit `--out` to display the ranking without writing a file.
 
+Execution Success Rate (ESR) measures how often a program runs all examples without an uncaught exception. The report covers all 338 initial tasks, including file operations and open-ended requests. Under `diagnostics`, see `execution` for the 23 ranked models, `execution_by_level` and `execution_by_openness` for subgroup results, and `all_p0` for the same analyses including both thinking-mode runs. The ranking uses human-adjudicated execution (H).
+
 ## Generate requests
 
 [Task data](data/README.md) includes the English requests used for evaluation and Chinese translations. Each follow-up uses the actual replies from the same conversation.

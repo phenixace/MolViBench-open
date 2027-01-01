@@ -15,11 +15,7 @@ from rdkit import rdBase
 
 # Only the output directory belonging to this single process is writable.
 WORKER = (
-    pc.CHILD.split("data=json.load(sys.stdin)")[0]
-    .replace("base,lib,site=sys.argv[1:]", "base,lib,site,folder=sys.argv[1:]")
-    .replace("resource.RLIMIT_FSIZE,0", "resource.RLIMIT_FSIZE,3000000")
-    .replace("(allow sysctl-read)", '(allow sysctl-read)\n(allow file-read* file-write* (subpath "%s"))')
-    .replace("%(base,lib)", "%(folder,base,lib)")
+    pc.ISOLATION
     + review_fingerprints.WORKER
     + r"""
 data=json.load(sys.stdin)

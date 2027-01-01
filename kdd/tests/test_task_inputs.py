@@ -71,3 +71,65 @@ class TaskInputs(unittest.TestCase):
         self.assertEqual(replay(row, record, card, {"answer":""}, None)[0], "yes")
         record["source"] = "P1"
         self.assertIsNone(replay(row, record, card, {"answer":""}, None))
+
+
+class ExecutionExamples(unittest.TestCase):
+    def test_all_initial_examples(self):
+        import ast
+        from audit.positional_check import TASKS_TEST
+        from evaluate.catalog import ACTIVE
+        self.assertEqual(set(TASKS_TEST), set(ACTIVE))
+        for task, examples in TASKS_TEST.items():
+            self.assertTrue(examples, task)
+            self.assertEqual(ast.literal_eval(repr(examples)), examples, task)
+
+    def test_file_inputs_and_default_export(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from audit.positional_check import _files, prepare, TASKS_TEST
+        for task in ("L2Q28", "L2Q29", "L2Q30", "L2Q31", "L2Q32", "L2Q33", "L4Q63", "L4Q64"):
+            examples = TASKS_TEST[task]
+            bound, options = prepare(task, "def level_function(filename): pass", examples)
+            with self.subTest(task=task), TemporaryDirectory() as tmp:
+                rows = _files(Path(tmp), task, examples, bound, options)
+                self.assertEqual(len(rows), len(examples))
+                for i, row in enumerate(rows):
+                    if "export" in options:
+                        self.assertTrue(options["export"].endswith("_default"))
+                        self.assertEqual(Path(row[1]).parent, Path(tmp) / str(i))
+                    else:
+                        self.assertGreater(Path(row[0]).stat().st_size, 0)
+                        self.assertEqual(Path(row[0]).parent, Path(tmp) / str(i))
+                    if task == "L4Q63":
+                        self.assertEqual(Path(row[0]).read_text().splitlines()[0], "SMILES")
+                        self.assertFalse(Path(row[1]).exists())
+
+    def test_open_inputs_keep_required_arguments_and_defaults(self):
+        from audit.positional_check import prepare, TASKS_TEST
+        inputs = TASKS_TEST["L4Q66"]
+        for arg in ("rounds", "rounds=5"):
+            rows, _ = prepare("L4Q66", f"def level_function(fragment_library, {arg}): pass", inputs)
+            expected = [(lib, 3) for lib, in inputs] if arg == "rounds" else inputs
+            self.assertEqual(rows, expected)
+
+    def test_single_substrate_is_callable_without_a_second_reagent(self):
+        from audit.positional_check import prepare, TASKS_TEST
+        inputs = TASKS_TEST["L3Q21"]
+        rows, _ = prepare("L3Q21", "def level_function(acid): return None", inputs)
+        self.assertEqual(rows, [(pair[0],) for pair in inputs])
+        rows, _ = prepare("L3Q21", "def level_function(acid, amine): return None", inputs)
+        self.assertEqual(rows, inputs)
+
+    def test_unusable_programs(self):
+        from audit.positional_check import measure
+        self.assertEqual(measure("L1Q2", "def"), ("syntax", 0))
+        self.assertEqual(measure("L1Q2", "x = 0"), ("entry", 0))
+        self.assertEqual(measure("L1Q2", "def", terminal=True), ("invalid_length", 0))
+
+    def test_cpu_signal_is_a_timeout(self):
+        import signal
+        from unittest.mock import patch
+        from subprocess import CompletedProcess
+        from audit.positional_check import measure
+        with patch("audit.positional_check.subprocess.run", return_value=CompletedProcess([], -signal.SIGXCPU)):
+            self.assertEqual(measure("L1Q2", "def level_function(x): return x"), ("timeout", 0))

@@ -107,21 +107,56 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(all_p0["n"], len(p0))
         self.assertEqual(all_p0["n"] - stats["n"], sum(p["n"] for p in pairs.values()))
         self.assertEqual(all_p0["judge_agreements"], sum(r["primary"] == r["judge"] for r in p0))
-        self.assertEqual(all_p0["fixed_call_n"], sum(bool(r["fixed_call"]) for r in p0))
-        fixed = [r for r in p0 if r["fixed_call"]]
-        esr = all_p0["execution"]
-        completed = sum(r["fixed_call"] == "returned" for r in fixed)
-        self.assertEqual(esr["esr"], round(100 * completed / len(fixed), 2))
-        self.assertEqual(esr["completed_but_failed"] + esr["incomplete_but_passed"],
-                         all_p0["fixed_call_disagreements"])
-        self.assertEqual(esr["astra_adj_passes"], sum(
-            r["rule_state"] == "pass" or (r["rule_state"] == "insufficient" and r["judge"] == "1")
-            for r in fixed))
-        self.assertEqual(sum(block["completed"] for block in all_p0["execution_by_level"].values()),
-                         completed)
         self.assertEqual(all_p0["negative_controls"]["flagged"], sum(r["unmarked_input"] == "1" for r in p0))
         for row in exports["workflows"]:
             self.assertEqual(row["n"], len(names) * row["tasks"])
+
+    def test_execution_covers_all_initial_tasks(self):
+        from reproduce import read
+
+        tasks = {r["task_id"]: r["openness"] for r in read("data/questions.csv") if r["status"] == "active"}
+        main = {r["configuration"] for r in read("data/models.csv") if r["main"] == "1"}
+        rows = read("results/outcomes.csv")
+        self.assertTrue(all(bool(r["fixed_call"]) == (r["scope"] == "P0") for r in rows))
+        p0 = [r for r in rows if r["scope"] == "P0"]
+        _, stats = reproduce()
+        for summary, group in [(stats, [r for r in p0 if r["configuration"] in main]), (stats["all_p0"], p0)]:
+            self.assertEqual(summary["fixed_call_tasks"], len(tasks))
+            self.assertEqual(summary["fixed_call_n"], len(group))
+            esr = summary["execution"]
+            completed = sum(r["fixed_call"] == "returned" for r in group)
+            self.assertEqual(esr["n"], len(group))
+            self.assertEqual(esr["esr"], round(100 * completed / len(group), 2))
+            self.assertEqual(summary["fixed_call_disagreements"], sum(
+                (r["fixed_call"] == "returned") != (r["primary"] == "1") for r in group))
+            self.assertEqual(esr["astra_adj_passes"], sum(
+                r["rule_state"] == "pass" or (r["rule_state"] == "insufficient" and r["judge"] == "1")
+                for r in group))
+            self.assertEqual(sum(block["completed"] for block in summary["execution_by_level"].values()),
+                             completed)
+            self.assertEqual(set(summary["execution_by_openness"]), set(tasks.values()))
+            for label, block in summary["execution_by_openness"].items():
+                subset = [r for r in group if tasks[r["task_id"]] == label]
+                count = sum(r["fixed_call"] == "returned" for r in subset)
+                self.assertEqual((block["n"], block["completed"]), (len(subset), count))
+                self.assertEqual(block["esr"], round(100 * count / len(subset), 2))
+
+    def test_inconsistent_execution_coverage_is_rejected(self):
+        from unittest.mock import patch
+        import reproduce as calc
+
+        read = calc.read
+        rows = read("results/outcomes.csv")
+        with patch.object(calc, "read", lambda name: rows if name == "results/outcomes.csv" else read(name)):
+            for scope, value in (("P0", ""), ("dialogue_P0", "returned"), ("temperature", "returned")):
+                row = next(r for r in rows if r["scope"] == scope)
+                with self.subTest(scope=scope), patch.dict(row, fixed_call=value):
+                    with self.assertRaisesRegex(ValueError, "execution coverage"):
+                        calc.reproduce()
+            terminal = next(r for r in rows if r["scope"] == "P0" and r["decision"] == "length")
+            with patch.dict(terminal, fixed_call="returned"):
+                with self.assertRaisesRegex(ValueError, "Execution length status"):
+                    calc.reproduce()
 
     def test_execution_is_independent_of_verdict(self):
         from reproduce import execution_summary

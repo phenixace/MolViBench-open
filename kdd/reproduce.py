@@ -46,16 +46,17 @@ def execution_summary(rows):
 
 def first_turn_summary(rows):
     agreements = sum(r["primary"] == r["judge"] for r in rows)
-    fixed = [r for r in rows if r["fixed_call"]]
+    execution = execution_summary(rows)
     return dict(n=len(rows), passed=sum(int(r["primary"]) for r in rows),
                 primary=rate(rows), judge=rate(rows, "judge"), rules=rate(rows, "rules"),
                 judge_agreements=agreements, judge_agreement=round(100 * agreements / len(rows), 1),
-                fixed_call_tasks=len({r["task_id"] for r in fixed}), fixed_call_n=len(fixed),
-                fixed_call_disagreements=sum((r["fixed_call"] == "returned") != (r["primary"] == "1")
-                                             for r in fixed),
-                execution=execution_summary(fixed),
-                execution_by_level={level: execution_summary([r for r in fixed if r["task_id"].startswith(level+"Q")])
-                                    for level in LEVELS})
+                fixed_call_tasks=len({r["task_id"] for r in rows}), fixed_call_n=execution["n"],
+                fixed_call_disagreements=execution["completed_but_failed"] + execution["incomplete_but_passed"],
+                execution=execution,
+                execution_by_level={level: execution_summary([r for r in rows if r["task_id"].startswith(level+"Q")])
+                                    for level in LEVELS},
+                execution_by_openness={label: execution_summary([r for r in rows if r["openness"] == label])
+                                       for label in OPEN})
 
 
 def conditional_comparison(left, right):
@@ -127,6 +128,8 @@ def reproduce(*, output=None):
     by = defaultdict(dict)
     for r in rows:
         scope, config = r["scope"], r["configuration"]
+        check(bool(r["fixed_call"]) == (scope == "P0"),
+              f"Unexpected execution coverage for {config} {scope} {r['task_id']}")
         if r["output_review"]:
             check(scope == "P0" and r["primary"] == "0"
                   and r["output_review"] in {"code_cut", "no_answer_after_think", "syntax_error"},
@@ -139,6 +142,8 @@ def reproduce(*, output=None):
             check(not r["case_id"], "Unexpected QA identifier")
             terminal = r["finish"] == "length" and r["selected_limit"] == "32768"
             check((r["decision"] == "length") == terminal, "Final output limit mismatch")
+            if scope == "P0":
+                check((r["fixed_call"] == "invalid_length") == terminal, "Execution length status mismatch")
             if terminal:
                 check(r["primary"] == r["rules"] == r["judge"] == "0", "Invalid terminal score")
         key = r["case_id"] or r["task_id"]
@@ -212,14 +217,6 @@ def reproduce(*, output=None):
                    opus55=sum(int(newer[k]["primary"]) for k in shared),
                    opus5_on_refused=sum(int(op[k]["primary"]) for k in refused))
     silent = [r for r in all_p0 if r["unmarked_input"] == "1"]
-    fixed = [r for r in all_p0 if r["fixed_call"]]
-    fixed_tasks = {r["task_id"] for r in fixed}
-    for m in p0_runs:
-        check({k for k, r in by["P0", m].items() if r["fixed_call"]} == fixed_tasks,
-              "Inconsistent fixed-call cohort")
-    file_tasks = {"L2Q28", "L2Q29", "L2Q30", "L2Q31", "L2Q32", "L2Q33", "L4Q63"}
-    check(fixed_tasks == {k for k in tasks if tasks[k]["openness"] == "O1"} - file_tasks,
-          "Unexpected execution cohort")
     diagnostics = dict(**first_turn_summary(all_p0), thinking_responses=len(all_p0) - len(main),
                        negative_controls=dict(flagged=len(silent), judge_pass=sum(int(r["judge"]) for r in silent)))
     stats = dict(models=len(settings), **first_turn_summary(main), all_p0=diagnostics,
