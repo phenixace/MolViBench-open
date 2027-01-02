@@ -30,7 +30,7 @@ The last two columns count correct answers on the same 33 chemistry questions. A
 | 22 | ChemDFM-R 14B | 25 | **7.4** | 7.7 | 7.4 | 25 | 3 |
 | 23 | Chem-R 8B | 0 | **0.0** | 0.0 | 0.0 | 14 | 0 |
 
-[Per-task results](outcomes.csv) · [Scoring code](../reproduce.py) · [Model details](../data/models.csv) · [Reproduction guide](../README.md#reproduce-the-scores)
+[Per-task results](outcomes.csv) · [Candidate programs](../README.md#inspect-a-candidate-program) · [Scoring code](../reproduce.py) · [Model details](../data/models.csv) · [Reproduction guide](../README.md#reproduce-the-scores)
 
 <details>
 <summary>How to read the data</summary>

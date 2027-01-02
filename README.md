@@ -24,6 +24,7 @@ python reproduce.py
 
 - [Task data and labels](kdd/data/README.md)
 - [Generation template](kdd/generation_prompts.py)
+- [Candidate programs](kdd/README.md#inspect-a-candidate-program)
 - [Reference implementations](kdd/evaluate/references.py)
 - [Execution and adjudication](kdd/audit/README.md)
 - [Offline English review page and instructions](kdd/review/README.md)

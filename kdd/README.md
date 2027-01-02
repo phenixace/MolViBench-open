@@ -15,6 +15,20 @@ The command prints the ranking and writes one report. It includes execution and 
 
 Execution Success Rate (ESR) measures how often a program runs all examples without an uncaught exception. The report covers all 338 initial tasks, including file operations and open-ended requests. Under `diagnostics`, see `execution` for the 23 ranked models, `execution_by_level` and `execution_by_openness` for subgroup results, and `all_p0` for the same analyses including both thinking-mode runs. The ranking uses human-adjudicated execution (H).
 
+## Inspect a candidate program
+
+The [program archive](results/programs.jsonl.gz) contains one JSON record per coding outcome. Match it to the [scores](results/outcomes.csv) by `scope`, `configuration` and `task_id`. The reader uses the Python standard library and prints the source without executing it.
+
+```sh
+python programs.py --model claude-opus-5 --task L2Q24
+python programs.py --model qwen4-max --task L2Q24 --scope P1
+python programs.py --verify
+```
+
+The default scope is `P0`. Each record includes the extracted `code` and its UTF-8 `sha256`. Submitted code can contain errors. For a follow-up assessed with an earlier program, `status` is `inherited`, `source_stage` identifies that turn and `fragment` holds any partial code from the follow-up. The outcome belongs to the current turn. A null `code` indicates no program (`no_program`), a terminal output limit (`length_limit`) or an unparseable mixture of prose and source (`mixed_response`). Direct chemistry questions have no program record.
+
+Treat generated code as untrusted. Use an isolated environment without credentials or network access for execution.
+
 ## Generate requests
 
 [Task data](data/README.md) includes the English requests used for evaluation and Chinese translations. Each follow-up uses the actual replies from the same conversation.
